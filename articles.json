@@ -1,5 +1,28 @@
 [
   {
+    "title": "Claude Ship 实战指南：PR 打开之后的工作 / A practical guide to shipping with Claude Code",
+    "file": "articles/Claude Ship 实战指南：PR 打开之后的工作（X 全文版）— 中英双语.md",
+    "date": "2026-11-25",
+    "source": "https://x.com/addyosmani/status/2125492213903978917",
+    "source_name": "X / Addy Osmani（@addyosmani）",
+    "tags": [
+      "Claude Code",
+      "Claude Ship",
+      "代码评审",
+      "Pull Request",
+      "Agent 工作流",
+      "审批策略",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Addy Osmani 把 PR 打开之后的收尾工作讲成一套可落地的流程：先用 /code-review 在推送前自查，再用 /ship 让 Agent 以你的身份评审并照看 PR 最多七天，用 /steward 接手已有 PR；随后把重复出现的评审意见、启动步骤和 PR 维护规则沉淀进 CLAUDE.md、REVIEW.md 与技能文件，最后用 .claude/approvals.yml 的 observe 模式在团队层面灰度，观察一两周再切到强制执行。这是 X 全文版，含 14 张原始配图与 11 段可复制的配置示例，中英双语。",
+    "cover": "articles/assets/x-2125456204969512961/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-29"
+  },
+  {
     "title": "后 AI 时代最重要的问题",
     "file": "articles/后 AI 时代最重要的问题.md",
     "date": "2026-11-27",
