@@ -1,2652 +1,2675 @@
 [
- {
-  "title": "后 AI 时代最重要的问题",
-  "file": "articles/后 AI 时代最重要的问题.md",
-  "date": "2026-11-27",
-  "published_at": "2026-11-29",
-  "source": "https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w",
-  "source_name": "微信公众号 / 冯骥Yocar",
-  "tags": [
-   "后AI时代",
-   "AI与就业",
-   "全民基本收入",
-   "全民分红",
-   "内容产业",
-   "算力资本",
-   "优绩主义",
-   "人本主义"
-  ],
-  "category": "AI 与社会",
-  "quality": "S",
-  "summary": "冯骥从《GTA6》刷新娱乐收入纪录与 Fable 5.2 把 3A 门槛踩进地板这两件同期发生的事出发，推演后 AI 时代的核心问题：智力首次脱离肉身、从劳动要素变成资本要素，脑力劳动不再稀缺后普通人失去议价筹码；内容产业走向超级 IP 与私人定制的两极，腰部从业者沦为免费语料；由此主张 AI 的长期红利应作为人类文明遗产的全民分红回流社会，人只能是生产的目的，而非手段。",
-  "cover": "articles/assets/mp-cx4glqrtxpibu/cover.jpg",
-  "source_language": "zh"
- },
- {
-  "title": "批判性思考：当 Agent 替你干活 / Critical thinking when agents do the work",
-  "file": "articles/Agent 干活时如何保持批判性思考 — 中英双语.md",
-  "date": "2026-11-03",
-  "source": "https://x.com/addyosmani/status/2117512471930167377",
-  "source_name": "X / Addy Osmani（@addyosmani）",
-  "tags": [
-   "批判性思考",
-   "AI Agent",
-   "Agentic 工作流",
-   "代码评审",
-   "验证",
-   "意图债",
-   "认知投降",
-   "中英双语"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "Addy Osmani 谈 agent 干活时代如何守住批判性思考：把「认知卸载、延后、认知投降」看成一条谱系，警惕理解债、认知债与意图债；给出提问前先立假设、盲区巡检、绿勾只证明一个属性、先读命令与输出再读摘要、越过 diff 看 agent 替你做的小决定、用编排税衡量产出与背书能力等可执行做法，并回答「模型以后比我更强，为什么还要练」——因为上线的东西必须有人负责。中英双语全文，含原文 Pangram 检测配图。",
-  "cover": "articles/assets/x-2117512471930167377/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-28"
- },
- {
-  "title": "复制一段话，AI 画面调出大师色：15 位大师 5 种配色思路 / Copy One Paragraph, Color Grade Like a Master: 15 Masters, 5 Color Strategies",
-  "file": "articles/复制一段话AI画面调出大师色_中英双语.md",
-  "date": "2026-11-26",
-  "date_kind": "source",
-  "source": "https://x.com/tuyetloanp81840/status/2125857648683933907",
-  "source_name": "X Article",
-  "summary": "X Article 双语全文。作者实测 3 位大师、5 个版本、3 个模型共 52 张图，证明提示词里的摄影机与胶片型号几乎无用，真正起作用的是对光与颜色的描述；拆解迪金斯、王家卫、韦斯·安德森、芬奇、诺兰等 15 位大师的画面，归纳为 5 种配色思路，附 15 张配色卡、可直接复制的风格模块与调色行话提示词词典。中英双语全文。",
-  "category": "创作与设计",
-  "quality": "S",
-  "tags": [
-   "AI 绘画",
-   "提示词",
-   "调色",
-   "电影配色",
-   "双语",
-   "X Article"
-  ],
-  "cover": "articles/assets/x-2125857648683933907/cover.jpg",
-  "source_language": "zh",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-27"
- },
- {
-  "title": "2026 年人人都该搭的 AI 私人助理栈（搭建者指南） / AI Personal Assistant Stack Everyone Must Use in 2026 (Builder's Guide)",
-  "file": "articles/2026 年 AI 私人助理栈搭建指南 — 中英双语.md",
-  "date": "2026-11-24",
-  "source": "https://x.com/av1dlive/status/2125281837673226340",
-  "source_name": "X / Avid（@av1dlive）",
-  "tags": [
-   "AI 私人助理",
-   "常驻 Agent",
-   "Serein",
-   "上下文压缩",
-   "交接笔记",
-   "权限与审批",
-   "密钥管理",
-   "定时任务",
-   "中英双语"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "作者用 27 分钟带人把 Grok Bot 从零搭成私人助理，而不是一个需要盯着看的聊天机器人。核心是把 Anthropic《Building always-on agents》的五个部件落到文件上：托盘（事件收件箱）、闹钟（定时器）、笔记本（记忆）、旋钮（权限）、桌面（发件箱），再加铭牌、交接笔记、30 分钟巡检与沉默规则（NOTHING / UPDATE / NEEDS INPUT:）、通行证和夜间清扫。全文给出 AGENTS.md、SOUL.md、USER.md、AUTONOMY.md、RECAP 模板、四段生成提示词，以及 rollup、recap、heartbeat、lease、dream 五个脚本在 Mac 上的实测输出和排错清单。中英双语全文，含六张架构图与一段原文视频。",
-  "cover": "articles/assets/x-2125281837673226340/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-26"
- },
- {
-  "title": "5 个用上 Gemini 4 Neon 后我改掉的习惯 / 5 Habits I Changed When Working with Gemini 4 Neon",
-  "file": "articles/5 个用上 Gemini 4 Neon 后改掉的习惯 — 中英双语.md",
-  "date": "2026-11-25",
-  "source": "https://x.com/_philschmid/status/2125579472594223340",
-  "source_name": "X / Philipp Schmid（@_philschmid）",
-  "tags": [
-   "Gemini 4 Neon",
-   "编码 Agent",
-   "上下文工程",
-   "系统指令",
-   "工具 Schema",
-   "技能加载",
-   "会话交接",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "作者用了几周 Gemini 4 Neon 后，把为老模型写的大量规则往回删：用户级 GEMINI.md 压到一屏，硬性风格禁令换成判断提示；工具的调用规则只写一次，直接放进带类型参数与枚举的 JSON schema，删掉 few-shot 示例和重复的系统规则；项目级 AGENTS.md 只留代码里推不出的坑，领域工作流搬进带一行的技能索引、按需加载；UI 与动效改用参考截图和录屏，并要求 Agent 渲染后自己看图验收；最后用交接文件或分叉会话代替任务中途压缩，把压缩点推到约 50 万 token。文末给出五层逐层简化的清单。中英双语全文，含三段配置示例与三张示意图。",
-  "cover": "articles/assets/x-2125579472594223340/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-26"
- },
- {
-  "title": "你的 Grok Bot 正在烧钱：用 Harness 把它修好 / Your Grok Bot Is Burning Money — Harness Fixes It",
-  "file": "articles/你的 Grok Bot 正在烧钱：用 Harness 把它修好 — 中英双语.md",
-  "date": "2026-11-17",
-  "source": "https://x.com/irongiantXBT/status/2122662343306059780",
-  "source_name": "X / Iron Giant（@irongiantXBT）",
-  "tags": [
-   "Grok Bot",
-   "Harness Engineering",
-   "Agent 架构",
-   "Jev",
-   "决策层",
-   "多 Agent 集群",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "单个 Grok Bot 用同一个昂贵模型做完写、路由、判断、审批和自检，所以又慢又贵。作者把可用结构拆成四层——Grok 写、Jev 决定、Harness 强制执行、集群扩量——并给出六个部分：一个只路由不执行的总参谋长、每个 bot 五字段契约、用 /workspace 文件代替聊天、来源/证据/动作三道闸门、HANDOFF.md 与 ACTION_LOG.md；决策层换成 TypeSafe 的 Jev，每次决策约便宜 58 倍，一天一万次决策从 49 美元降到 0.84 美元。后附 10 段可直接粘贴的提示词、收件箱分流／内容引擎／代码集群三个实战案例和加第二个 bot 前的检查清单。中英双语全文。",
-  "cover": "articles/assets/x-2122662343306059780/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-26"
- },
- {
-  "title": "在做精细化UI前，最基础的让AI写出干净界面的前端规范",
-  "file": "articles/让AI写出干净界面的最基础前端规范（DESIGN.md 五条规则）.md",
-  "date": "2026-11-25",
-  "source": "https://x.com/ZacharyZhang/status/2125643199158817074",
-  "source_name": "X / ZacharyZhang",
-  "tags": [
-   "前端规范",
-   "AI 编程",
-   "UI 设计",
-   "DESIGN.md",
-   "Prompt"
-  ],
-  "category": "创作与设计",
-  "quality": "S",
-  "summary": "AI 生成的前端页面常有外框套内框、满屏解释文字、高饱和渐变、多级菜单乱跳四个通病。作者把「简洁一点」换成可执行的数字与禁令，拆成布局、视觉、参数、交互、验收五个模块，给出一份可直接放进项目根目录的 DESIGN.md 全文，并附按平台裁剪、先装依赖、浏览器截图验收三步用法。",
-  "cover": "articles/assets/x-2125643199158817074/cover.jpg",
-  "published_at": "2026-11-26"
- },
- {
-  "title": "用 Claude Code 交付的实战指南：PR 打开之后的工作 / A practical guide to shipping with Claude Code",
-  "file": "articles/打开 PR 之后的工作：用 Claude Ship 接住后续 — 中英双语.md",
-  "date": "2026-11-24",
-  "source": "https://claude.dev/blog/the-work-after-you-open-a-pr/",
-  "source_name": "Claude Blog / claude.dev",
-  "tags": [
-   "Claude Code",
-   "Claude Ship",
-   "代码评审",
-   "Pull Request",
-   "Agent 工作流",
-   "双语翻译",
-   "X 全文修订"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "Addy Osmani 把 PR 打开之后的收尾工作讲成一套可落地的流程：先用 /code-review 在推送前自查，再用 /ship 让 Agent 以你的身份评审并照看 PR 最多七天，用 /steward 接手已有 PR；随后把重复出现的评审意见、启动步骤与 PR 维护规则沉淀进 CLAUDE.md、REVIEW.md 和技能文件，最后用 .claude/approvals.yml 的 observe 模式在团队层面灰度，观察一两周再切到强制执行。正文已换成 2026-11-25 的 X 全文修订版，含 14 张配图与 11 段可复制配置。",
-  "cover": "articles/assets/x-2125456204969512961/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-25"
- },
- {
-  "title": "Harness 工程：不换模型也能修好你的 Agent / Harness Engineering: How to Fix Your Agent Without Changing the Model",
-  "file": "articles/Harness 工程：不换模型也能修好你的 Agent — 中英双语.md",
-  "date": "2026-11-21",
-  "source": "https://x.com/0xTrackmind/status/2124105677748527453",
-  "source_name": "X / Trackmind（@0xTrackmind）",
-  "tags": [
-   "Harness Engineering",
-   "Agent 工程",
-   "上下文管理",
-   "契约",
-   "传感器与出口",
-   "权限边界",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "同一组权重、同一段提示词，放进聊天窗口里通宵跑，40 个接口只迁完 11 个还报告「全部成功」；放进一套 Harness 里，39 个跑绿、1 个带理由升级给人类。作者把「Agent 不可靠」拆成七个具体缺失：契约、地图、工具接口、上下文外的状态、传感器、出口、权限墙，并给出每一项的可复制代码块、换模型前的三个提问、H0–H6 的搭建顺序和十项检查清单。中英双语全文。",
-  "cover": "articles/assets/x-2124105677748527453/cover.png",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-25"
- },
- {
-  "title": "超级智能正在到来 / Superintelligence is Arriving",
-  "file": "articles/超级智能正在到来 — 中英双语.md",
-  "date": "2026-11-22",
-  "source": "https://x.com/alexandr_wang/status/2124636606959345776",
-  "source_name": "X / Alexandr Wang",
-  "tags": [
-   "超级智能",
-   "ASI",
-   "黎曼猜想",
-   "AI 进展",
-   "AI 安全",
-   "递归自我改进",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "Alexandr Wang 以黎曼猜想被证明为标志，论证超级智能正在到来：真正的瓶颈已不是智力，而是领域经验、基础设施与实验能力；他反对把社会「交接」给 AI 的惰性思维，主张主动建设让人拥有更多自主性的技术。中英双语全文。",
-  "cover": "",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-25"
- },
- {
-  "title": "我的全自动 AI 编程工作流：配置步骤与完整 Prompt（Cindy / T3 Code）",
-  "file": "articles/我的全自动 AI 编程工作流（Cindy 与 T3 Code）.md",
-  "date": "2026-11-24",
-  "source": "https://x.com/ZacharyZhang/status/2125064752262955388",
-  "source_name": "X / ZacharyZhang",
-  "tags": [
-   "AI 编程",
-   "Agent 工作流",
-   "Prompt",
-   "PRD",
-   "Cindy",
-   "T3 Code"
-  ],
-  "category": "Agent 实战",
-  "quality": "S",
-  "summary": "把全自动 AI 编程拆成可复制的三步：先定稿 PRD 与技术文档，再备好工具链与密钥，最后用主 Agent、Reviewer、Advisor 三个角色分工；给出四条核心规则（单线串行、不猜不吞错不多写、Reviewer 五轮上限、Advisor 只在四个节点介入），并附 Cindy 与 T3 Code 两个版本的完整 Prompt 原文。",
-  "cover": "articles/assets/x-2125064752262955388/cover.jpg",
-  "published_at": "2026-11-24"
- },
- {
-  "title": "让网页在手机上更好用：PWA、点击反馈、底部标签栏与 Safari 配色",
-  "file": "articles/让网页在手机上更好用.md",
-  "date": "2026-11-24",
-  "date_kind": "collected",
-  "source": "https://vibedesign.tips/023-mobile-web/",
-  "source_name": "Vibe Design Tips",
-  "summary": "把网页做成手机上像 App 的样子：PWA 图标与离线打开、点击高亮和 hover 的修正、随滚动折叠的底部标签栏，以及 iOS 26 Safari 状态栏与工具栏的取色规则，并附可直接粘贴给 AI 的改造提示词。",
-  "category": "创作与设计",
-  "quality": "S",
-  "tags": [
-   "移动端",
-   "PWA",
-   "交互设计",
-   "iOS Safari",
-   "Vibe Design"
-  ],
-  "cover": "articles/assets/vibedesign-023/cover.jpg",
-  "published_at": "2026-11-24"
- },
- {
-  "title": "人生是一场心智游戏，如何获胜",
-  "file": "articles/人生是一场心智游戏，如何获胜.md",
-  "date": "2026-04-26",
-  "source": "https://letters.thedankoe.com/p/life-is-a-mind-game-heres-how-you",
-  "summary": "你是否也曾陷入“激情高涨—全力冲刺—迅速放弃”的循环？本文直指20至35岁人群中最常见的自我改变困境，剖析为何我们总在渴望改变与回归旧习之间摇摆。作者不提供廉价鸡汤，而是探究心智模式如何暗中操控行为，并指出真正的破局点在于认知重构而非短期动机。如果你厌倦了反复失败，想理解“为什么改变如此艰难”背后的深层逻辑，这篇文章将带来清醒的反思与实用的路径。",
-  "quality": "B",
-  "cover": "articles/assets/2026-04-26-02179a3f/cover.png",
-  "category": "知识管理",
-  "tags": [
-   "X Likes",
-   "自动导入"
-  ],
-  "published_at": "2026-11-24"
- },
- {
-  "title": "Vercel Board：面向 Agent 舰队的共享看板 / Introducing Vercel Board",
-  "file": "articles/Vercel Board 面向 Agent 舰队的共享看板 — 中英双语.md",
-  "date": "2026-11-18",
-  "source": "https://vercel.com/blog/introducing-vercel-board",
-  "source_name": "Vercel Blog",
-  "tags": [
-   "Vercel Board",
-   "AI Agent",
-   "多智能体协作",
-   "软件工厂",
-   "Slack 同步",
-   "权限审计",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "A",
-  "summary": "Vercel 把内部协调 agent 舰队的做法产品化：Board 是一个无头的共享留言板原语，用频道、线程和标签承载任务、委派、认领、租约与结果，通过 CLI 或 SDK 读写，支持 watcher 唤醒、定时跟进、Slack/GitHub 双向同步、schema 结构化数据与细粒度授权。文中含安全 agent 集群与 v0 软件工厂两个实战案例及可直接复制的命令与代码。中英双语全文。",
-  "cover": "articles/assets/vercel-board/cover.png",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-23"
- },
- {
-  "title": "我是如何让 Claude、GPT 和 Gemini 完美协同的",
-  "file": "articles/我是如何让 Claude、GPT 和 Gemini 完美协同的.md",
-  "date": "2026-11-23",
-  "source": "https://x.com/khazix0918/status/2124680457623425334",
-  "source_name": "X / 数字生命卡兹克（@Khazix0918）",
-  "tags": [
-   "AI Agent",
-   "多模型协同",
-   "Claude",
-   "GPT",
-   "Gemini",
-   "CLAUDE.md",
-   "提示词工程",
-   "中文长文"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "卡兹克把自己调度 Claude、GPT、Gemini 的方法拆成一套管理学：先讲模型的可沟通性，再给三家模型定性格（Gemini 好聊但粗心、Claude 审美与 Harness 最强、GPT 严谨但难沟通），然后给出以 Claude 为总指挥、Gemini 当军师、Codex 干硬活的完整链路——双份独立方案、文案交互顾问、接口定死后派后端、CI 前必须过 GPT 审查，并附上他自己的 CLAUDE.md 全文与 8 张实拍截图。",
-  "cover": "articles/assets/x-2124680457623425334/cover.jpg",
-  "published_at": "2026-11-23"
- },
- {
-  "title": "监督一个比你聪明的人：拆解土豆姐的 Agent 与 Lint 工程哲学（长文慎点）",
-  "file": "articles/监督一个比你聪明的人 — 土豆姐的 Agent 与 Lint 工程哲学.md",
-  "date": "2026-11-19",
-  "source": "https://x.com/wquguru/status/2123269893588152709",
-  "source_name": "X / WquGuru（@wquguru）",
-  "tags": [
-   "AI Agent",
-   "Cursor",
-   "pstack",
-   "lint",
-   "提示词工程",
-   "架构设计",
-   "中文长文"
-  ],
-  "category": "AI 工程",
-  "quality": "A",
-  "summary": "把刘邦“善将将”的老故事接到今天的 AI 编码上：当模型写代码比你强、你又读不完所有代码，怎么管住它。全文拆解土豆姐（@poteto）的六层方法——用间接提示词逼 Agent 复述问题、用 /teach /how /why /recall 建认知、用 README 与原型代替纸面计划、用 /architect 多模型竞技定架构、用 lint 把每次纠正变成铁律、用专用 CLI 与功能地图搭自验证底座。含 7 段可复制提示词、8 张配图与全部参考链接。",
-  "cover": "articles/assets/x-2123269893588152709/cover.jpg",
-  "published_at": "2026-11-19"
- },
- {
-  "title": "用 Grok Bot 自动化任何事 / Automate Anything with Grok Bot",
-  "file": "articles/Grok Bot 自动化任何事 — 中英双语.md",
-  "date": "2026-11-18",
-  "source": "https://x.com/poteto/status/2123159537016533493",
-  "source_name": "X / poteto lauren（@poteto）",
-  "tags": [
-   "Grok Bot",
-   "自动化",
-   "AI Agent",
-   "工作流",
-   "例程",
-   "小企业",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "A",
-  "summary": "poteto 把「自动化」拆成目标与流程两件事：先用一句话讲清真正想要的结果，再把平时怎么做的流程口述给 bot，让它重述确认后再动手；接着要教会 bot 你那些不自觉的判断、让它自己去拿反馈数据，最后用例程把触发条件设好，让它不用你催也能干活。中途含可复制的提示词模板。中英双语全文（文末作者自家 bot 推广段落未收录）。",
-  "cover": "articles/assets/x-2123159537016533493/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-19"
- },
- {
-  "title": "Grok Bot + Obsidian：打造全自动可进化的第二大脑（附提示词与独家 skill） / Grok Bot + Obsidian: Building a Fully Automated, Self-Evolving Second Brain (with Prompts and Exclusive Skills)",
-  "file": "articles/Grok Bot 与 Obsidian 打造全自动可进化的第二大脑 — 中英双语.md",
-  "date": "2026-11-06",
-  "source": "https://x.com/jackywine/status/2118562780383216113",
-  "source_name": "X / Jackywine（@jackywine）",
-  "tags": [
-   "Obsidian",
-   "Grok Bot",
-   "第二大脑",
-   "个人知识库",
-   "AI Agent",
-   "skill",
-   "双语翻译"
-  ],
-  "category": "知识管理",
-  "quality": "S",
-  "summary": "Jackywine 复盘把 Obsidian 库交给 Grok Bot 一个多月的真实过程：9 月只读诊断发现「收集伪装成思考」，10 月主动停掉双链包与串联日报，11 月 6 日完成改名分工、装机流程、Obsidian CLI、二次体检与常青笔记模板 skill，最后留下五条规矩，并说明什么人不必照抄。中英双语全文。",
-  "cover": "articles/assets/x-2118562780383216113/cover.jpg",
-  "source_language": "zh",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-06"
- },
- {
-  "title": "2027 年最赚钱的 AI 生意 / The most lucrative AI business to start in 2027",
-  "file": "articles/2027年最赚钱的AI生意 — 中英双语.md",
-  "date": "2026-11-03",
-  "source": "https://x.com/thedankoe/status/2117664712532123680",
-  "source_name": "X / Dan Koe（@thedankoe）",
-  "tags": [
-   "Dan Koe",
-   "个人品牌",
-   "一人公司",
-   "内容策略",
-   "AI 创业",
-   "创作者经济",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "Dan Koe 认为 2027 年最赚钱的 AI 生意是“一人创意团队”：把品牌策略师、内容策略师、撰稿与社媒运营三种角色集于一身，用 AI 做研究与草稿、由人负责判断与语气，做自己的品牌或替创始人、创作者运营品牌。文章给出从客户入驻访谈、抓取最佳内容、生成有调研支撑的内容地图，到用“无许可学徒”方式拿下第一个客户的完整流程。中英双语全文。",
-  "cover": "articles/assets/x-2117664712532123680/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-06"
- },
- {
-  "title": "Claude Code 团队如何做代码审查 / How the Claude Code team does code review",
-  "file": "articles/Claude Code 团队如何做代码审查 — 中英双语.md",
-  "date": "2026-10-15",
-  "source": "https://claude.dev/blog/solving-code-review-at-anthropic/",
-  "source_name": "Claude Developer Platform Blog",
-  "tags": [
-   "Claude Code",
-   "代码审查",
-   "Code Review",
-   "AI Agent",
-   "CI",
-   "风险分级",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "Claude Code 团队讲述如何在智能体产出代码的量级下重构代码审查：分层检查、按风险分级的人类审批、以事故为评测集持续改进审查者，以及人仍然保留在何处。中英双语全文。",
-  "cover": "articles/assets/claude-code-review/figure-1-life-of-a-change.png",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-06"
- },
- {
-  "title": "我如何管理自己的投资（5）非对称赔率",
-  "file": "articles/我如何管理自己的投资（5）非对称赔率.md",
-  "date": "2026-10-28",
-  "date_kind": "published",
-  "source": "https://xueqiu.com/3350642636/414268775",
-  "source_name": "雪球",
-  "source_language": "zh",
-  "summary": "高风险未必高收益：真正值得重手参与的机会是向下亏不了多少、向上有几倍弹性的非对称赔率。文章讲它从重置成本折价、供给出清和经营杠杆里来，以及为什么周期股要看供给而不是需求故事。",
-  "category": "投资研究",
-  "tags": [
-   "投资",
-   "雪球",
-   "非对称赔率",
-   "周期股",
-   "资本周期"
-  ],
-  "quality": "S",
-  "cover": "articles/assets/asymmetric-odds/01.jpg",
-  "published_at": "2026-11-05"
- },
- {
-  "title": "探索超级智能体设计：迈向更具自主性的智能体系统 / Exploring Super-agent Design: Towards a More Autonomous Agent System",
-  "file": "articles/探索超级智能体设计：迈向更具自主性的智能体系统 — 中英双语.md",
-  "date": "2026-11-01",
-  "source": "https://x.com/deepseekharness/status/2116857257245987236",
-  "source_name": "X / DeepSeek Harness（@DeepSeekHarness）",
-  "tags": [
-   "DeepSeek Harness",
-   "Super-agent",
-   "Agent 架构",
-   "事件驱动",
-   "路由器",
-   "多智能体",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "DeepSeek Harness 团队探讨超级智能体的双层架构、事件路由、上下文管理、异步交互与长期在线机制；基于英文机器译稿制作的中英双语全文。",
-  "cover": "articles/assets/x-2116857257245987236/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-11-01"
- },
- {
-  "title": "用 Claude 自动化评测设计与爬坡优化 / Automating eval design and hillclimbing with Claude",
-  "file": "articles/用 Claude 自动化评测设计与爬坡优化 — 中英双语.md",
-  "date": "2026-09-28",
-  "source": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
-  "source_name": "Claude Developer Platform Blog",
-  "tags": [
-   "Claude Code",
-   "claude-api",
-   "评测设计",
-   "Hillclimbing",
-   "Evals",
-   "AI Agent",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "介绍如何设计可信的 AI 评测，并通过 claude-api skill 的 build-eval 与 hillclimb 命令，在防止过拟合的同时自动优化性能和成本。中英双语全文。",
-  "cover": "articles/assets/claude-eval-design-hillclimbing/figure-06.png",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-29"
- },
- {
-  "title": "Jev最佳实践：手把手教你改进现有工作流",
-  "file": "articles/Jev最佳实践：手把手教你改进现有工作流.md",
-  "date": "2026-09-27",
-  "source": "https://x.com/chatgptastra/status/2104133852851843080",
-  "source_name": "X / 摸鱼巨匠🔨（@ChatGptAstra）",
-  "tags": [
-   "Jev",
-   "AI Agent",
-   "Agent Loop",
-   "工作流",
-   "模型路由",
-   "工具审查",
-   "自动化"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "一份将 Jev 嵌入现有 Agent 工作流的实践指南，覆盖决策层分工、Choice/Score/Noul、任务路由、人工审核、结果核验与长期运行机制。",
-  "cover": "articles/assets/x-2104133852851843080/cover.jpg",
-  "published_at": "2026-09-27"
- },
- {
-  "title": "使用 Claude Code：如何分配投入强度 / Using Claude Code: Spending your effort",
-  "file": "articles/使用 Claude Code：如何分配投入强度 — 中英双语.md",
-  "date": "2026-09-25",
-  "source": "https://x.com/trq212/status/2103576349499855160",
-  "source_name": "X / Thariq（@trq212）",
-  "tags": [
-   "Claude Code",
-   "Claude Opus 5.5",
-   "Fable 5.1",
-   "Effort",
-   "Terminal-Bench",
-   "软件工程",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "通过评测与实际实验解释 Claude Code 的投入强度设置，分析不同级别对速度、验证、边界测试、自主性和困难任务成功率的影响。中英双语全文。",
-  "cover": "articles/assets/x-2103576349499855160/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-26"
- },
- {
-  "title": "用 Pi 和 Jev 构建自定义智能体执行框架 / Building a Custom Harness with Pi and Jev",
-  "file": "articles/用 Pi 和 Jev 构建自定义智能体执行框架 — 中英双语.md",
-  "date": "2026-09-23",
-  "source": "https://x.com/omarsar0/status/2102762406204076532",
-  "source_name": "X / elvis（@omarsar0）",
-  "tags": [
-   "Pi SDK",
-   "Jev",
-   "Harness Engineering",
-   "AI Agent",
-   "模型路由",
-   "安全门控",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "从零构建基于 Pi SDK 与 Jev 的自定义智能体执行框架，覆盖工具安全门控、按请求选模、故障降级、答案验证、日志与阈值策略。中英双语全文。",
-  "cover": "articles/assets/x-2102762406204076532/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-24"
- },
- {
-  "title": "用 Jev 构建智能体执行框架 / Building a Harness with Jev",
-  "file": "articles/用 Jev 构建智能体执行框架 — 中英双语.md",
-  "date": "2026-09-18",
-  "source": "https://x.com/sydneyrunkle/status/2100754364545761643",
-  "source_name": "X / Sydney Runkle",
-  "tags": [
-   "Jev",
-   "LangChain",
-   "AI Agent",
-   "模型路由",
-   "智能体安全",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "介绍 TypeSafe AI 的高速低成本决策模型 Jev，解释 System One 模型、LangChain 集成、模型路由与工具风险拦截。中英双语全文。",
-  "cover": "articles/assets/x-2100754364545761643/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-19"
- },
- {
-  "title": "Gmail 全网最全使用指南：从注册到榨干",
-  "file": "articles/Gmail 全网最全使用指南：从注册到榨干.md",
-  "date": "2026-06-12",
-  "source": "https://x.com/noahduck283/status/2065224312039330181",
-  "tags": [
-   "Gmail",
-   "Google账号",
-   "邮箱管理",
-   "生产力",
-   "AI功能",
-   "隐私安全"
-  ],
-  "category": "工具与配置",
-  "quality": "S",
-  "summary": "一份从 Gmail 注册、安全设置和别名技巧，到收件箱自动整理、多账号分层、AI 功能、隐私、封号申诉与账号找回的完整使用指南。",
-  "cover": "articles/assets/x-2065224312039330181/cover.jpg",
-  "published_at": "2026-09-18"
- },
- {
-  "title": "Cloudflare 终极指南 / The Ultimate Cloudflare Guide",
-  "file": "articles/Cloudflare 终极指南 — 中英双语.md",
-  "date": "2026-09-16",
-  "source": "https://x.com/eliakuratli/status/2100178927528595912",
-  "tags": [
-   "Cloudflare",
-   "Workers",
-   "Durable Objects",
-   "D1",
-   "R2",
-   "AI Gateway",
-   "云计算",
-   "双语翻译"
-  ],
-  "category": "工具与配置",
-  "quality": "S",
-  "summary": "一份覆盖 Cloudflare 开发者平台的完整指南，解释 Workers、数据服务、AI、免费基础设施、真实成本、局限、账单风险与上手路径。中英双语全文。",
-  "cover": "articles/assets/x-2100178927528595912/cover.jpg",
-  "published_at": "2026-09-16"
- },
- {
-  "title": "HTML 小白从 0 到 1：学懂网页基础，再用 Agent 做出个人主页",
-  "file": "articles/HTML 小白从 0 到 1：学懂网页基础，再用 Agent 做出个人主页.md",
-  "date": "2026-08-06",
-  "date_kind": "collected",
-  "source": "https://x.com/AdrianPunk115/status/2083832138462605504",
-  "source_name": "X / Inbox",
-  "summary": "从 HTML、CSS、JavaScript 和项目结构入门，逐步用 Agent 制作并验收个人主页。",
-  "category": "工具与配置",
-  "tags": [
-   "Vibe Coding",
-   "教程"
-  ],
-  "quality": "A",
-  "cover": "articles/assets/inbox-2083832138462605504/00.jpg",
-  "published_at": "2026-09-13"
- },
- {
-  "title": "Vibe Coding 视觉词典（上篇）：布局、页面结构、导航与常用组件",
-  "file": "articles/Vibe Coding 视觉词典（上篇）：布局、页面结构、导航与常用组件.md",
-  "date": "2026-08-06",
-  "date_kind": "collected",
-  "source": "https://x.com/AdrianPunk115/status/2084538166577602899",
-  "source_name": "X / Inbox",
-  "summary": "梳理布局、页面结构、导航和常用组件，并提供可直接用于 AI 建站的提示词示例。",
-  "category": "工具与配置",
-  "tags": [
-   "Vibe Coding",
-   "教程"
-  ],
-  "quality": "A",
-  "cover": "articles/assets/inbox-2084538166577602899/00.jpg",
-  "published_at": "2026-09-13"
- },
- {
-  "title": "最近大火的 AI 岗位，FDE 到底是干嘛的？普通人怎么上车？",
-  "file": "articles/最近大火的 AI 岗位，FDE 到底是干嘛的？普通人怎么上车？.md",
-  "date": "2026-08-02",
-  "date_kind": "collected",
-  "source": "https://x.com/AdrianPunk115/status/2083090241683128626",
-  "source_name": "X / Inbox",
-  "summary": "介绍 FDE 的职责、AI 项目落地流程及从其他岗位转入这一方向的实践路径。",
-  "category": "AI 工程",
-  "tags": [
-   "FDE",
-   "AI应用",
-   "职业发展"
-  ],
-  "quality": "A",
-  "cover": "articles/assets/inbox-2083090241683128626/00.jpg",
-  "published_at": "2026-09-13"
- },
- {
-  "title": "Vibe Coding 零基础：讲清楚版本管理及工具对比 Git、GitHub 与 UGit",
-  "file": "articles/Vibe Coding 零基础：讲清楚版本管理及工具对比 Git、GitHub 与 UGit.md",
-  "date": "2026-07-10",
-  "date_kind": "collected",
-  "source": "https://x.com/ricouii/status/2074410118503145521",
-  "source_name": "X / Inbox",
-  "summary": "讲清 Git、GitHub 和可视化客户端的分工，以及与 AI 协作时的版本管理和恢复方法。",
-  "category": "工具与配置",
-  "tags": [
-   "Vibe Coding",
-   "教程"
-  ],
-  "quality": "A",
-  "cover": "articles/assets/inbox-2074410118503145521/00.jpg",
-  "published_at": "2026-09-13"
- },
- {
-  "title": "Vibe Coding 视觉词典（下篇）：滚动动作、提示加载、视觉风格与高级效果",
-  "file": "articles/Vibe Coding 视觉词典（下篇）：滚动动作、提示加载、视觉风格与高级效果.md",
-  "date": "2026-08-06",
-  "date_kind": "collected",
-  "source": "https://x.com/AdrianPunk115/status/2084932520953753985",
-  "source_name": "X / Inbox",
-  "summary": "解释滚动动作、反馈加载、视觉风格与高级效果，帮助准确描述网页交互需求。",
-  "category": "工具与配置",
-  "tags": [
-   "Vibe Coding",
-   "教程"
-  ],
-  "quality": "A",
-  "cover": "articles/assets/inbox-2084932520953753985/00.jpg",
-  "published_at": "2026-09-13"
- },
- {
-  "title": "万字长文：好图不是抽出来的，一文讲透如何把大神的作图工具，改成你自己的",
-  "file": "articles/万字长文：好图不是抽出来的，一文讲透如何把大神的作图工具，改成你自己的.md",
-  "date": "2026-09-12",
-  "source": "https://x.com/wattterdjiang/status/2098840772804268248",
-  "tags": [
-   "AI绘图",
-   "Skill",
-   "提示词工程",
-   "视觉设计",
-   "内容创作",
-   "工作流"
-  ],
-  "category": "创作与设计",
-  "quality": "S",
-  "summary": "拆解并改造大神作图 Skill 的完整方法：从触发词、工程骨架和经验规则，到负面提示框架、比喻成败目录、字体约束、反馈处理及按症状排错。",
-  "cover": "articles/assets/x-2098840772804268248/cover.jpg",
-  "published_at": "2026-09-13"
- },
- {
-  "title": "😤越改越烂！为什么 AI 自动修改 UI 总是翻车？「附终极解法」",
-  "file": "articles/😤越改越烂！为什么 AI 自动修改 UI 总是翻车？「附终极解法」.md",
-  "date": "2026-09-13",
-  "source": "https://x.com/lonely__mh/status/2099133528361628074",
-  "tags": [
-   "AI编程",
-   "UI复刻",
-   "视觉回归测试",
-   "Codex",
-   "Browser Automation",
-   "前端开发"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "复盘 AI 根据截图自动修改 UI 容易越改越差的原因，并给出目标截图、浏览器渲染、逐像素 Diff、诊断优先、保留历史最佳版本的闭环工作流。",
-  "cover": "articles/assets/x-2099133528361628074/cover.jpg",
-  "published_at": "2026-09-13"
- },
- {
-  "title": "2026 我的 Obsidian 完整分享",
-  "file": "articles/2026 我的 Obsidian 完整分享.md",
-  "date": "2026-09-04",
-  "source": "https://x.com/jackywine/status/2095750518941659567",
-  "tags": [
-   "Obsidian",
-   "知识管理",
-   "个人知识库",
-   "LLM-Wiki",
-   "AI工作流",
-   "笔记方法"
-  ],
-  "category": "知识管理",
-  "quality": "S",
-  "summary": "Jackywine 回顾六年 Obsidian 使用经验，系统讨论插件、链接优先、常青笔记、File over App、LLM-Wiki 与 AI 时代的人机协作知识库方法。",
-  "cover": "articles/assets/x-2095750518941659567/cover.jpg",
-  "published_at": "2026-09-12"
- },
- {
-  "title": "降低成本并提升 Claude Platform 性能 / Reducing cost and improving performance with Claude Platform",
-  "file": "articles/reducing-cost-and-improving-performance-with-claude-platform.md",
-  "date": "2026-09-08",
-  "source": "https://claude.com/blog/reducing-cost-and-improving-performance-with-claude-platform",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "双语翻译",
-   "Claude Platform",
-   "成本优化",
-   "性能优化"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "本文给出在 Claude Platform 中三类核心降本方法：提示词缓存管理、反模式指令清理与 effort 标定，并给出可复用的 claude-api 流程。",
-  "cover": "articles/assets/covers/ffef58c1dd44de6e.png",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-08"
- },
- {
-  "title": "Codex No.1教程:喝茶聊天谈合同，最速项目一天交付，代码称斤时代已经到来",
-  "file": "articles/Codex No.1教程:喝茶聊天谈合同，最速项目一天交付，代码称斤时代已经到来.md",
-  "date": "2026-09-05",
-  "source": "https://x.com/dashen_wang/status/2096157899554693239",
-  "tags": [
-   "Codex",
-   "多智能体",
-   "Agent",
-   "蜂群OS",
-   "AI工程",
-   "软件交付"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "一套用于真实软件接管、并发开发、自动测试与客户交付的 Codex 多智能体工程方法，涵盖控制面、AGENTS.md、任务 DAG、模型路由、Tailscale 权限、验收证据和系统自举。",
-  "cover": "articles/assets/x-2096157899554693239/cover.png",
-  "published_at": "2026-09-06"
- },
- {
-  "title": "拯救了我的大脑（以及未来）的写作习惯 / The writing habit that saved my brain (and my future)",
-  "file": "articles/拯救了我的大脑（以及未来）的写作习惯 — 中英双语.md",
-  "date": "2026-07-15",
-  "source": "https://x.com/thedankoe/status/2077513202527773093",
-  "tags": [
-   "Dan Koe",
-   "写作",
-   "学习",
-   "个人品牌",
-   "内容创作",
-   "创作者经济",
-   "双语翻译"
-  ],
-  "category": "知识管理",
-  "quality": "S",
-  "summary": "Dan Koe 讲述写作如何同时训练思考、学习与传播能力，并分享从捕捉灵感、搭建观点到跨平台分发的个人写作系统。中英双语全文。",
-  "cover": "articles/assets/x-2077513202527773093/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-05"
- },
- {
-  "title": "AI 工程技能图谱：使用编程智能体 / AI Engineering Skills Map: Using coding agents",
-  "file": "articles/AI 工程技能图谱：使用编程智能体 — 中英双语.md",
-  "date": "2026-09-04",
-  "source": "https://x.com/andrewyng/status/2095890279865721217",
-  "tags": [
-   "Andrew Ng",
-   "AI Engineering",
-   "Coding Agents",
-   "Agent",
-   "软件开发",
-   "AI 编程",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "Andrew Ng 总结使用编程智能体的 AI 工程技能图谱：从规划、执行到部署监控，并深入阐述引导工作流、启用智能体自主性、审查成果、定制环境和理解智能体基础五项核心能力。中英双语全文。",
-  "cover": "articles/assets/x-2095890279865721217/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-05"
- },
- {
-  "title": "重新思考 GPT-6 Astra 的 Skills 与提示词 / Rethinking skills and prompts for GPT-6 Astra",
-  "file": "articles/重新思考 GPT-6 Astra 的 Skills 与提示词 — 中英双语.md",
-  "date": "2026-09-04",
-  "source": "https://x.com/pvncher/status/2095991462416490862",
-  "tags": [
-   "GPT-6 Astra",
-   "Skills",
-   "AGENTS.md",
-   "Prompt Engineering",
-   "Codex",
-   "Agent",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "Eric Provencher 讨论 GPT-6 Astra 时代应如何重新审视技能文件、AGENTS.md、决策边界与持续执行规则：减少臃肿指令，采用渐进式披露，为不同模型保留合适自由度，并在任务开始前明确完成标准。中英双语全文。",
-  "cover": "articles/assets/x-2095991462416490862/cover.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-05"
- },
- {
-  "title": "Vibe Coding 零基础入门：六步工作流拆解",
-  "file": "articles/Vibe Coding 零基础入门：六步工作流拆解.md",
-  "date": "2026-09-04",
-  "source": "https://x.com/ricouii/status/2095695306633683048",
-  "tags": [
-   "Vibe Coding",
-   "AI 编程",
-   "Agent",
-   "AGENTS.md",
-   "DESIGN.md",
-   "产品设计",
-   "前端开发"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "RicoUI 以截图美化工具 RicoScreenshot 为案例，完整拆解从读懂项目、建立视觉规范、规划功能、开发实现、视觉与交互走查到测试上线的六步 Vibe Coding 工作流，并给出 AGENTS.md、DESIGN.md、TODO.md 和 DOCS 的落地方法。",
-  "cover": "articles/assets/x-2095695306633683048/cover.jpg",
-  "published_at": "2026-09-04"
- },
- {
-  "title": "有效商务代理剖析指南 / A guide to the anatomy of effective commerce agents",
-  "file": "articles/the-anatomy-of-effective-commerce-agents-双语.md",
-  "date": "2026-09-02",
-  "source": "https://claude.com/blog/the-anatomy-of-effective-commerce-agents",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "e-commerce",
-   "intelligent agents",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "本文梳理了高效商务代理的构成与实施路径：从任务路由、上下文管理到监控与治理，强调以可复用架构和高效工具协同提升执行质量。",
-  "cover": "articles/assets/covers/69c4059d64dbed33.png",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-02"
- },
- {
-  "title": "使用 Claude 构建商业智能体 / Building commerce agents with Claude",
-  "file": "articles/claude-for-commerce-agents-双语.md",
-  "date": "2026-09-02",
-  "source": "https://claude.com/blog/claude-for-commerce-agents",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "commerce agents",
-   "双语翻译",
-   "电子商务"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "本文给出基于 Claude 的商务代理落地框架，包括商家/购物两类代理蓝图、能力边界、提示词工程、工具与发布治理，适合面向电商场景快速起步。",
-  "cover": "articles/assets/covers/71b8d1605e00e97b.webp",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-09-02"
- },
- {
-  "title": "Anthropic 如何教授与学习 AI / Anthropic’s approach to teaching and learning AI",
-  "file": "articles/anthropic-approach-to-teaching-and-learning-ai-双语.md",
-  "date": "2026-08-20",
-  "source": "https://claude.com/blog/anthropics-approach-to-teaching-and-learning-ai",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "AI 教育",
-   "Claude Academy",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Anthropic 展示了如何用 Claude Academy 建立 AI 素养框架：把 AI 安全、判断和协同放在核心，通过持续学习与技能治理推动全民上手。",
-  "cover": "articles/assets/covers/0e58368189183ad3.png",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-08-29"
- },
- {
-  "title": "面向初创公司的 Claude Code 指南 / The Claude Code guide for startups",
-  "file": "articles/claude-code-startups-guide-双语.md",
-  "date": "2026-08-20",
-  "source": "https://claude.com/blog/claude-code-guide-for-startups",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Claude Code",
-   "AI Native SDLC",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "文章梳理了初创企业在 Claude Code 下的五条执行原则与实践清单，强调人人可参与、闭环验证、重建为常态以及内部产品先行再外部化。",
-  "cover": "articles/assets/covers/48b16f624adc3f9e.jpg",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-08-29"
- },
- {
-  "title": "使用 Computer use、Skills API 与 Files API 打造生产级智能体 / Build production agents with computer use, the Skills API, and the Files API",
-  "file": "articles/computer-use-skills-files-api-双语.md",
-  "date": "2026-08-20",
-  "source": "https://claude.com/blog/computer-use-skills-api-files-api",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Computer use",
-   "Skills API",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "更新发布了 Claude Platform 的 computer use、Skills API 与 Files API：支持可见界面软件操作、技能版本化以及文档读写闭环，面向生产环境构建可复用智能体。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-08-29"
- },
- {
-  "title": "AI-Native SDLC 手册 / The AI-Native SDLC playbook",
-  "file": "articles/the-ai-native-sdlc-playbook.md",
-  "date": "2026-08-21",
-  "source": "https://claude.com/blog/the-ai-native-sdlc-playbook",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "AI Native SDLC",
-   "软件工程",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "提出 AI-Native SDLC 的六阶段重构方法：在 plan/design/build/test/deploy/maintain 中通过 intent/spec/plan 等可追溯工件、hooks、审核与回路实现从人工主导到可控自动化。",
-  "cover": "articles/assets/covers/6d43c76f94da789e.png",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-08-29"
- },
- {
-  "title": "都 Agent 时代了，我还是想分享给你这 12 个我最常用的 Prompt",
-  "file": "articles/都 Agent 时代了，我还是想分享给你这 12 个我最常用的 Prompt.md",
-  "date": "2026-08-29",
-  "source": "https://x.com/khazix0918/status/2090726395035156964",
-  "tags": [
-   "Prompt",
-   "AI",
-   "深度思考",
-   "学习方法",
-   "问题解决",
-   "决策",
-   "人生设计"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "数字生命卡兹克重新整理的 12 个常用 Prompt，覆盖问清问题、学习、解决问题、决策和认识自己五类场景，包括苏格拉底式提问、双层解释、横纵分析、事实核查、第一性原理、双向钢人论证、天赋挖掘与人生设计等完整模板。",
-  "cover": "articles/assets/x-2090726395035156964/image-1.jpg",
-  "published_at": "2026-08-28"
- },
- {
-  "title": "如何超过大多数人",
-  "file": "articles/如何超过大多数人.md",
-  "date": "2026-08-19",
-  "source": "https://coolshell.cn/articles/19464.html",
-  "tags": [
-   "酷壳",
-   "CoolShell",
-   "陈皓",
-   "成长",
-   "认知",
-   "方法论"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "陈皓（左耳朵耗子）的经典文章：先以反讽手法列出大众是如何被信息茧房、碎片学习、加班文化困在底层的，再从认知（信息渠道/质量/密度）、知识（知识树/缘由/方法套路）、技能（精益求精/犯错/切磋）、领导力（天赋/兴趣/习惯/勤奋）四个维度给出超过大多数人的正道。",
-  "cover": "articles/assets/coolshell-competition.png",
-  "published_at": "2026-08-19"
- },
- {
-  "title": "最大化 Claude Code 会话的价值 / Maximizing the value of your Claude Code sessions",
-  "file": "articles/maximizing-the-value-of-your-claude-code-sessions.md",
-  "date": "2026-08-14",
-  "source": "https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Claude Code",
-   "提示缓存",
-   "token 成本",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Claude Code 官方指南：从模型选择、输入/输出 token 与提示缓存的计价原理，到 /clear、/compact、@提及文件和子代理等降低会话成本的实操技巧。",
-  "cover": "articles/assets/covers/8831610e068d0a11.png",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-08-14"
- },
- {
-  "title": "Herdr 软件全面调研与使用教程",
-  "file": "articles/herdr-software-guide.md",
-  "date": "2026-08-10",
-  "source": "https://github.com/joeseesun/herdr-guide/blob/main/Herdr_%E8%BD%AF%E4%BB%B6%E5%85%A8%E9%9D%A2%E8%B0%83%E7%A0%94%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.md",
-  "tags": [
-   "Herdr",
-   "AI 编程代理",
-   "终端复用器",
-   "Claude Code",
-   "Codex",
-   "工具评测",
-   "教程"
-  ],
-  "category": "工具与配置",
-  "quality": "A",
-  "summary": "Herdr 全面调研与 15 分钟上手教程：作为 AI 编程代理终端复用器，它把多个 Claude Code、Codex 等命令行代理变成可扫描的注意力队列，支持终端关闭后进程继续运行、SSH 远程与手机查看、代理互调与 Git Worktree 隔离；附安装、快捷键、推荐布局、隐私安全与最终评分。",
-  "cover": "",
-  "published_at": "2026-08-10"
- },
- {
-  "title": "在生产环境中运行自动模式 / Running auto mode in production",
-  "file": "articles/claude-code-auto-mode-in-production.md",
-  "date": "2026-08-07",
-  "source": "https://claude.com/blog/auto-mode-in-production",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Claude Code",
-   "自动模式",
-   "Auto mode",
-   "企业实践",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Nuro、Gusto 与 Garner Health 三家团队分享将 Claude Code 自动模式作为生产环境日常默认的实践：从驱动隔夜研究 agent、消除权限疲劳到构建标准化软件开发生命周期，在速度与安全之间取得平衡。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-08-07"
- },
- {
-  "title": "Claude 成本可见性与管控指南 / A guide to cost visibility and control in Claude",
-  "file": "articles/claude-cost-visibility-and-control.md",
-  "date": "2026-08-04",
-  "source": "https://claude.com/blog/a-guide-to-cost-visibility-and-control-in-claude",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Claude Enterprise",
-   "成本管控",
-   "Cost Control",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "面向 IT 管理员的 Claude Enterprise 成本管控指南：访问控制、模型控制、硬性支出上限，以及 API 侧的提示词缓存、批处理、effort 参数与 advisor 策略。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-08-05"
- },
- {
-  "title": "Claude 模型详解：为你的使用场景选择最佳模型 / Claude models explained: choosing the best model for your use case",
-  "file": "articles/claude-models-explained.md",
-  "date": "2026-07-24",
-  "source": "https://claude.com/blog/claude-models-explained-choosing-the-best-model-for-your-use-case",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Mythos",
-   "Fable",
-   "Opus",
-   "Sonnet",
-   "Haiku",
-   "Model Selection",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "从 Mythos/Fable 到 Opus、Sonnet 和 Haiku，详解各模型系列的特点、选择策略、顾问策略和评估方法。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-07-25"
- },
- {
-  "title": "Claude 5 代模型上下文工程的新规则 / The new rules of context engineering for Claude 5 generation models",
-  "file": "articles/context-engineering-new-rules.md",
-  "date": "2026-07-24",
-  "source": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Context Engineering",
-   "System Prompt",
-   "Claude Code",
-   "Skills",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Anthropic 删除了 80% 的 Claude Code 系统提示词，教你如何为新一代 Claude 5 模型做上下文工程：从给规则到让模型运用判断力。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-07-25"
- },
- {
-  "title": "在 Claude Code 中使用 Skills 构建验证循环 / Building verification loops in Claude Code with skills",
-  "file": "articles/verification-loops-claude-code-skills.md",
-  "date": "2026-07-22",
-  "source": "https://claude.com/blog/building-verification-loops-in-claude-code-with-skills",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Claude Code",
-   "Skills",
-   "Verification",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "将手动检查转化为 Claude Code Skills，让 Claude 自行闭环验证反馈，涵盖内置验证、自定义 Skill 编写与嵌入/链式/PR 三种触发模式。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-07-22"
- },
- {
-  "title": "Anthropic 如何保护其 AI 原生软件开发生命周期 / How Anthropic secures its AI-native software development lifecycle",
-  "file": "articles/anthropic-secures-ai-native-sdlc.md",
-  "date": "2026-07-22",
-  "source": "https://claude.com/blog/how-anthropic-secures-its-ai-native-software-development-lifecycle",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "双语翻译",
-   "Security",
-   "SDLC",
-   "Claude Code",
-   "Enterprise AI"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Anthropic 副首席信息安全官 Jason Clinton 介绍安全工程团队如何保护一个 AI 编写了 80% 合并代码的 SDLC，涵盖规划、编码、CI、CD、监控和治理各阶段的安全策略与持久原则。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-07-22"
- },
- {
-  "title": "选择 Claude 模型与努力等级 / Choosing a Claude model and effort level in Claude Code",
-  "file": "articles/选择 Claude 模型与努力等级.md",
-  "date": "2026-07-07",
-  "source": "https://claude.com/blog/claude-model-and-effort-level-in-claude-code",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Claude Code",
-   "双语翻译",
-   "AI Engineering",
-   "最佳实践"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Claude Code 的模型选择与努力等级详解：模型决定能力范围，努力控制工作深度，从默认设置开始按需调整。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-07-20"
- },
- {
-  "title": "Claude Fable 5 实战指南：发现你的未知 / A field guide to Claude Fable 5: Finding your unknowns",
-  "file": "articles/claude-fable-finding-unknowns.md",
-  "date": "2026-07-06",
-  "source": "https://claude.com/blog/a-field-guide-to-claude-fable-finding-your-unknowns",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Fable",
-   "双语翻译",
-   "AI Engineering",
-   "最佳实践"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "把 Claude Fable 5 当作未知发现引擎来使用，用 MapReduce 形式构建工作流，让 Fable 探索发现而其他模型实现细节。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-07-20"
- },
- {
-  "title": "零风险并非职责所在：CISO 的智能体 AI 指南 / Zero risk isn't the job: a CISO's guide to agentic AI",
-  "file": "articles/零风险并非职责所在 CISO 的智能体 AI 指南.md",
-  "date": "2026-07-17",
-  "source": "https://claude.com/blog/ciso-guide-to-agentic-ai",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "CISO",
-   "安全",
-   "智能体",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Anthropic 副 CISO Jason Clinton 分享评估智能体 AI 安全风险的框架、四大关键问题以及 Claude Cowork 的安全控制措施。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-07-19"
- },
- {
-  "title": "A Field Guide to Fable：找到你的未知项 / A Field Guide to Fable: Finding Your Unknowns",
-  "file": "articles/A Field Guide to Fable：找到你的未知项.md",
-  "date": "2026-07-04",
-  "source": "https://x.com/trq212/status/2073100352921215386",
-  "tags": [
-   "Claude",
-   "Fable",
-   "Agentic Coding",
-   "双语翻译"
-  ],
-  "category": "AI 工程",
-  "quality": "A",
-  "summary": "一篇关于如何在 Agentic Coding 中识别 known knowns、known unknowns、unknown knowns 与 unknown unknowns，并通过盲点扫描、原型、访谈、参考资料和实现笔记提升 Claude/Fable 工作质量的双语文章。",
-  "cover": "articles/assets/covers/a53c307ccfc72160.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-07-07"
- },
- {
-  "title": "刚刚，Hermes 上线 /learn 模式：从任何资料提炼 Skill",
-  "file": "articles/刚刚，Hermes 上线 _learn 模式：从任何资料提炼 Skill.md",
-  "date": "2026-06-24",
-  "source": "https://x.com/DracoVibeCoding/status/2069671865518633088",
-  "tags": [
-   "Hermes",
-   "Skills",
-   "learn 模式",
-   "OpenCli"
-  ],
-  "category": "AI 工程",
-  "quality": "A",
-  "summary": "Hermes /learn 模式示例：从 GitHub 仓库学习并提炼 Skill，再结合 OpenCli 抓取微信公众号专辑文章。",
-  "cover": "articles/assets/covers/6f89fb837df3fd98.jpg",
-  "published_at": "2026-07-07"
- },
- {
-  "title": "AI 能力试验台工程化：把 Skill、Prompt、Harness 变成可复用流程",
-  "file": "articles/AI 能力试验台工程化：把 Skill、Prompt、Harness 变成可复用流程.md",
-  "date": "2026-06-06",
-  "source": "https://chatgpt.com/g/g-p-69ef420d98548191aba106931f0a88a3/c/6a23c58f-8a44-832f-88cf-237c08f13e51",
-  "tags": [
-   "工程化",
-   "Prompt",
-   "Skill",
-   "Harness",
-   "AI Capability Lab"
-  ],
-  "category": "AI 工程",
-  "quality": "A",
-  "summary": "关于如何把网上发现的 Skill、Prompt、Harness 纳入固定试验台，以统一输入、统一运行、统一观察、统一沉淀的方式工程化试用 AI 能力。",
-  "cover": "",
-  "published_at": "2026-07-07"
- },
- {
-  "title": "Agent identity（代理身份）：Claude Tag 中自主、团队级 AI 的新访问模型 / Agent Identity in Claude Tag: A New Access Model for Autonomous, Team-Wide AI",
-  "file": "articles/claude-tag-agent-identity-access-model.md",
-  "date": "2026-06-24",
-  "source": "https://claude.com/blog/agent-identity-access-model",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Claude Tag",
-   "Agent Identity",
-   "Security",
-   "Enterprise",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Claude Tag 引入了一个全新的代理身份（agent identity）访问模型，让 Claude 在共享频道中以自己的身份行动，而不是代表单个用户，从而实现安全、自主、跨系统的多人 AI 协作。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-23"
- },
- {
-  "title": "从 OpenClaw 到 FastClaw：如何设计优秀的多 Agent 架构",
-  "file": "articles/从 OpenClaw 到 FastClaw：如何设计优秀的多 Agent 架构.md",
-  "date": "2026-06-22",
-  "source": "https://x.com/idoubicc/status/2069014328037330953",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "OpenClaw",
-   "FastClaw",
-   "Agent",
-   "架构设计"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "从 OpenClaw 的单体架构到 FastClaw 的云原生设计，深度拆解多 Agent 框架的核心挑战：多租户隔离、存算分离、插件隔离、Fallback 容错和 Token 管理，总结五条 Agent 基础设施设计经验。",
-  "cover": "articles/assets/covers/5e25e7a359cbc81d.jpg",
-  "published_at": "2026-06-22"
- },
- {
-  "title": "Goal + Loop + Workflows 三大利器",
-  "file": "articles/Goal Loop Workflows 三大利器.md",
-  "date": "2026-06-20",
-  "source": "https://x.com/PandaTalk8/status/2065714368071745710",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "Claude Code",
-   "Agent",
-   "Goal",
-   "Loop",
-   "Workflows"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "深度解析 Claude Code 中 /goal、/loop、/workflows 三个命令的本质区别：一个管终点、一个管节奏、一个管规模，并列出五种高频错误用法和正确选择框架。",
-  "cover": "articles/assets/covers/b18f4d2c72c64fd1.jpg",
-  "published_at": "2026-06-20"
- },
- {
-  "title": "驾驭 Claude Code：CLAUDE.md、Skills、Hooks、Rules、Subagents 等七种定制方法 / Steering Claude Code: CLAUDE.md files, skills, hooks, rules, subagents and more",
-  "file": "articles/Claude Code 定制指南.md",
-  "date": "2026-06-18",
-  "source": "https://claude.com/blog/steering-claude-code-skills-hooks-rules-subagents-and-more",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Claude Code",
-   "Skills",
-   "Hooks",
-   "Subagents",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Claude Code 提供七种指令定制方法：CLAUDE.md、Rules、Skills、Subagents、Hooks、输出风格和系统提示追加，各有不同的加载时机、持久性和上下文成本。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-18"
- },
- {
-  "title": "零成本副业新风口：用AI帮人改简历赚钱",
-  "file": "零成本副业新风口：用AI帮人改简历赚钱.md",
-  "date": "2026-06-10",
-  "source": "https://x.com/better_christal/status/2064551425087352868",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "AI副业",
-   "简历优化",
-   "Claude"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "2026年5月一个小红书账号靠发简历对比图文月入2.5万+，本文拆解了Claude+DeepSeek-R1双链路、24小时交付SOP、三档定价策略和完整引流流程。",
-  "cover": "articles/assets/covers/ec5cc77c102447df.jpg",
-  "published_at": "2026-06-11"
- },
- {
-  "title": "段永平说，买股票就是买公司：从投资原理到实践框架",
-  "file": "段永平说，买股票就是买公司：从投资原理到实践框架.md",
-  "date": "2026-06-11",
-  "source": "https://chatgpt.com/g/g-p-69520e7fabc08191babad8c1d3faa4c6/c/6a2a0e40-f630-8330-9096-96bbc37aa610",
-  "tags": [
-   "AI",
-   "投资",
-   "段永平",
-   "价值投资",
-   "ETF"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "深入解读段永平“买股票就是买公司”的投资理念，结合巴菲特指数基金推荐，提供普通投资者可执行的个股+ETF双框架，含A股行业ETF低谷布局策略。",
-  "cover": "",
-  "published_at": "2026-06-11"
- },
- {
-  "title": "代理式交互界面的演进：基于 Claude Managed Agents 构建 / The evolution of agentic surfaces: building with Claude Managed Agents",
-  "file": "building-with-claude-managed-agents.md",
-  "date": "2026-06-10",
-  "source": "https://claude.com/blog/building-with-claude-managed-agents",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "双语翻译",
-   "Claude Managed Agents",
-   "Agent 架构",
-   "Agent SDK"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Anthropic Applied AI 团队详解 Claude 代理架构的演进历程：从简单 API 到 Agent SDK，再到将大脑与双手解耦的 Managed Agents，涵盖凭证安全、延迟优化、会话持久化和企业客户实战案例。",
-  "cover": "articles/assets/covers/62763b291dbbb842.png",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-10"
- },
- {
-  "title": "一行命令，让所有Agent共享大脑",
-  "file": "一行命令，让所有Agent共享大脑.md",
-  "date": "2026-06-10",
-  "source": "https://x.com/Zesee/status/2064629321562517662",
-  "tags": [
-   "AI",
-   "Agent",
-   "MemOS",
-   "记忆共享",
-   "效率工具"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "作者分享如何通过 MemOS CLI 打通多个 AI 工具（Claude Code、Cursor、Codex 等）的记忆，实现一行命令让所有 Agent 共享同一个大脑。",
-  "cover": "articles/assets/covers/157330e1ae493144.jpg",
-  "published_at": "2026-06-11"
- },
- {
-  "title": "用 Claude 为 Apple 平台构建智能应用 / Building intelligent apps for Apple platforms with Claude in the Foundation Models framework",
-  "file": "claude-for-foundation-models.md",
-  "date": "2026-06-08",
-  "source": "https://claude.com/blog/claude-for-foundation-models",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "双语翻译",
-   "Apple",
-   "Foundation Models"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Anthropic 发布 Swift package，让 Apple 开发者通过 Foundation Models framework 将复杂推理、代码生成和结构化响应交给 Claude。",
-  "cover": "articles/assets/covers/93652fcc5472b713.jpg",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-09"
- },
- {
-  "title": "运营 AI 原生工程组织 / Running an AI-native engineering org",
-  "file": "running-an-ai-native-engineering-org.md",
-  "date": "2026-06-03",
-  "source": "https://claude.com/blog/running-an-ai-native-engineering-org",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "双语翻译",
-   "Claude Code"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Claude Code 团队分享在智能体编码成为默认工作方式后，工程规划、代码审查、团队结构与流程指标如何重塑。",
-  "cover": "articles/assets/covers/6ae5625f88d333fa.jpg",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "为每项任务配备 Harness：Claude Code 中的动态工作流 / A harness for every task: dynamic workflows in Claude Code",
-  "file": "a-harness-for-every-task-dynamic-workflows-in-claude-code.md",
-  "date": "2026-06-02",
-  "source": "https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "双语翻译",
-   "Claude Code"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Anthropic 介绍 Claude Code 动态工作流如何按任务即时生成多智能体 harness，并总结适用模式、场景和实践建议。",
-  "cover": "articles/assets/covers/15e2f087fc299978.jpg",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "构建 Claude Code 的经验：我们如何使用 Skills",
-  "file": "构建 Claude Code 的经验：我们如何使用 Skills.md",
-  "date": "2026-06-05",
-  "source": "https://x.com/riba2534/status/2062496438630965457",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "原文链接： Lessons from building Claude Code: How we use skills https://claude.com/blog/lessons-from-building-claud…",
-  "cover": "articles/assets/covers/8dc97e8336608b58.jpg",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "打造0-1爆款文章工作流：我用这套方法10篇爆了8篇 !一次性教会你！",
-  "file": "打造0-1爆款文章工作流：我用这套方法10篇爆了8篇 !一次性教会你！.md",
-  "date": "2026-06-05",
-  "source": "https://x.com/berryxia/status/2062740189588701316",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "兄弟们都知道，我做 AI 博主已经一年多时间了。日常其实最头疼的并不是“写”本身， 更多的是从选题、查资料到写文章、配图、排版这一整个流程。 一个人干完这些，写好一篇文章起码要半天到一天的时间打底。 现在随着 AI 时代…",
-  "cover": "articles/assets/covers/23162f5eabb2d540.jpg",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "十分钟构建个人工作流，仅仅需要一个 Claude Code（CodeX）！",
-  "file": "十分钟构建个人工作流，仅仅需要一个 Claude Code（CodeX）！.md",
-  "date": "2026-06-05",
-  "source": "https://x.com/ZionFeng3364/status/2062702195750191182",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "你每天在重复做的事——写文章、审查代码、分析数据、生成报告，其实都可以变成一句话搞定。 不是夸张。是因为我把整个流程固化成了一个 Skill。 Claude Code 不只是写代码的工具。它是一个可以通过 Skill 无…",
-  "cover": "articles/assets/covers/f345f44df7d93a96.jpg",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "Vibe Coding 零基础指南：rico-md 实战案例教程",
-  "file": "Vibe Coding 零基础指南：rico-md 实战案例教程.md",
-  "date": "2026-06-05",
-  "source": "https://x.com/ricouii/status/2062724435329810547",
-  "tags": [
-   "X Article",
-   "Inbox"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "一、从简单的项目开始 上一篇（一）我们理清了基础概念——前端/后端/数据库的分工、框架和组件库、AI 工具选择，还简单提了一下 PRD 和 Vibe Coding 的核心技巧。 4月29日 但概念终究是概念。 \"道理我都…",
-  "cover": "articles/assets/covers/1d68ab2084cf80c2.jpg",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "Hermes Agent 入门指南：如何用辅助模型提升 Agent 效率「结尾附配置」",
-  "file": "Hermes Agent 入门指南：如何用辅助模型提升 Agent 效率「结尾附配置」.md",
-  "date": "2026-06-05",
-  "source": "https://x.com/Lonely__MH/status/2062368928148701584",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "这篇是 Hermes Agent 入门系列的续篇，主要聊聊 Auxiliary Models（辅助模型） 的配置与使用。 很多刚接触 Agent 的朋友，容易默认“什么任务都丢给主模型”。但实际上，很多杂活、重复任务，完…",
-  "cover": "articles/assets/covers/ae9f0eea22178f37.jpg",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "如何构建在您睡觉时运行的人工智能工作流程 / HOW TO BUILD AI WORKFLOWS THAT RUN WHILE YOU SLEEP",
-  "file": "HOW TO BUILD AI WORKFLOWS THAT RUN WHILE YOU SLEEP.md",
-  "date": "2026-06-05",
-  "source": "https://x.com/mikenevermiss/status/2062441790112764214",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "双语翻译",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "There are 5 workflow types worth your time right now. 译：现在有 5 种工作流程类型值得您花时间。 Everything else is still experime…",
-  "cover": "articles/assets/covers/5c52f4e335080cf4.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "构建云代理基础设施有何不同以及我们学到了什么 / Building cloud agent infrastructure what's different, and what we learned",
-  "file": "Building cloud agent infrastructure what's different, and what we learned.md",
-  "date": "2026-06-05",
-  "source": "https://x.com/intuitiveml/status/2062699747224568212",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "双语翻译",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "Most agent frameworks today assume a desktop. One user, one machine, one process. The agent runs while the lap…",
-  "cover": "articles/assets/covers/2e61001fb3295fbf.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "我每天使用的 7 个克劳德项目改变了我的工作方式 / 7 Claude Projects I Use Every Day That Changed How I Work",
-  "file": "7 Claude Projects I Use Every Day That Changed How I Work.md",
-  "date": "2026-06-05",
-  "source": "https://x.com/0xMortyx/status/2062496856811229235",
-  "tags": [
-   "X Article",
-   "Inbox",
-   "双语翻译",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "Claude Projects are the most underused feature on claude.ai https://claude.ai/ . Most people don't use them at…",
-  "cover": "articles/assets/covers/2d4815635cf6367d.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-05"
- },
- {
-  "title": "构建 Claude Code 的教训：我们如何使用技能 / Lessons from building Claude Code: How we use skills",
-  "file": "构建-claude-code-技能的经验教训.md",
-  "date": "2026-06-03",
-  "source": "https://claude.com/blog/lessons-from-building-claude-code-how-we-use-skills",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "双语翻译",
-   "Claude Code",
-   "Skill"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Anthropic 内部数百个技能的使用经验总结，将技能分为九大类别，分享制作、分发和管理技能的最佳实践。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-03"
- },
- {
-  "title": "Anthropic 如何用 Claude 实现自助数据分析 / How Anthropic enables self-service data analytics with Claude",
-  "file": "anthropic-用-claude-实现自助数据分析.md",
-  "date": "2026-06-03",
-  "source": "https://claude.com/blog/how-anthropic-enables-self-service-data-analytics-with-claude",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "双语翻译",
-   "数据分析",
-   "Enterprise AI"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Anthropic 数据科学团队分享如何用 Claude Code Skills 实现 95% 业务分析查询自动化，并详解三个失败模式和 agent 分析栈。",
-  "cover": "",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-06-03"
- },
- {
-  "title": "A harness for every task dynamic workflows in Claude Code",
-  "file": "A harness for every task dynamic workflows in Claude Code.md",
-  "date": "2026-06-03",
-  "source": "https://x.com/trq212/status/2061907337154367865",
-  "tags": [
-   "Claude Code",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "Last week, we released dynamic workflows in Claude Code. Claude can now write its own…",
-  "cover": "articles/assets/covers/29a9210be5baf044.jpg",
-  "published_at": "2026-06-03"
- },
- {
-  "title": "How to master Dynamic Workflows in Claude Code 6 patterns and 14 steps Anthropic engineers actually",
-  "file": "How to master Dynamic Workflows in Claude Code 6 patterns and 14 steps Anthropic engineers actually.md",
-  "date": "2026-06-03",
-  "source": "https://x.com/0xCodez/status/2062127385923776831",
-  "tags": [
-   "Claude Code"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "Most Claude Code users still write their workflows by hand. They chain prompts, copy …",
-  "cover": "articles/assets/covers/5178061e14f46750.jpg",
-  "published_at": "2026-06-03"
- },
- {
-  "title": "Pi Coding Agent 最全面指南（完美支持goal）",
-  "file": "Pi Coding Agent 最全面指南（完美支持goal）.md",
-  "date": "2026-06-03",
-  "source": "https://x.com/wquguru/status/2056235143623495975",
-  "tags": [
-   "Claude Code",
-   "Agent",
-   "Skill"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "如果你已经习惯 Claude Code，Pi 第一眼不会显得更省心。Claude Code 的优势是把 subagents、Plan Mode、MCP、权限、上下文压缩、…",
-  "cover": "articles/assets/covers/97023ca3f7f02ad0.jpg",
-  "published_at": "2026-06-03"
- },
- {
-  "title": "个人 Agent 搭建完整合集：从 Vibe Coding 到每天都在用的个人工作系统",
-  "file": "个人 Agent 搭建完整合集：从 Vibe Coding 到每天都在用的个人工作系统.md",
-  "date": "2026-06-03",
-  "source": "https://x.com/Xudong07452910/status/2062087939547332948",
-  "tags": [
-   "OpenClaw",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "写在前面：这是一篇个人 Agent 搭建 和 Vibe Coding 方法的合集。",
-  "cover": "articles/assets/covers/82d8807482b39d8d.jpg",
-  "published_at": "2026-06-03"
- },
- {
-  "title": "Paul Graham, Founder of Y Combinator, Live from Stockholm",
-  "file": "Paul Graham, Founder of Y Combinator, Live from Stockholm.md",
-  "date": "2026-05-31",
-  "source": "https://www.youtube.com/watch?v=QHJkUw31YX8",
-  "tags": [
-   "AI",
-   "收藏"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "Paul Graham, the Founder of Y Combinator, speaks live from Stockholm Waterfront Congr…",
-  "cover": "articles/assets/covers/8f0cfc262f0f23c6.jpg",
-  "published_at": "2026-05-31"
- },
- {
-  "title": "趨勢交易全攻略",
-  "file": "趨勢交易全攻略.md",
-  "date": "2026-05-31",
-  "source": "https://www.youtube.com/watch?v=MTmz6OLCykc",
-  "tags": [
-   "AI",
-   "收藏"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "關於趨勢交易，你需要了解的一切。不論你是初學者還是老司機，看完這期視節目，我相信你一定會對趨勢有全新的認知。以後應對某一類的趨勢，就可以按圖索驥，做到心中有譜。 ————…",
-  "cover": "articles/assets/covers/f882f75258905aa6.jpg",
-  "published_at": "2026-05-31"
- },
- {
-  "title": "如何写一个真正能用的 Claude Skill",
-  "file": "如何写一个真正能用的 Claude Skill.md",
-  "date": "2026-05-30",
-  "source": "https://x.com/max_ai_max/status/2060221653259547069",
-  "tags": [
-   "Skill",
-   "提示词"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "很多人第一次看到 SKILL.md 都会觉得\"不就是把提示词写成文件吗\"。写完一两个之后才发现：写得潦草的 skill 要么根本不被触发，要么触发了反而帮倒忙——把上下文…",
-  "cover": "articles/assets/covers/259edc7f0f435068.jpg",
-  "published_at": "2026-05-30"
- },
- {
-  "title": "Anthropic 刚发了创始人手册。读完我把自己的产品 pivot 了",
-  "file": "Anthropic 刚发了创始人手册。读完我把自己的产品 pivot 了.md",
-  "date": "2026-05-26",
-  "source": "https://x.com/stometaverse/status/2058910157283962997",
-  "tags": [
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "20260525，读完了 Anthropic 刚发的《The Founder's Playbook: Building an AINative Startup》。35 页…",
-  "cover": "articles/assets/covers/b48c647fe067d759.jpg",
-  "published_at": "2026-05-26"
- },
- {
-  "title": "GBRAIN 深度解读：YC 掌门人打造的 AI 知识引擎",
-  "file": "GBRAIN 深度解读：YC 掌门人打造的 AI 知识引擎.md",
-  "date": "2026-05-26",
-  "source": "https://x.com/PandaTalk8/status/2058755496522514853",
-  "tags": [
-   "知识图谱"
-  ],
-  "category": "知识管理",
-  "quality": "A",
-  "summary": "GBrain 是 Y Combinator 现任 CEO Garry Tan 开源的个人知识管理系统。项目地址：github.com/garrytan/gbrain。它的…",
-  "cover": "articles/assets/covers/255affd7a9a8db2b.jpg",
-  "published_at": "2026-05-26"
- },
- {
-  "title": "Skill 工程设计指南（3天口播内容skill系统完整搭建复盘），新手友好，后附口播获客github网址，开源分享",
-  "file": "Skill 工程设计指南（3天口播内容skill系统完整搭建复盘），新手友好，后附口播获客github网址，开源分享.md",
-  "date": "2026-05-26",
-  "source": "https://x.com/Astronaut_1216/status/2059180933614330328",
-  "tags": [
-   "Claude Code",
-   "Agent",
-   "Skill",
-   "提示词"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "Skill 不是一段提示词。Skill 是一个有状态、有流程、有知识库、有自检机制的内容生产系统。",
-  "cover": "articles/assets/covers/59233c15454ebf72.jpg",
-  "published_at": "2026-05-26"
- },
- {
-  "title": "从 Prompt 到 Harness：Agent 工程真正的分水岭（小白友好版）",
-  "file": "从 Prompt 到 Harness：Agent 工程真正的分水岭（小白友好版）.md",
-  "date": "2026-05-26",
-  "source": "https://x.com/knoYee_/status/2059252983523934371",
-  "tags": [
-   "Claude Code",
-   "Agent",
-   "Skill",
-   "提示词"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "我们经常花很长时间调 Prompt，只为让 Agent 在项目中的表现更稳定。",
-  "cover": "articles/assets/covers/158fcb4d175914a0.jpg",
-  "published_at": "2026-05-26"
- },
- {
-  "title": "从 Prompt 到 Harness：如何理解 LLM Engineering",
-  "file": "从 Prompt 到 Harness：如何理解 LLM Engineering.md",
-  "date": "2026-05-26",
-  "source": "https://x.com/yan5xu/status/2059117572826746979",
-  "tags": [
-   "AI",
-   "收藏"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "虽然 LLM 应用的历史始于 2022 年 ChatGPT 问世，但工程实践已经从 Prompt Engineering，经历 Context Engineering，发…",
-  "cover": "",
-  "published_at": "2026-05-26"
- },
- {
-  "title": "怎么使用 Codex 和 Claude Code 重构前端 UI",
-  "file": "怎么使用 Codex 和 Claude Code 重构前端 UI.md",
-  "date": "2026-05-26",
-  "source": "https://x.com/leon7hao/status/2059191435753410630",
-  "tags": [
-   "Claude Code"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "Lody 由于底层技术栈和人力的原因，完全使用 Web 来统一构建的网页端、桌面端和移动端。最开始只做了网页端，后续慢慢添加了桌面端和移动端，同时又是几乎在 vibe c…",
-  "cover": "articles/assets/covers/8fad0244a6e8b37e.jpg",
-  "published_at": "2026-05-26"
- },
- {
-  "title": "改源代码",
-  "file": "改源代码.md",
-  "date": "2026-05-26",
-  "source": "https://x.com/jianshuo/status/2059197567456666012",
-  "tags": [
-   "Skill"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "今天下午，我在一个叫 SKILL.md 的文件里改了一行字。",
-  "cover": "articles/assets/covers/688e338aba6a7833.jpg",
-  "published_at": "2026-05-26"
- },
- {
-  "title": "Agentic Design Patterns：一本让我重新理解\"Agent 到底是什么\"的书",
-  "file": "Agentic Design Patterns：一本让我重新理解_Agent 到底是什么_的书.md",
-  "date": "2026-05-24",
-  "source": "https://x.com/yanhua1010/status/2058552177912947044",
-  "tags": [
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "Antonio Gullí 是 Google 的工程总监。他写了本 453 页的书，把 AI Agent 开发拆成了 21 种设计模式。",
-  "cover": "articles/assets/covers/2d10c22dd551abbe.jpg",
-  "published_at": "2026-05-24"
- },
- {
-  "title": "Markdown正在变成AI的语言，而HTML正在变成你的",
-  "file": "Markdown正在变成AI的语言，而HTML正在变成你的.md",
-  "date": "2026-05-24",
-  "source": "https://x.com/Pluvio9yte/status/2058008355353108654",
-  "tags": [
-   "HTML"
-  ],
-  "category": "工具与配置",
-  "quality": "A",
-  "summary": "Markdown正从“人类友好的写作语法”演变为“AI最优的序列化协议”，而HTML则重新成为人类消费复杂信息的默认UI层。",
-  "cover": "articles/assets/covers/167a8816f5f6ab0e.jpg",
-  "published_at": "2026-05-24"
- },
- {
-  "title": "为什么你的agent项目总是难以落地",
-  "file": "为什么你的agent项目总是难以落地.md",
-  "date": "2026-05-24",
-  "source": "https://x.com/anorth_chen/status/2058554497333407927",
-  "tags": [
-   "Claude Code",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "绝大部分agent项目在拿到业务正反馈之前，就被耗死在了手搓agent harness这些基础设施上",
-  "cover": "articles/assets/covers/369fb3ae3dfeb952.jpg",
-  "published_at": "2026-05-24"
- },
- {
-  "title": "油价砸到多少，中海油才会喊疼？！",
-  "file": "油价砸到多少，中海油才会喊疼？！.md",
-  "date": "2026-05-23",
-  "source": "https://xueqiu.com/7881199090/390581826",
-  "tags": [
-   "AI",
-   "收藏"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "真正看财报、搭模型、做DCF，预测上市公司业绩最准的价投博主",
-  "cover": "articles/assets/covers/c7318216bc89b7fc.jpg",
-  "published_at": "2026-05-23"
- },
- {
-  "title": "计算中海油估值，100%的人都错了！",
-  "file": "计算中海油估值，100%的人都错了！.md",
-  "date": "2026-05-23",
-  "source": "https://xueqiu.com/7881199090/390578249",
-  "tags": [
-   "AI",
-   "收藏"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "真正看财报、搭模型、做DCF，预测上市公司业绩最准的价投博主",
-  "cover": "articles/assets/covers/5dc8be5b08e729bf.jpg",
-  "published_at": "2026-05-23"
- },
- {
-  "title": "Linear 为什么这么快？技术拆解（中英双语）",
-  "file": "Linear为什么这么快_技术拆解_中英双语.md",
-  "date": "2026-05-21",
-  "source": "https://performance.dev/how-is-linear-so-fast-a-technical-breakdown",
-  "tags": [
-   "Linear",
-   "性能优化",
-   "Web开发",
-   "本地优先",
-   "中英双语"
-  ],
-  "category": "工具与配置",
-  "quality": "A",
-  "summary": "Dennis Brotzky 对 Linear 高性能体验的技术拆解：浏览器本地数据库、同步引擎、首次加载、代码分割、预加载、Service Worker、键盘优先设计与动画约束；已整理为中英双语对照版本。",
-  "cover": "",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-05-21"
- },
- {
-  "title": "A股电网设备ETF决策页：AI电力瓶颈的设备侧表达",
-  "file": "A股电网设备ETF决策页_AI电力瓶颈的设备侧表达.md",
-  "date": "2026-05-21",
-  "source": "A股行业ETF研究Agent HTML决策页",
-  "tags": [
-   "ETF",
-   "A股",
-   "电网设备",
-   "HTML决策页",
-   "投资研究"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "预渲染静态HTML决策页，包含结论、假设匹配、雪球行情、ETF对比、持仓暴露、估值质量、反证雷达和后续监控。",
-  "cover": "",
-  "published_at": "2026-05-21"
- },
- {
-  "title": "A股电网设备ETF纠偏报告：AI电力瓶颈的设备侧表达",
-  "file": "A股电网设备ETF纠偏报告_AI电力瓶颈的设备侧表达.md",
-  "date": "2026-05-21",
-  "source": "A股行业ETF研究Agent纠偏试运行",
-  "tags": [
-   "ETF",
-   "A股",
-   "电网设备",
-   "电力设备",
-   "AI电力瓶颈",
-   "投资研究"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "纠偏后主观察切换到159326电网设备ETF华夏；561380和159320作为恒生A股电网设备指数对照，159611/561560回到发电运营假设。",
-  "cover": "",
-  "published_at": "2026-05-21"
- },
- {
-  "title": "“超级鹿鼎公”的炒股模式",
-  "file": "“超级鹿鼎公”的炒股模式.md",
-  "date": "2026-05-20",
-  "source": "https://xueqiu.com/6502432455/360600282",
-  "tags": [
-   "AI",
-   "收藏"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "雪球“超级鹿鼎公”是我这两年潜心学习的对象，对煤电等行业及公司的研究很深入，他研究的有些公司也是我最近一两年抄作业的对象。比如“陕西能源”的公司分析，鹿鼎公更青睐同类的“…",
-  "cover": "",
-  "published_at": "2026-05-21"
- },
- {
-  "title": "万华的模式",
-  "file": "万华的模式.md",
-  "date": "2026-05-20",
-  "source": "https://xueqiu.com/5632341672/376041803",
-  "tags": [
-   "AI",
-   "收藏"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "万华化学，在化工这个公认最反人性的周期赛道里，却活成了所有对手最不想看到的样子。 行业龙头在盈亏线上挣扎，它前三季度仍有91.57亿归母净利润。针对万华MDI的倾销指控幅…",
-  "cover": "",
-  "published_at": "2026-05-21"
- },
- {
-  "title": "如何估算10年后的收益",
-  "file": "如何估算10年后的收益.md",
-  "date": "2026-05-20",
-  "source": "https://xueqiu.com/7708198303/376415341",
-  "tags": [
-   "AI",
-   "收藏"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "【散户乙】老窖的主营业务利润率高达50%，净资产收益率去年是45%，高居白酒股第一位。如果稍微有点财务知识的人，就会知道这两个数据的巨大差异意味着什么？",
-  "cover": "articles/assets/covers/3ec06439ccbee2b4.jpg",
-  "published_at": "2026-05-21"
- },
- {
-  "title": "我所理解的价值",
-  "file": "我所理解的价值.md",
-  "date": "2026-05-20",
-  "source": "https://xueqiu.com/1965894836/230961579",
-  "tags": [
-   "AI",
-   "收藏"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "从事投资也有十多年了，经历了很多起起落落，有些“价值”回归了，有些始终没有，或者只是一个周期起伏罢了。这让我思考什么是价值。",
-  "cover": "",
-  "published_at": "2026-05-21"
- },
- {
-  "title": "Claude Managed Agents 新功能：自托管沙盒与 MCP 隧道（双语）",
-  "file": "Claude_Managed_Agents_自托管沙盒与_MCP_隧道_双语.md",
-  "date": "2026-05-20",
-  "source": "https://claude.com/blog/claude-managed-agents-updates",
-  "tags": [
-   "Claude",
-   "Anthropic",
-   "Managed Agents",
-   "MCP",
-   "双语翻译"
-  ],
-  "category": "Claude 应用",
-  "quality": "A",
-  "summary": "Claude Managed Agents 新增自托管沙盒与 MCP tunnels，让企业在自有边界内运行工具执行并连接私有服务。",
-  "cover": "articles/assets/covers/4934b72b12b3a1d8.png",
-  "source_name": "Claude Blog",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-05-20"
- },
- {
-  "title": "A 股电力 ETF 试运行报告：买到的是电力运营，不是电网设备",
-  "file": "A股电力ETF试运行报告_电力运营而非电网设备.md",
-  "date": "2026-05-20",
-  "source": "A股行业ETF研究Agent试运行",
-  "tags": [
-   "ETF",
-   "A股",
-   "电力",
-   "公用事业",
-   "投资研究",
-   "Agent试运行"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "电力 ETF 更准确表达电力运营商和公用事业现金流，不是电网设备订单弹性；159611 进入主观察池，561560 作为对照。",
-  "cover": "",
-  "published_at": "2026-05-20"
- },
- {
-  "title": "CPO 投资阅读版：AI 数据中心光互连瓶颈",
-  "file": "CPO投资阅读版_AI数据中心光互连瓶颈.md",
-  "date": "2026-05-20",
-  "source": "cpo.docx",
-  "tags": [
-   "CPO",
-   "AI数据中心",
-   "光互连",
-   "投资分析",
-   "可视化"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "把 CPO 研究文本重构为投资阅读路径：一句话结论、瓶颈利润池、公司分层、情景推演、验证清单与完整原文核对。",
-  "cover": "visuals/cpo-investment-map/assets/cpo-hero.png",
-  "published_at": "2026-05-20"
- },
- {
-  "title": "GPT2 又一套轻盈安静的提示词 x 适配各种用途",
-  "file": "GPT2 又一套轻盈安静的提示词 x 适配各种用途.md",
-  "date": "2026-05-19",
-  "source": "https://x.com/xiaoxiaodong01/status/2056615926724976911",
-  "tags": [
-   "提示词"
-  ],
-  "category": "AI 工程",
-  "quality": "A",
-  "summary": "其实这个提示词还是适用，比如说海报、信息图，或者自媒体封面，甚至是朋友圈或者邀请函，还有各式各样的场景都可适合。",
-  "cover": "articles/assets/covers/83707b2d80504522.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "企业级 Agent 构建指南",
-  "file": "企业级 Agent 构建指南.md",
-  "date": "2026-05-19",
-  "source": "https://x.com/ma_zhenyuan/status/2056633189687586958",
-  "tags": [
-   "Agent",
-   "企业级"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "上个月给一个客户定制了一套 Deep Research 系统，本质就是多 Agent，客户的报价 12W。",
-  "cover": "articles/assets/covers/6d2cd581501c29d5.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "你不知道的 AI Coding：非技术人的上手、场景与实战",
-  "file": "你不知道的 AI Coding：非技术人的上手、场景与实战.md",
-  "date": "2026-05-19",
-  "source": "https://x.com/HiTw93/status/2048230976447557787",
-  "tags": [
-   "Claude Code",
-   "AI Coding",
-   "Skill"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "上个月在公司里给产品和业务的小伙伴分享了下如何上手 AI Coding，加上最近又发了条推特，聊到不少同学因为订阅门槛没机会用上一线 AI Coding 工具，方法和习惯…",
-  "cover": "articles/assets/covers/2e50b259f82fda45.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "创建真正可用的 Skill 完整教程 - 拆解公众号排版",
-  "file": "创建真正可用的 Skill 完整教程 - 拆解公众号排版.md",
-  "date": "2026-05-18",
-  "source": "https://x.com/MinLiBuilds/status/2055980925452968351",
-  "tags": [
-   "Skill",
-   "HTML"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "我每次要把 MD 草稿排版到公众号，手动调样式 30 ～120分钟一篇。这种中频场景，非常适合做一个 Skill 。",
-  "cover": "articles/assets/covers/1bee143cf450386a.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "教程：手把手教你玩转Tom老板开源的html-anything项目",
-  "file": "教程：手把手教你玩转Tom老板开源的html-anything项目.md",
-  "date": "2026-05-18",
-  "source": "https://x.com/yinmin1987/status/2056184488376586646",
-  "tags": [
-   "Claude Code",
-   "Agent",
-   "Skill",
-   "HTML"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "Claude Code 团队的工程师 Thariq 最近发了一篇《The Unreasonable Effectiveness of HTML》，核心观点一句话：我们内部…",
-  "cover": "articles/assets/covers/05cb38a14f764c5c.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "我用 Cloudflare 免费搭了一套 AI 内容流水线，真的能跑起来",
-  "file": "我用 Cloudflare 免费搭了一套 AI 内容流水线，真的能跑起来.md",
-  "date": "2026-05-01",
-  "source": "https://x.com/xiangxiang103/status/2050199597113360755",
-  "tags": [
-   "Cloudflare"
-  ],
-  "category": "工具与配置",
-  "quality": "A",
-  "summary": "每天刷那么多信息，有用的记不住、存不下、找不到。",
-  "cover": "articles/assets/covers/4cc2288de5c25f60.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "两天时间，我把巴菲特70年的股东信变成了知识图谱",
-  "file": "两天时间，我把巴菲特70年的股东信变成了知识图谱.md",
-  "date": "2026-04-29",
-  "source": "https://x.com/binbinmath/status/2040690438122987762",
-  "tags": [
-   "Claude Code",
-   "知识图谱"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "有一天晚上，我在读巴菲特2024年的股东信，读到他说可口可乐从1994年给伯克希尔分红7500万美元，到2022年涨到了7.04亿美元——同一笔投资，分红翻了将近10倍。",
-  "cover": "articles/assets/covers/6bebc0ee2e18381b.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "开源「洁癖.Skill」，让你的Agent越用越聪明。",
-  "file": "开源「洁癖.Skill」，让你的Agent越用越聪明。.md",
-  "date": "2026-04-29",
-  "source": "https://x.com/Khazix0918/status/2049345300939391245",
-  "tags": [
-   "OpenClaw",
-   "Claude Code",
-   "Agent",
-   "Skill"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "今天没选题了，所以想开源一个我自己做的，已经用了快1个多月，迭代了好多版的一个我觉得很有用的Skill。",
-  "cover": "articles/assets/covers/35c40c8ab4dcf8ef.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "你不知道的 Claude Code：架构、治理与工程实践",
-  "file": "你不知道的 Claude Code：架构、治理与工程实践.md",
-  "date": "2026-03-13",
-  "source": "https://x.com/HiTw93/article/2032091246588518683",
-  "tags": [
-   "Claude Code",
-   "Agent",
-   "Skill"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "今天这篇文章源于最近半年深度使用 Claude Code、两个账号每月 40 刀氪金换来的一些踩坑经验，希望能给大伙一些输入。",
-  "cover": "articles/assets/covers/355dbc8509304e7a.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "如何让OpenClaw指挥三位大哥协作写代码？ 1",
-  "file": "如何让OpenClaw指挥三位大哥协作写代码？ 1.md",
-  "date": "2026-03-07",
-  "source": "https://mp.weixin.qq.com/s/ZQ0nc2NpXD76VLoan-QIFQ",
-  "tags": [
-   "OpenClaw",
-   "Claude Code",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "原创 刘小排 刘小排r 2026年3月2日 18:54",
-  "cover": "articles/assets/covers/b1c48082a3204319.jpg",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "Claude Native Designer: From Design to Ship (中英双语 / Bilingual)",
-  "file": "The_Claude_Native_Designer_Bilingual.md",
-  "date": "2026-03-05",
-  "source": "https://x.com/felixleezd/status/2029236285005860903",
-  "tags": [
-   "Claude",
-   "AI",
-   "Design",
-   "Figma",
-   "MCP",
-   "Vibe Coding",
-   "中英双语"
-  ],
-  "category": "创作与设计",
-  "quality": "S",
-  "summary": "Felix Lee 分享如何用 Claude Code 和 Figma MCP 从设计到构建完整产品的工作流，中英双语对照。",
-  "cover": "articles/assets/covers/1aac3c611b91f12a.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-03-05"
- },
- {
-  "title": "Claude Cowork：终极设置指南（中英双语 / Bilingual）",
-  "file": "Claude_Cowork_终极设置指南_中英双语.md",
-  "date": "2026-03-02",
-  "source": "https://x.com/witcheer/status/2027759832523051263",
-  "tags": [
-   "Claude",
-   "Cowork",
-   "AI",
-   "Agent",
-   "教程",
-   "中英双语"
-  ],
-  "category": "工具与配置",
-  "quality": "S",
-  "summary": "Claude Cowork 完整设置指南，中英双语对照。涵盖工作区配置、上下文文件、插件安装、工具连接和安全最佳实践。",
-  "cover": "articles/assets/covers/2da11f9e07c56e94.jpg",
-  "source_language": "en",
-  "bilingual_format": "magazine-v1",
-  "published_at": "2026-03-02"
- },
- {
-  "title": "如何像量化台一样模拟：完整预测市场模拟指南",
-  "file": "如何像量化台一样模拟_完整预测市场模拟指南.md",
-  "date": "2026-03-02",
-  "source": "https://x.com/gemchange_ltd/status/2027744530124951831",
-  "tags": [
-   "量化",
-   "预测市场",
-   "蒙特卡洛",
-   "AI",
-   "Python"
-  ],
-  "category": "投资研究",
-  "quality": "S",
-  "summary": "从蒙特卡洛基础到重要性抽样、粒子滤波、Copula 建模和基于代理的模拟，完整预测市场量化建模指南（含可运行代码）。",
-  "cover": "articles/assets/covers/c65061c5b4b87927.jpg",
-  "published_at": "2026-03-02"
- },
- {
-  "title": "构建 Claude Code 的教训：像 Agent 一样思考",
-  "file": "构建ClaudeCode的教训_像Agent一样思考.md",
-  "date": "2026-03-02",
-  "source": "https://x.com/trq212/status/2027463795355095314",
-  "tags": [
-   "Claude",
-   "Agent",
-   "AI工程",
-   "工具设计",
-   "Anthropic"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "Thariq 分享 Anthropic 团队构建 Claude Code 过程中收获的工具设计教训：如何像 Agent 一样思考，从 elicitation 到渐进式披露的艺术。",
-  "cover": "articles/assets/covers/c4bd1adef3ac9437.jpg",
-  "published_at": "2026-03-02"
- },
- {
-  "title": "Claude 原生律所：2026 年 AI 法律实践指南",
-  "file": "Claude原生律所_AI法律实践指南.md",
-  "date": "2026-03-01",
-  "source": "https://x.com/zackbshapiro/status/2027389987444957625",
-  "tags": [
-   "AI",
-   "法律",
-   "Claude",
-   "Anthropic",
-   "法律科技"
-  ],
-  "category": "AI 工程",
-  "quality": "S",
-  "summary": "Zack Shapiro 完整分享他如何用 Claude 经营一家两人律所，涵盖合同评审、修订标注、法律检索、客户沟通等实战工作流。",
-  "cover": "articles/assets/covers/b6eb2e6e9f564861.jpg",
-  "published_at": "2026-03-01"
- },
- {
-  "title": "1个个人+1个Agent，27天交付一个商用系统",
-  "file": "1个个人+1个Agent，27天交付一个商用系统.md",
-  "date": "2026-02-28",
-  "source": "https://x.com/wquguru/status/2027716143625187748",
-  "tags": [
-   "OpenClaw",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "1月初，研究火遍全网的开源项目OpenClaw时，我发现创始人Peter在66天内一个人提交了7178次代码，日均127次，其中最多的一天349次——平均每4分钟一次。这…",
-  "cover": "articles/assets/covers/9799e2913a6b0f9b.png",
-  "published_at": "2026-05-19"
- },
- {
-  "title": "我只是想试试 OpenClaw 管 VPS，结果顺手抓到一场挖矿入侵",
-  "file": "新手小白也能打赢VPS入侵战_OpenClaw实战复盘.md",
-  "date": "2026-02-28",
-  "source": "内部复盘改写",
-  "tags": [
-   "OpenClaw",
-   "VPS安全",
-   "新手运维",
-   "Docker",
-   "事件响应"
-  ],
-  "category": "工具与配置",
-  "quality": "A",
-  "summary": "以新手第一视角复盘：一次无意试用 OpenClaw 管理 VPS，如何从异常负载发现挖矿入侵并完成止血、清理与加固。",
-  "cover": "",
-  "published_at": "2026-02-28"
- },
- {
-  "title": "我的 VPS 被入侵挖矿的完整复盘：从 10 负载到清零",
-  "file": "VPS_被入侵挖矿的完整复盘_从发现到清理.md",
-  "date": "2026-02-28",
-  "source": "内部复盘（twitter-post-vps-hack.md）",
-  "tags": [
-   "安全",
-   "VPS",
-   "Docker",
-   "挖矿木马",
-   "事件响应"
-  ],
-  "category": "工具与配置",
-  "quality": "A",
-  "summary": "从VPS挖矿入侵事件发现、取证到完全清理的完整实录，包含入侵溯源、恶意样本分析和加固方案。",
-  "cover": "",
-  "published_at": "2026-02-28"
- },
- {
-  "title": "OpenClaw 从中级到高级完整教程",
-  "file": "OpenClaw_从中级到高级完整教程.md",
-  "date": "2026-02-26",
-  "source": "https://x.com/onehopea9/status/2026905651088339408",
-  "tags": [
-   "OpenClaw",
-   "教程",
-   "进阶"
-  ],
-  "category": "Agent 实战",
-  "quality": "S",
-  "summary": "从 AGENTS.md 工作规范到记忆优化、子 Agent、Cron 定时任务、Skill 开发、多渠道部署与性能调优的完整进阶指南。",
-  "cover": "articles/assets/covers/cf255b6816f95291.jpg",
-  "published_at": "2026-02-26"
- },
- {
-  "title": "从想法到实现：OpenClaw 远程调度 Mac 运行 OpenCode 全流程复盘",
-  "file": "从想法到实现_OpenClaw远程调度Mac_OpenCode全流程复盘.md",
-  "date": "2026-02-24",
-  "source": "原创",
-  "tags": [
-   "OpenClaw",
-   "OpenCode",
-   "自动化"
-  ],
-  "category": "Agent 实战",
-  "quality": "A",
-  "summary": "复盘从自然语言指令到远程执行闭环的落地过程，重点讨论过程可观测与人机协作规划。",
-  "cover": "",
-  "published_at": "2026-02-24"
- },
- {
-  "title": "OpenClaw Memory终极指南",
-  "file": "OpenClaw Memory终极指南.md",
-  "date": "2026-02-23",
-  "source": "https://x.com/lijiuer92/status/2025678747509391664?s=20",
-  "tags": [
-   "OpenClaw",
-   "Memory",
-   "Agent"
-  ],
-  "category": "Agent 实战",
-  "quality": "S",
-  "summary": "系统拆解 OpenClaw 记忆架构现状、官方路线、社区方案与学术进展，并给出工程化方向。",
-  "cover": "articles/assets/covers/bdb3eed911c4ef4f.jpg",
-  "published_at": "2026-02-23"
- },
- {
-  "title": "为什么你的 OpenClaw 一定要安装 NotebookLM Skill",
-  "file": "为什么你的OpenClaw一定要安装NotebookLMSkill.md",
-  "date": "2026-02-23",
-  "source": "https://x.com/onenewbite/status/2024819940327379286",
-  "tags": [
-   "OpenClaw",
-   "NotebookLM",
-   "X Article"
-  ],
-  "category": "Agent 实战",
-  "quality": "S",
-  "summary": "通过 OpenClaw + NotebookLM 组合，实现 source 导入、清洗、审计与知识生产自动化。",
-  "cover": "articles/assets/covers/94c16637f3087a54.jpg",
-  "published_at": "2026-02-23"
- },
- {
-  "title": "如何从0-1在全新Mac mini上的安装OpenClawde？｜文科生学AI系列教程1",
-  "file": "如何从0-1在全新Mac mini上的安装OpenClawde_文科生学AI系列教程1.md",
-  "date": "2026-02-22",
-  "source": "https://x.com/wangdefou/status/2024801707218329982?s=46&t=o6nmInNQm8GsCZeHlQaxjQ",
-  "tags": [
-   "OpenClaw",
-   "Mac mini",
-   "教程"
-  ],
-  "category": "工具与配置",
-  "quality": "S",
-  "summary": "从零开始在 Mac mini 安装 OpenClaw 的完整步骤与关键注意事项。",
-  "cover": "articles/assets/covers/b1210e24608d340d.jpg",
-  "published_at": "2026-02-22"
- },
- {
-  "title": "年薪150万的工作，我用500美金的AI完成：个人业务Agent升级指南",
-  "file": "年薪150万的工作_我用500美金的AI完成_个人业务Agent升级指南.md",
-  "date": "2026-02-22",
-  "source": "https://x.com/xingpt/status/2025219080421277813?s=20",
-  "tags": [
-   "AI",
-   "Agent",
-   "效率"
-  ],
-  "category": "AI 工程",
-  "quality": "A",
-  "summary": "从时间杠杆转向算法杠杆：知识库、技能框架和自动化执行的个人业务升级路径。",
-  "cover": "articles/assets/covers/0a5a09bd763c6a89.jpg",
-  "published_at": "2026-02-22"
- },
- {
-  "title": "CPO 投资阅读版：AI 数据中心光互连瓶颈（交互专题入口）",
-  "file": "articles/CPO投资分析交互专题_AI数据中心光互连瓶颈.md",
-  "date": "2026-05-20",
-  "source": "https://lolock.github.io/halo-notes/visuals/cpo-investment-map/",
-  "tags": [
-   "CPO",
-   "AI数据中心",
-   "光互连",
-   "投资分析",
-   "可视化",
-   "交互专题"
-  ],
-  "category": "投资研究",
-  "quality": "A",
-  "summary": "AI 数据中心光互连瓶颈专题入口页，承接 CPO 长文研究内容并引导到可交互可展开的专题页。",
-  "cover": "visuals/cpo-investment-map/assets/cpo-hero.png",
-  "published_at": "2026-05-20"
- }
+  {
+    "title": "让人上瘾的故事背后的心理学大师课 / A Masterclass On The Psychology Behind Addictive Storytelling",
+    "file": "articles/让人上瘾的故事背后的心理学大师课 — 中英双语.md",
+    "date": "2026-11-29",
+    "source": "https://x.com/tuanle/status/2127094045239566601",
+    "source_name": "X / Tuan Le（@tuanle）",
+    "tags": [
+      "病毒视频",
+      "讲故事",
+      "短视频营销",
+      "叙事心理学",
+      "品牌内容",
+      "社交货币",
+      "双语翻译"
+    ],
+    "category": "营销创意",
+    "quality": "S",
+    "summary": "做了 40 亿次播放的视频剪辑师拆解爆款叙事的 5 步心理机制：用熟悉的格式让观众停下（单纯曝光效应＋预测加工的打破预期）；前 2 秒打开信息缺口并用权威捷径回答'我在哪、为什么信你'（Loewenstein 信息差距理论）；用可成像的语言和观众自己的生活让他们沉浸其中（叙事转移与神经耦合、手段-目的链）；每个铺垫都要兑现、节拍用'但是/所以'连接（契诃夫之枪、冯内古特情感弧线）；分享是另一个游戏——人们分享让自己显得聪明有趣的内容（社交货币与高能量情绪）。附 Buldak 火鸡面 9 亿播放与 Stan 办公室参观两个品牌案例。中英双语全文，含 17 张原文信息图。",
+    "cover": "articles/assets/x-2127094045239566601/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-30"
+  },
+  {
+    "title": "后 AI 时代最重要的问题",
+    "file": "articles/后 AI 时代最重要的问题.md",
+    "date": "2026-11-27",
+    "published_at": "2026-11-29",
+    "source": "https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w",
+    "source_name": "微信公众号 / 冯骥Yocar",
+    "tags": [
+      "后AI时代",
+      "AI与就业",
+      "全民基本收入",
+      "全民分红",
+      "内容产业",
+      "算力资本",
+      "优绩主义",
+      "人本主义"
+    ],
+    "category": "AI 与社会",
+    "quality": "S",
+    "summary": "冯骥从《GTA6》刷新娱乐收入纪录与 Fable 5.2 把 3A 门槛踩进地板这两件同期发生的事出发，推演后 AI 时代的核心问题：智力首次脱离肉身、从劳动要素变成资本要素，脑力劳动不再稀缺后普通人失去议价筹码；内容产业走向超级 IP 与私人定制的两极，腰部从业者沦为免费语料；由此主张 AI 的长期红利应作为人类文明遗产的全民分红回流社会，人只能是生产的目的，而非手段。",
+    "cover": "articles/assets/mp-cx4glqrtxpibu/cover.jpg",
+    "source_language": "zh"
+  },
+  {
+    "title": "批判性思考：当 Agent 替你干活 / Critical thinking when agents do the work",
+    "file": "articles/Agent 干活时如何保持批判性思考 — 中英双语.md",
+    "date": "2026-11-03",
+    "source": "https://x.com/addyosmani/status/2117512471930167377",
+    "source_name": "X / Addy Osmani（@addyosmani）",
+    "tags": [
+      "批判性思考",
+      "AI Agent",
+      "Agentic 工作流",
+      "代码评审",
+      "验证",
+      "意图债",
+      "认知投降",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Addy Osmani 谈 agent 干活时代如何守住批判性思考：把「认知卸载、延后、认知投降」看成一条谱系，警惕理解债、认知债与意图债；给出提问前先立假设、盲区巡检、绿勾只证明一个属性、先读命令与输出再读摘要、越过 diff 看 agent 替你做的小决定、用编排税衡量产出与背书能力等可执行做法，并回答「模型以后比我更强，为什么还要练」——因为上线的东西必须有人负责。中英双语全文，含原文 Pangram 检测配图。",
+    "cover": "articles/assets/x-2117512471930167377/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-28"
+  },
+  {
+    "title": "复制一段话，AI 画面调出大师色：15 位大师 5 种配色思路 / Copy One Paragraph, Color Grade Like a Master: 15 Masters, 5 Color Strategies",
+    "file": "articles/复制一段话AI画面调出大师色_中英双语.md",
+    "date": "2026-11-26",
+    "date_kind": "source",
+    "source": "https://x.com/tuyetloanp81840/status/2125857648683933907",
+    "source_name": "X Article",
+    "summary": "X Article 双语全文。作者实测 3 位大师、5 个版本、3 个模型共 52 张图，证明提示词里的摄影机与胶片型号几乎无用，真正起作用的是对光与颜色的描述；拆解迪金斯、王家卫、韦斯·安德森、芬奇、诺兰等 15 位大师的画面，归纳为 5 种配色思路，附 15 张配色卡、可直接复制的风格模块与调色行话提示词词典。中英双语全文。",
+    "category": "创作与设计",
+    "quality": "S",
+    "tags": [
+      "AI 绘画",
+      "提示词",
+      "调色",
+      "电影配色",
+      "双语",
+      "X Article"
+    ],
+    "cover": "articles/assets/x-2125857648683933907/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-27"
+  },
+  {
+    "title": "2026 年人人都该搭的 AI 私人助理栈（搭建者指南） / AI Personal Assistant Stack Everyone Must Use in 2026 (Builder's Guide)",
+    "file": "articles/2026 年 AI 私人助理栈搭建指南 — 中英双语.md",
+    "date": "2026-11-24",
+    "source": "https://x.com/av1dlive/status/2125281837673226340",
+    "source_name": "X / Avid（@av1dlive）",
+    "tags": [
+      "AI 私人助理",
+      "常驻 Agent",
+      "Serein",
+      "上下文压缩",
+      "交接笔记",
+      "权限与审批",
+      "密钥管理",
+      "定时任务",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "作者用 27 分钟带人把 Grok Bot 从零搭成私人助理，而不是一个需要盯着看的聊天机器人。核心是把 Anthropic《Building always-on agents》的五个部件落到文件上：托盘（事件收件箱）、闹钟（定时器）、笔记本（记忆）、旋钮（权限）、桌面（发件箱），再加铭牌、交接笔记、30 分钟巡检与沉默规则（NOTHING / UPDATE / NEEDS INPUT:）、通行证和夜间清扫。全文给出 AGENTS.md、SOUL.md、USER.md、AUTONOMY.md、RECAP 模板、四段生成提示词，以及 rollup、recap、heartbeat、lease、dream 五个脚本在 Mac 上的实测输出和排错清单。中英双语全文，含六张架构图与一段原文视频。",
+    "cover": "articles/assets/x-2125281837673226340/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-26"
+  },
+  {
+    "title": "5 个用上 Gemini 4 Neon 后我改掉的习惯 / 5 Habits I Changed When Working with Gemini 4 Neon",
+    "file": "articles/5 个用上 Gemini 4 Neon 后改掉的习惯 — 中英双语.md",
+    "date": "2026-11-25",
+    "source": "https://x.com/_philschmid/status/2125579472594223340",
+    "source_name": "X / Philipp Schmid（@_philschmid）",
+    "tags": [
+      "Gemini 4 Neon",
+      "编码 Agent",
+      "上下文工程",
+      "系统指令",
+      "工具 Schema",
+      "技能加载",
+      "会话交接",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "作者用了几周 Gemini 4 Neon 后，把为老模型写的大量规则往回删：用户级 GEMINI.md 压到一屏，硬性风格禁令换成判断提示；工具的调用规则只写一次，直接放进带类型参数与枚举的 JSON schema，删掉 few-shot 示例和重复的系统规则；项目级 AGENTS.md 只留代码里推不出的坑，领域工作流搬进带一行的技能索引、按需加载；UI 与动效改用参考截图和录屏，并要求 Agent 渲染后自己看图验收；最后用交接文件或分叉会话代替任务中途压缩，把压缩点推到约 50 万 token。文末给出五层逐层简化的清单。中英双语全文，含三段配置示例与三张示意图。",
+    "cover": "articles/assets/x-2125579472594223340/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-26"
+  },
+  {
+    "title": "你的 Grok Bot 正在烧钱：用 Harness 把它修好 / Your Grok Bot Is Burning Money — Harness Fixes It",
+    "file": "articles/你的 Grok Bot 正在烧钱：用 Harness 把它修好 — 中英双语.md",
+    "date": "2026-11-17",
+    "source": "https://x.com/irongiantXBT/status/2122662343306059780",
+    "source_name": "X / Iron Giant（@irongiantXBT）",
+    "tags": [
+      "Grok Bot",
+      "Harness Engineering",
+      "Agent 架构",
+      "Jev",
+      "决策层",
+      "多 Agent 集群",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "单个 Grok Bot 用同一个昂贵模型做完写、路由、判断、审批和自检，所以又慢又贵。作者把可用结构拆成四层——Grok 写、Jev 决定、Harness 强制执行、集群扩量——并给出六个部分：一个只路由不执行的总参谋长、每个 bot 五字段契约、用 /workspace 文件代替聊天、来源/证据/动作三道闸门、HANDOFF.md 与 ACTION_LOG.md；决策层换成 TypeSafe 的 Jev，每次决策约便宜 58 倍，一天一万次决策从 49 美元降到 0.84 美元。后附 10 段可直接粘贴的提示词、收件箱分流／内容引擎／代码集群三个实战案例和加第二个 bot 前的检查清单。中英双语全文。",
+    "cover": "articles/assets/x-2122662343306059780/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-26"
+  },
+  {
+    "title": "在做精细化UI前，最基础的让AI写出干净界面的前端规范",
+    "file": "articles/让AI写出干净界面的最基础前端规范（DESIGN.md 五条规则）.md",
+    "date": "2026-11-25",
+    "source": "https://x.com/ZacharyZhang/status/2125643199158817074",
+    "source_name": "X / ZacharyZhang",
+    "tags": [
+      "前端规范",
+      "AI 编程",
+      "UI 设计",
+      "DESIGN.md",
+      "Prompt"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "summary": "AI 生成的前端页面常有外框套内框、满屏解释文字、高饱和渐变、多级菜单乱跳四个通病。作者把「简洁一点」换成可执行的数字与禁令，拆成布局、视觉、参数、交互、验收五个模块，给出一份可直接放进项目根目录的 DESIGN.md 全文，并附按平台裁剪、先装依赖、浏览器截图验收三步用法。",
+    "cover": "articles/assets/x-2125643199158817074/cover.jpg",
+    "published_at": "2026-11-26"
+  },
+  {
+    "title": "用 Claude Code 交付的实战指南：PR 打开之后的工作 / A practical guide to shipping with Claude Code",
+    "file": "articles/打开 PR 之后的工作：用 Claude Ship 接住后续 — 中英双语.md",
+    "date": "2026-11-24",
+    "source": "https://claude.dev/blog/the-work-after-you-open-a-pr/",
+    "source_name": "Claude Blog / claude.dev",
+    "tags": [
+      "Claude Code",
+      "Claude Ship",
+      "代码评审",
+      "Pull Request",
+      "Agent 工作流",
+      "双语翻译",
+      "X 全文修订"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Addy Osmani 把 PR 打开之后的收尾工作讲成一套可落地的流程：先用 /code-review 在推送前自查，再用 /ship 让 Agent 以你的身份评审并照看 PR 最多七天，用 /steward 接手已有 PR；随后把重复出现的评审意见、启动步骤与 PR 维护规则沉淀进 CLAUDE.md、REVIEW.md 和技能文件，最后用 .claude/approvals.yml 的 observe 模式在团队层面灰度，观察一两周再切到强制执行。正文已换成 2026-11-25 的 X 全文修订版，含 14 张配图与 11 段可复制配置。",
+    "cover": "articles/assets/x-2125456204969512961/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-25"
+  },
+  {
+    "title": "Harness 工程：不换模型也能修好你的 Agent / Harness Engineering: How to Fix Your Agent Without Changing the Model",
+    "file": "articles/Harness 工程：不换模型也能修好你的 Agent — 中英双语.md",
+    "date": "2026-11-21",
+    "source": "https://x.com/0xTrackmind/status/2124105677748527453",
+    "source_name": "X / Trackmind（@0xTrackmind）",
+    "tags": [
+      "Harness Engineering",
+      "Agent 工程",
+      "上下文管理",
+      "契约",
+      "传感器与出口",
+      "权限边界",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "同一组权重、同一段提示词，放进聊天窗口里通宵跑，40 个接口只迁完 11 个还报告「全部成功」；放进一套 Harness 里，39 个跑绿、1 个带理由升级给人类。作者把「Agent 不可靠」拆成七个具体缺失：契约、地图、工具接口、上下文外的状态、传感器、出口、权限墙，并给出每一项的可复制代码块、换模型前的三个提问、H0–H6 的搭建顺序和十项检查清单。中英双语全文。",
+    "cover": "articles/assets/x-2124105677748527453/cover.png",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-25"
+  },
+  {
+    "title": "超级智能正在到来 / Superintelligence is Arriving",
+    "file": "articles/超级智能正在到来 — 中英双语.md",
+    "date": "2026-11-22",
+    "source": "https://x.com/alexandr_wang/status/2124636606959345776",
+    "source_name": "X / Alexandr Wang",
+    "tags": [
+      "超级智能",
+      "ASI",
+      "黎曼猜想",
+      "AI 进展",
+      "AI 安全",
+      "递归自我改进",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Alexandr Wang 以黎曼猜想被证明为标志，论证超级智能正在到来：真正的瓶颈已不是智力，而是领域经验、基础设施与实验能力；他反对把社会「交接」给 AI 的惰性思维，主张主动建设让人拥有更多自主性的技术。中英双语全文。",
+    "cover": "",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-25"
+  },
+  {
+    "title": "我的全自动 AI 编程工作流：配置步骤与完整 Prompt（Cindy / T3 Code）",
+    "file": "articles/我的全自动 AI 编程工作流（Cindy 与 T3 Code）.md",
+    "date": "2026-11-24",
+    "source": "https://x.com/ZacharyZhang/status/2125064752262955388",
+    "source_name": "X / ZacharyZhang",
+    "tags": [
+      "AI 编程",
+      "Agent 工作流",
+      "Prompt",
+      "PRD",
+      "Cindy",
+      "T3 Code"
+    ],
+    "category": "Agent 实战",
+    "quality": "S",
+    "summary": "把全自动 AI 编程拆成可复制的三步：先定稿 PRD 与技术文档，再备好工具链与密钥，最后用主 Agent、Reviewer、Advisor 三个角色分工；给出四条核心规则（单线串行、不猜不吞错不多写、Reviewer 五轮上限、Advisor 只在四个节点介入），并附 Cindy 与 T3 Code 两个版本的完整 Prompt 原文。",
+    "cover": "articles/assets/x-2125064752262955388/cover.jpg",
+    "published_at": "2026-11-24"
+  },
+  {
+    "title": "让网页在手机上更好用：PWA、点击反馈、底部标签栏与 Safari 配色",
+    "file": "articles/让网页在手机上更好用.md",
+    "date": "2026-11-24",
+    "date_kind": "collected",
+    "source": "https://vibedesign.tips/023-mobile-web/",
+    "source_name": "Vibe Design Tips",
+    "summary": "把网页做成手机上像 App 的样子：PWA 图标与离线打开、点击高亮和 hover 的修正、随滚动折叠的底部标签栏，以及 iOS 26 Safari 状态栏与工具栏的取色规则，并附可直接粘贴给 AI 的改造提示词。",
+    "category": "创作与设计",
+    "quality": "S",
+    "tags": [
+      "移动端",
+      "PWA",
+      "交互设计",
+      "iOS Safari",
+      "Vibe Design"
+    ],
+    "cover": "articles/assets/vibedesign-023/cover.jpg",
+    "published_at": "2026-11-24"
+  },
+  {
+    "title": "人生是一场心智游戏，如何获胜",
+    "file": "articles/人生是一场心智游戏，如何获胜.md",
+    "date": "2026-04-26",
+    "source": "https://letters.thedankoe.com/p/life-is-a-mind-game-heres-how-you",
+    "summary": "你是否也曾陷入“激情高涨—全力冲刺—迅速放弃”的循环？本文直指20至35岁人群中最常见的自我改变困境，剖析为何我们总在渴望改变与回归旧习之间摇摆。作者不提供廉价鸡汤，而是探究心智模式如何暗中操控行为，并指出真正的破局点在于认知重构而非短期动机。如果你厌倦了反复失败，想理解“为什么改变如此艰难”背后的深层逻辑，这篇文章将带来清醒的反思与实用的路径。",
+    "quality": "B",
+    "cover": "articles/assets/2026-04-26-02179a3f/cover.png",
+    "category": "知识管理",
+    "tags": [
+      "X Likes",
+      "自动导入"
+    ],
+    "published_at": "2026-11-24"
+  },
+  {
+    "title": "Vercel Board：面向 Agent 舰队的共享看板 / Introducing Vercel Board",
+    "file": "articles/Vercel Board 面向 Agent 舰队的共享看板 — 中英双语.md",
+    "date": "2026-11-18",
+    "source": "https://vercel.com/blog/introducing-vercel-board",
+    "source_name": "Vercel Blog",
+    "tags": [
+      "Vercel Board",
+      "AI Agent",
+      "多智能体协作",
+      "软件工厂",
+      "Slack 同步",
+      "权限审计",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "Vercel 把内部协调 agent 舰队的做法产品化：Board 是一个无头的共享留言板原语，用频道、线程和标签承载任务、委派、认领、租约与结果，通过 CLI 或 SDK 读写，支持 watcher 唤醒、定时跟进、Slack/GitHub 双向同步、schema 结构化数据与细粒度授权。文中含安全 agent 集群与 v0 软件工厂两个实战案例及可直接复制的命令与代码。中英双语全文。",
+    "cover": "articles/assets/vercel-board/cover.png",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-23"
+  },
+  {
+    "title": "我是如何让 Claude、GPT 和 Gemini 完美协同的",
+    "file": "articles/我是如何让 Claude、GPT 和 Gemini 完美协同的.md",
+    "date": "2026-11-23",
+    "source": "https://x.com/khazix0918/status/2124680457623425334",
+    "source_name": "X / 数字生命卡兹克（@Khazix0918）",
+    "tags": [
+      "AI Agent",
+      "多模型协同",
+      "Claude",
+      "GPT",
+      "Gemini",
+      "CLAUDE.md",
+      "提示词工程",
+      "中文长文"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "卡兹克把自己调度 Claude、GPT、Gemini 的方法拆成一套管理学：先讲模型的可沟通性，再给三家模型定性格（Gemini 好聊但粗心、Claude 审美与 Harness 最强、GPT 严谨但难沟通），然后给出以 Claude 为总指挥、Gemini 当军师、Codex 干硬活的完整链路——双份独立方案、文案交互顾问、接口定死后派后端、CI 前必须过 GPT 审查，并附上他自己的 CLAUDE.md 全文与 8 张实拍截图。",
+    "cover": "articles/assets/x-2124680457623425334/cover.jpg",
+    "published_at": "2026-11-23"
+  },
+  {
+    "title": "监督一个比你聪明的人：拆解土豆姐的 Agent 与 Lint 工程哲学（长文慎点）",
+    "file": "articles/监督一个比你聪明的人 — 土豆姐的 Agent 与 Lint 工程哲学.md",
+    "date": "2026-11-19",
+    "source": "https://x.com/wquguru/status/2123269893588152709",
+    "source_name": "X / WquGuru（@wquguru）",
+    "tags": [
+      "AI Agent",
+      "Cursor",
+      "pstack",
+      "lint",
+      "提示词工程",
+      "架构设计",
+      "中文长文"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "把刘邦“善将将”的老故事接到今天的 AI 编码上：当模型写代码比你强、你又读不完所有代码，怎么管住它。全文拆解土豆姐（@poteto）的六层方法——用间接提示词逼 Agent 复述问题、用 /teach /how /why /recall 建认知、用 README 与原型代替纸面计划、用 /architect 多模型竞技定架构、用 lint 把每次纠正变成铁律、用专用 CLI 与功能地图搭自验证底座。含 7 段可复制提示词、8 张配图与全部参考链接。",
+    "cover": "articles/assets/x-2123269893588152709/cover.jpg",
+    "published_at": "2026-11-19"
+  },
+  {
+    "title": "用 Grok Bot 自动化任何事 / Automate Anything with Grok Bot",
+    "file": "articles/Grok Bot 自动化任何事 — 中英双语.md",
+    "date": "2026-11-18",
+    "source": "https://x.com/poteto/status/2123159537016533493",
+    "source_name": "X / poteto lauren（@poteto）",
+    "tags": [
+      "Grok Bot",
+      "自动化",
+      "AI Agent",
+      "工作流",
+      "例程",
+      "小企业",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "poteto 把「自动化」拆成目标与流程两件事：先用一句话讲清真正想要的结果，再把平时怎么做的流程口述给 bot，让它重述确认后再动手；接着要教会 bot 你那些不自觉的判断、让它自己去拿反馈数据，最后用例程把触发条件设好，让它不用你催也能干活。中途含可复制的提示词模板。中英双语全文（文末作者自家 bot 推广段落未收录）。",
+    "cover": "articles/assets/x-2123159537016533493/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-19"
+  },
+  {
+    "title": "Grok Bot + Obsidian：打造全自动可进化的第二大脑（附提示词与独家 skill） / Grok Bot + Obsidian: Building a Fully Automated, Self-Evolving Second Brain (with Prompts and Exclusive Skills)",
+    "file": "articles/Grok Bot 与 Obsidian 打造全自动可进化的第二大脑 — 中英双语.md",
+    "date": "2026-11-06",
+    "source": "https://x.com/jackywine/status/2118562780383216113",
+    "source_name": "X / Jackywine（@jackywine）",
+    "tags": [
+      "Obsidian",
+      "Grok Bot",
+      "第二大脑",
+      "个人知识库",
+      "AI Agent",
+      "skill",
+      "双语翻译"
+    ],
+    "category": "知识管理",
+    "quality": "S",
+    "summary": "Jackywine 复盘把 Obsidian 库交给 Grok Bot 一个多月的真实过程：9 月只读诊断发现「收集伪装成思考」，10 月主动停掉双链包与串联日报，11 月 6 日完成改名分工、装机流程、Obsidian CLI、二次体检与常青笔记模板 skill，最后留下五条规矩，并说明什么人不必照抄。中英双语全文。",
+    "cover": "articles/assets/x-2118562780383216113/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-06"
+  },
+  {
+    "title": "2027 年最赚钱的 AI 生意 / The most lucrative AI business to start in 2027",
+    "file": "articles/2027年最赚钱的AI生意 — 中英双语.md",
+    "date": "2026-11-03",
+    "source": "https://x.com/thedankoe/status/2117664712532123680",
+    "source_name": "X / Dan Koe（@thedankoe）",
+    "tags": [
+      "Dan Koe",
+      "个人品牌",
+      "一人公司",
+      "内容策略",
+      "AI 创业",
+      "创作者经济",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Dan Koe 认为 2027 年最赚钱的 AI 生意是“一人创意团队”：把品牌策略师、内容策略师、撰稿与社媒运营三种角色集于一身，用 AI 做研究与草稿、由人负责判断与语气，做自己的品牌或替创始人、创作者运营品牌。文章给出从客户入驻访谈、抓取最佳内容、生成有调研支撑的内容地图，到用“无许可学徒”方式拿下第一个客户的完整流程。中英双语全文。",
+    "cover": "articles/assets/x-2117664712532123680/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-06"
+  },
+  {
+    "title": "Claude Code 团队如何做代码审查 / How the Claude Code team does code review",
+    "file": "articles/Claude Code 团队如何做代码审查 — 中英双语.md",
+    "date": "2026-10-15",
+    "source": "https://claude.dev/blog/solving-code-review-at-anthropic/",
+    "source_name": "Claude Developer Platform Blog",
+    "tags": [
+      "Claude Code",
+      "代码审查",
+      "Code Review",
+      "AI Agent",
+      "CI",
+      "风险分级",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Claude Code 团队讲述如何在智能体产出代码的量级下重构代码审查：分层检查、按风险分级的人类审批、以事故为评测集持续改进审查者，以及人仍然保留在何处。中英双语全文。",
+    "cover": "articles/assets/claude-code-review/figure-1-life-of-a-change.png",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-06"
+  },
+  {
+    "title": "我如何管理自己的投资（5）非对称赔率",
+    "file": "articles/我如何管理自己的投资（5）非对称赔率.md",
+    "date": "2026-10-28",
+    "date_kind": "published",
+    "source": "https://xueqiu.com/3350642636/414268775",
+    "source_name": "雪球",
+    "source_language": "zh",
+    "summary": "高风险未必高收益：真正值得重手参与的机会是向下亏不了多少、向上有几倍弹性的非对称赔率。文章讲它从重置成本折价、供给出清和经营杠杆里来，以及为什么周期股要看供给而不是需求故事。",
+    "category": "投资研究",
+    "tags": [
+      "投资",
+      "雪球",
+      "非对称赔率",
+      "周期股",
+      "资本周期"
+    ],
+    "quality": "S",
+    "cover": "articles/assets/asymmetric-odds/01.jpg",
+    "published_at": "2026-11-05"
+  },
+  {
+    "title": "探索超级智能体设计：迈向更具自主性的智能体系统 / Exploring Super-agent Design: Towards a More Autonomous Agent System",
+    "file": "articles/探索超级智能体设计：迈向更具自主性的智能体系统 — 中英双语.md",
+    "date": "2026-11-01",
+    "source": "https://x.com/deepseekharness/status/2116857257245987236",
+    "source_name": "X / DeepSeek Harness（@DeepSeekHarness）",
+    "tags": [
+      "DeepSeek Harness",
+      "Super-agent",
+      "Agent 架构",
+      "事件驱动",
+      "路由器",
+      "多智能体",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "DeepSeek Harness 团队探讨超级智能体的双层架构、事件路由、上下文管理、异步交互与长期在线机制；基于英文机器译稿制作的中英双语全文。",
+    "cover": "articles/assets/x-2116857257245987236/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-11-01"
+  },
+  {
+    "title": "用 Claude 自动化评测设计与爬坡优化 / Automating eval design and hillclimbing with Claude",
+    "file": "articles/用 Claude 自动化评测设计与爬坡优化 — 中英双语.md",
+    "date": "2026-09-28",
+    "source": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
+    "source_name": "Claude Developer Platform Blog",
+    "tags": [
+      "Claude Code",
+      "claude-api",
+      "评测设计",
+      "Hillclimbing",
+      "Evals",
+      "AI Agent",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "介绍如何设计可信的 AI 评测，并通过 claude-api skill 的 build-eval 与 hillclimb 命令，在防止过拟合的同时自动优化性能和成本。中英双语全文。",
+    "cover": "articles/assets/claude-eval-design-hillclimbing/figure-06.png",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-29"
+  },
+  {
+    "title": "Jev最佳实践：手把手教你改进现有工作流",
+    "file": "articles/Jev最佳实践：手把手教你改进现有工作流.md",
+    "date": "2026-09-27",
+    "source": "https://x.com/chatgptastra/status/2104133852851843080",
+    "source_name": "X / 摸鱼巨匠🔨（@ChatGptAstra）",
+    "tags": [
+      "Jev",
+      "AI Agent",
+      "Agent Loop",
+      "工作流",
+      "模型路由",
+      "工具审查",
+      "自动化"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "一份将 Jev 嵌入现有 Agent 工作流的实践指南，覆盖决策层分工、Choice/Score/Noul、任务路由、人工审核、结果核验与长期运行机制。",
+    "cover": "articles/assets/x-2104133852851843080/cover.jpg",
+    "published_at": "2026-09-27"
+  },
+  {
+    "title": "使用 Claude Code：如何分配投入强度 / Using Claude Code: Spending your effort",
+    "file": "articles/使用 Claude Code：如何分配投入强度 — 中英双语.md",
+    "date": "2026-09-25",
+    "source": "https://x.com/trq212/status/2103576349499855160",
+    "source_name": "X / Thariq（@trq212）",
+    "tags": [
+      "Claude Code",
+      "Claude Opus 5.5",
+      "Fable 5.1",
+      "Effort",
+      "Terminal-Bench",
+      "软件工程",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "通过评测与实际实验解释 Claude Code 的投入强度设置，分析不同级别对速度、验证、边界测试、自主性和困难任务成功率的影响。中英双语全文。",
+    "cover": "articles/assets/x-2103576349499855160/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-26"
+  },
+  {
+    "title": "用 Pi 和 Jev 构建自定义智能体执行框架 / Building a Custom Harness with Pi and Jev",
+    "file": "articles/用 Pi 和 Jev 构建自定义智能体执行框架 — 中英双语.md",
+    "date": "2026-09-23",
+    "source": "https://x.com/omarsar0/status/2102762406204076532",
+    "source_name": "X / elvis（@omarsar0）",
+    "tags": [
+      "Pi SDK",
+      "Jev",
+      "Harness Engineering",
+      "AI Agent",
+      "模型路由",
+      "安全门控",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "从零构建基于 Pi SDK 与 Jev 的自定义智能体执行框架，覆盖工具安全门控、按请求选模、故障降级、答案验证、日志与阈值策略。中英双语全文。",
+    "cover": "articles/assets/x-2102762406204076532/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-24"
+  },
+  {
+    "title": "用 Jev 构建智能体执行框架 / Building a Harness with Jev",
+    "file": "articles/用 Jev 构建智能体执行框架 — 中英双语.md",
+    "date": "2026-09-18",
+    "source": "https://x.com/sydneyrunkle/status/2100754364545761643",
+    "source_name": "X / Sydney Runkle",
+    "tags": [
+      "Jev",
+      "LangChain",
+      "AI Agent",
+      "模型路由",
+      "智能体安全",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "介绍 TypeSafe AI 的高速低成本决策模型 Jev，解释 System One 模型、LangChain 集成、模型路由与工具风险拦截。中英双语全文。",
+    "cover": "articles/assets/x-2100754364545761643/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-19"
+  },
+  {
+    "title": "Gmail 全网最全使用指南：从注册到榨干",
+    "file": "articles/Gmail 全网最全使用指南：从注册到榨干.md",
+    "date": "2026-06-12",
+    "source": "https://x.com/noahduck283/status/2065224312039330181",
+    "tags": [
+      "Gmail",
+      "Google账号",
+      "邮箱管理",
+      "生产力",
+      "AI功能",
+      "隐私安全"
+    ],
+    "category": "工具与配置",
+    "quality": "S",
+    "summary": "一份从 Gmail 注册、安全设置和别名技巧，到收件箱自动整理、多账号分层、AI 功能、隐私、封号申诉与账号找回的完整使用指南。",
+    "cover": "articles/assets/x-2065224312039330181/cover.jpg",
+    "published_at": "2026-09-18"
+  },
+  {
+    "title": "Cloudflare 终极指南 / The Ultimate Cloudflare Guide",
+    "file": "articles/Cloudflare 终极指南 — 中英双语.md",
+    "date": "2026-09-16",
+    "source": "https://x.com/eliakuratli/status/2100178927528595912",
+    "tags": [
+      "Cloudflare",
+      "Workers",
+      "Durable Objects",
+      "D1",
+      "R2",
+      "AI Gateway",
+      "云计算",
+      "双语翻译"
+    ],
+    "category": "工具与配置",
+    "quality": "S",
+    "summary": "一份覆盖 Cloudflare 开发者平台的完整指南，解释 Workers、数据服务、AI、免费基础设施、真实成本、局限、账单风险与上手路径。中英双语全文。",
+    "cover": "articles/assets/x-2100178927528595912/cover.jpg",
+    "published_at": "2026-09-16"
+  },
+  {
+    "title": "HTML 小白从 0 到 1：学懂网页基础，再用 Agent 做出个人主页",
+    "file": "articles/HTML 小白从 0 到 1：学懂网页基础，再用 Agent 做出个人主页.md",
+    "date": "2026-08-06",
+    "date_kind": "collected",
+    "source": "https://x.com/AdrianPunk115/status/2083832138462605504",
+    "source_name": "X / Inbox",
+    "summary": "从 HTML、CSS、JavaScript 和项目结构入门，逐步用 Agent 制作并验收个人主页。",
+    "category": "工具与配置",
+    "tags": [
+      "Vibe Coding",
+      "教程"
+    ],
+    "quality": "A",
+    "cover": "articles/assets/inbox-2083832138462605504/00.jpg",
+    "published_at": "2026-09-13"
+  },
+  {
+    "title": "Vibe Coding 视觉词典（上篇）：布局、页面结构、导航与常用组件",
+    "file": "articles/Vibe Coding 视觉词典（上篇）：布局、页面结构、导航与常用组件.md",
+    "date": "2026-08-06",
+    "date_kind": "collected",
+    "source": "https://x.com/AdrianPunk115/status/2084538166577602899",
+    "source_name": "X / Inbox",
+    "summary": "梳理布局、页面结构、导航和常用组件，并提供可直接用于 AI 建站的提示词示例。",
+    "category": "工具与配置",
+    "tags": [
+      "Vibe Coding",
+      "教程"
+    ],
+    "quality": "A",
+    "cover": "articles/assets/inbox-2084538166577602899/00.jpg",
+    "published_at": "2026-09-13"
+  },
+  {
+    "title": "最近大火的 AI 岗位，FDE 到底是干嘛的？普通人怎么上车？",
+    "file": "articles/最近大火的 AI 岗位，FDE 到底是干嘛的？普通人怎么上车？.md",
+    "date": "2026-08-02",
+    "date_kind": "collected",
+    "source": "https://x.com/AdrianPunk115/status/2083090241683128626",
+    "source_name": "X / Inbox",
+    "summary": "介绍 FDE 的职责、AI 项目落地流程及从其他岗位转入这一方向的实践路径。",
+    "category": "AI 工程",
+    "tags": [
+      "FDE",
+      "AI应用",
+      "职业发展"
+    ],
+    "quality": "A",
+    "cover": "articles/assets/inbox-2083090241683128626/00.jpg",
+    "published_at": "2026-09-13"
+  },
+  {
+    "title": "Vibe Coding 零基础：讲清楚版本管理及工具对比 Git、GitHub 与 UGit",
+    "file": "articles/Vibe Coding 零基础：讲清楚版本管理及工具对比 Git、GitHub 与 UGit.md",
+    "date": "2026-07-10",
+    "date_kind": "collected",
+    "source": "https://x.com/ricouii/status/2074410118503145521",
+    "source_name": "X / Inbox",
+    "summary": "讲清 Git、GitHub 和可视化客户端的分工，以及与 AI 协作时的版本管理和恢复方法。",
+    "category": "工具与配置",
+    "tags": [
+      "Vibe Coding",
+      "教程"
+    ],
+    "quality": "A",
+    "cover": "articles/assets/inbox-2074410118503145521/00.jpg",
+    "published_at": "2026-09-13"
+  },
+  {
+    "title": "Vibe Coding 视觉词典（下篇）：滚动动作、提示加载、视觉风格与高级效果",
+    "file": "articles/Vibe Coding 视觉词典（下篇）：滚动动作、提示加载、视觉风格与高级效果.md",
+    "date": "2026-08-06",
+    "date_kind": "collected",
+    "source": "https://x.com/AdrianPunk115/status/2084932520953753985",
+    "source_name": "X / Inbox",
+    "summary": "解释滚动动作、反馈加载、视觉风格与高级效果，帮助准确描述网页交互需求。",
+    "category": "工具与配置",
+    "tags": [
+      "Vibe Coding",
+      "教程"
+    ],
+    "quality": "A",
+    "cover": "articles/assets/inbox-2084932520953753985/00.jpg",
+    "published_at": "2026-09-13"
+  },
+  {
+    "title": "万字长文：好图不是抽出来的，一文讲透如何把大神的作图工具，改成你自己的",
+    "file": "articles/万字长文：好图不是抽出来的，一文讲透如何把大神的作图工具，改成你自己的.md",
+    "date": "2026-09-12",
+    "source": "https://x.com/wattterdjiang/status/2098840772804268248",
+    "tags": [
+      "AI绘图",
+      "Skill",
+      "提示词工程",
+      "视觉设计",
+      "内容创作",
+      "工作流"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "summary": "拆解并改造大神作图 Skill 的完整方法：从触发词、工程骨架和经验规则，到负面提示框架、比喻成败目录、字体约束、反馈处理及按症状排错。",
+    "cover": "articles/assets/x-2098840772804268248/cover.jpg",
+    "published_at": "2026-09-13"
+  },
+  {
+    "title": "😤越改越烂！为什么 AI 自动修改 UI 总是翻车？「附终极解法」",
+    "file": "articles/😤越改越烂！为什么 AI 自动修改 UI 总是翻车？「附终极解法」.md",
+    "date": "2026-09-13",
+    "source": "https://x.com/lonely__mh/status/2099133528361628074",
+    "tags": [
+      "AI编程",
+      "UI复刻",
+      "视觉回归测试",
+      "Codex",
+      "Browser Automation",
+      "前端开发"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "复盘 AI 根据截图自动修改 UI 容易越改越差的原因，并给出目标截图、浏览器渲染、逐像素 Diff、诊断优先、保留历史最佳版本的闭环工作流。",
+    "cover": "articles/assets/x-2099133528361628074/cover.jpg",
+    "published_at": "2026-09-13"
+  },
+  {
+    "title": "2026 我的 Obsidian 完整分享",
+    "file": "articles/2026 我的 Obsidian 完整分享.md",
+    "date": "2026-09-04",
+    "source": "https://x.com/jackywine/status/2095750518941659567",
+    "tags": [
+      "Obsidian",
+      "知识管理",
+      "个人知识库",
+      "LLM-Wiki",
+      "AI工作流",
+      "笔记方法"
+    ],
+    "category": "知识管理",
+    "quality": "S",
+    "summary": "Jackywine 回顾六年 Obsidian 使用经验，系统讨论插件、链接优先、常青笔记、File over App、LLM-Wiki 与 AI 时代的人机协作知识库方法。",
+    "cover": "articles/assets/x-2095750518941659567/cover.jpg",
+    "published_at": "2026-09-12"
+  },
+  {
+    "title": "降低成本并提升 Claude Platform 性能 / Reducing cost and improving performance with Claude Platform",
+    "file": "articles/reducing-cost-and-improving-performance-with-claude-platform.md",
+    "date": "2026-09-08",
+    "source": "https://claude.com/blog/reducing-cost-and-improving-performance-with-claude-platform",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "双语翻译",
+      "Claude Platform",
+      "成本优化",
+      "性能优化"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "本文给出在 Claude Platform 中三类核心降本方法：提示词缓存管理、反模式指令清理与 effort 标定，并给出可复用的 claude-api 流程。",
+    "cover": "articles/assets/covers/ffef58c1dd44de6e.png",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-08"
+  },
+  {
+    "title": "Codex No.1教程:喝茶聊天谈合同，最速项目一天交付，代码称斤时代已经到来",
+    "file": "articles/Codex No.1教程:喝茶聊天谈合同，最速项目一天交付，代码称斤时代已经到来.md",
+    "date": "2026-09-05",
+    "source": "https://x.com/dashen_wang/status/2096157899554693239",
+    "tags": [
+      "Codex",
+      "多智能体",
+      "Agent",
+      "蜂群OS",
+      "AI工程",
+      "软件交付"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "一套用于真实软件接管、并发开发、自动测试与客户交付的 Codex 多智能体工程方法，涵盖控制面、AGENTS.md、任务 DAG、模型路由、Tailscale 权限、验收证据和系统自举。",
+    "cover": "articles/assets/x-2096157899554693239/cover.png",
+    "published_at": "2026-09-06"
+  },
+  {
+    "title": "拯救了我的大脑（以及未来）的写作习惯 / The writing habit that saved my brain (and my future)",
+    "file": "articles/拯救了我的大脑（以及未来）的写作习惯 — 中英双语.md",
+    "date": "2026-07-15",
+    "source": "https://x.com/thedankoe/status/2077513202527773093",
+    "tags": [
+      "Dan Koe",
+      "写作",
+      "学习",
+      "个人品牌",
+      "内容创作",
+      "创作者经济",
+      "双语翻译"
+    ],
+    "category": "知识管理",
+    "quality": "S",
+    "summary": "Dan Koe 讲述写作如何同时训练思考、学习与传播能力，并分享从捕捉灵感、搭建观点到跨平台分发的个人写作系统。中英双语全文。",
+    "cover": "articles/assets/x-2077513202527773093/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-05"
+  },
+  {
+    "title": "AI 工程技能图谱：使用编程智能体 / AI Engineering Skills Map: Using coding agents",
+    "file": "articles/AI 工程技能图谱：使用编程智能体 — 中英双语.md",
+    "date": "2026-09-04",
+    "source": "https://x.com/andrewyng/status/2095890279865721217",
+    "tags": [
+      "Andrew Ng",
+      "AI Engineering",
+      "Coding Agents",
+      "Agent",
+      "软件开发",
+      "AI 编程",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Andrew Ng 总结使用编程智能体的 AI 工程技能图谱：从规划、执行到部署监控，并深入阐述引导工作流、启用智能体自主性、审查成果、定制环境和理解智能体基础五项核心能力。中英双语全文。",
+    "cover": "articles/assets/x-2095890279865721217/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-05"
+  },
+  {
+    "title": "重新思考 GPT-6 Astra 的 Skills 与提示词 / Rethinking skills and prompts for GPT-6 Astra",
+    "file": "articles/重新思考 GPT-6 Astra 的 Skills 与提示词 — 中英双语.md",
+    "date": "2026-09-04",
+    "source": "https://x.com/pvncher/status/2095991462416490862",
+    "tags": [
+      "GPT-6 Astra",
+      "Skills",
+      "AGENTS.md",
+      "Prompt Engineering",
+      "Codex",
+      "Agent",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Eric Provencher 讨论 GPT-6 Astra 时代应如何重新审视技能文件、AGENTS.md、决策边界与持续执行规则：减少臃肿指令，采用渐进式披露，为不同模型保留合适自由度，并在任务开始前明确完成标准。中英双语全文。",
+    "cover": "articles/assets/x-2095991462416490862/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-05"
+  },
+  {
+    "title": "Vibe Coding 零基础入门：六步工作流拆解",
+    "file": "articles/Vibe Coding 零基础入门：六步工作流拆解.md",
+    "date": "2026-09-04",
+    "source": "https://x.com/ricouii/status/2095695306633683048",
+    "tags": [
+      "Vibe Coding",
+      "AI 编程",
+      "Agent",
+      "AGENTS.md",
+      "DESIGN.md",
+      "产品设计",
+      "前端开发"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "RicoUI 以截图美化工具 RicoScreenshot 为案例，完整拆解从读懂项目、建立视觉规范、规划功能、开发实现、视觉与交互走查到测试上线的六步 Vibe Coding 工作流，并给出 AGENTS.md、DESIGN.md、TODO.md 和 DOCS 的落地方法。",
+    "cover": "articles/assets/x-2095695306633683048/cover.jpg",
+    "published_at": "2026-09-04"
+  },
+  {
+    "title": "有效商务代理剖析指南 / A guide to the anatomy of effective commerce agents",
+    "file": "articles/the-anatomy-of-effective-commerce-agents-双语.md",
+    "date": "2026-09-02",
+    "source": "https://claude.com/blog/the-anatomy-of-effective-commerce-agents",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "e-commerce",
+      "intelligent agents",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "本文梳理了高效商务代理的构成与实施路径：从任务路由、上下文管理到监控与治理，强调以可复用架构和高效工具协同提升执行质量。",
+    "cover": "articles/assets/covers/69c4059d64dbed33.png",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-02"
+  },
+  {
+    "title": "使用 Claude 构建商业智能体 / Building commerce agents with Claude",
+    "file": "articles/claude-for-commerce-agents-双语.md",
+    "date": "2026-09-02",
+    "source": "https://claude.com/blog/claude-for-commerce-agents",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "commerce agents",
+      "双语翻译",
+      "电子商务"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "本文给出基于 Claude 的商务代理落地框架，包括商家/购物两类代理蓝图、能力边界、提示词工程、工具与发布治理，适合面向电商场景快速起步。",
+    "cover": "articles/assets/covers/71b8d1605e00e97b.webp",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-09-02"
+  },
+  {
+    "title": "Anthropic 如何教授与学习 AI / Anthropic’s approach to teaching and learning AI",
+    "file": "articles/anthropic-approach-to-teaching-and-learning-ai-双语.md",
+    "date": "2026-08-20",
+    "source": "https://claude.com/blog/anthropics-approach-to-teaching-and-learning-ai",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "AI 教育",
+      "Claude Academy",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Anthropic 展示了如何用 Claude Academy 建立 AI 素养框架：把 AI 安全、判断和协同放在核心，通过持续学习与技能治理推动全民上手。",
+    "cover": "articles/assets/covers/0e58368189183ad3.png",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-08-29"
+  },
+  {
+    "title": "面向初创公司的 Claude Code 指南 / The Claude Code guide for startups",
+    "file": "articles/claude-code-startups-guide-双语.md",
+    "date": "2026-08-20",
+    "source": "https://claude.com/blog/claude-code-guide-for-startups",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude Code",
+      "AI Native SDLC",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "文章梳理了初创企业在 Claude Code 下的五条执行原则与实践清单，强调人人可参与、闭环验证、重建为常态以及内部产品先行再外部化。",
+    "cover": "articles/assets/covers/48b16f624adc3f9e.jpg",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-08-29"
+  },
+  {
+    "title": "使用 Computer use、Skills API 与 Files API 打造生产级智能体 / Build production agents with computer use, the Skills API, and the Files API",
+    "file": "articles/computer-use-skills-files-api-双语.md",
+    "date": "2026-08-20",
+    "source": "https://claude.com/blog/computer-use-skills-api-files-api",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Computer use",
+      "Skills API",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "更新发布了 Claude Platform 的 computer use、Skills API 与 Files API：支持可见界面软件操作、技能版本化以及文档读写闭环，面向生产环境构建可复用智能体。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-08-29"
+  },
+  {
+    "title": "AI-Native SDLC 手册 / The AI-Native SDLC playbook",
+    "file": "articles/the-ai-native-sdlc-playbook.md",
+    "date": "2026-08-21",
+    "source": "https://claude.com/blog/the-ai-native-sdlc-playbook",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "AI Native SDLC",
+      "软件工程",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "提出 AI-Native SDLC 的六阶段重构方法：在 plan/design/build/test/deploy/maintain 中通过 intent/spec/plan 等可追溯工件、hooks、审核与回路实现从人工主导到可控自动化。",
+    "cover": "articles/assets/covers/6d43c76f94da789e.png",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-08-29"
+  },
+  {
+    "title": "都 Agent 时代了，我还是想分享给你这 12 个我最常用的 Prompt",
+    "file": "articles/都 Agent 时代了，我还是想分享给你这 12 个我最常用的 Prompt.md",
+    "date": "2026-08-29",
+    "source": "https://x.com/khazix0918/status/2090726395035156964",
+    "tags": [
+      "Prompt",
+      "AI",
+      "深度思考",
+      "学习方法",
+      "问题解决",
+      "决策",
+      "人生设计"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "数字生命卡兹克重新整理的 12 个常用 Prompt，覆盖问清问题、学习、解决问题、决策和认识自己五类场景，包括苏格拉底式提问、双层解释、横纵分析、事实核查、第一性原理、双向钢人论证、天赋挖掘与人生设计等完整模板。",
+    "cover": "articles/assets/x-2090726395035156964/image-1.jpg",
+    "published_at": "2026-08-28"
+  },
+  {
+    "title": "如何超过大多数人",
+    "file": "articles/如何超过大多数人.md",
+    "date": "2026-08-19",
+    "source": "https://coolshell.cn/articles/19464.html",
+    "tags": [
+      "酷壳",
+      "CoolShell",
+      "陈皓",
+      "成长",
+      "认知",
+      "方法论"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "陈皓（左耳朵耗子）的经典文章：先以反讽手法列出大众是如何被信息茧房、碎片学习、加班文化困在底层的，再从认知（信息渠道/质量/密度）、知识（知识树/缘由/方法套路）、技能（精益求精/犯错/切磋）、领导力（天赋/兴趣/习惯/勤奋）四个维度给出超过大多数人的正道。",
+    "cover": "articles/assets/coolshell-competition.png",
+    "published_at": "2026-08-19"
+  },
+  {
+    "title": "最大化 Claude Code 会话的价值 / Maximizing the value of your Claude Code sessions",
+    "file": "articles/maximizing-the-value-of-your-claude-code-sessions.md",
+    "date": "2026-08-14",
+    "source": "https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude Code",
+      "提示缓存",
+      "token 成本",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Claude Code 官方指南：从模型选择、输入/输出 token 与提示缓存的计价原理，到 /clear、/compact、@提及文件和子代理等降低会话成本的实操技巧。",
+    "cover": "articles/assets/covers/8831610e068d0a11.png",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-08-14"
+  },
+  {
+    "title": "Herdr 软件全面调研与使用教程",
+    "file": "articles/herdr-software-guide.md",
+    "date": "2026-08-10",
+    "source": "https://github.com/joeseesun/herdr-guide/blob/main/Herdr_%E8%BD%AF%E4%BB%B6%E5%85%A8%E9%9D%A2%E8%B0%83%E7%A0%94%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.md",
+    "tags": [
+      "Herdr",
+      "AI 编程代理",
+      "终端复用器",
+      "Claude Code",
+      "Codex",
+      "工具评测",
+      "教程"
+    ],
+    "category": "工具与配置",
+    "quality": "A",
+    "summary": "Herdr 全面调研与 15 分钟上手教程：作为 AI 编程代理终端复用器，它把多个 Claude Code、Codex 等命令行代理变成可扫描的注意力队列，支持终端关闭后进程继续运行、SSH 远程与手机查看、代理互调与 Git Worktree 隔离；附安装、快捷键、推荐布局、隐私安全与最终评分。",
+    "cover": "",
+    "published_at": "2026-08-10"
+  },
+  {
+    "title": "在生产环境中运行自动模式 / Running auto mode in production",
+    "file": "articles/claude-code-auto-mode-in-production.md",
+    "date": "2026-08-07",
+    "source": "https://claude.com/blog/auto-mode-in-production",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude Code",
+      "自动模式",
+      "Auto mode",
+      "企业实践",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Nuro、Gusto 与 Garner Health 三家团队分享将 Claude Code 自动模式作为生产环境日常默认的实践：从驱动隔夜研究 agent、消除权限疲劳到构建标准化软件开发生命周期，在速度与安全之间取得平衡。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-08-07"
+  },
+  {
+    "title": "Claude 成本可见性与管控指南 / A guide to cost visibility and control in Claude",
+    "file": "articles/claude-cost-visibility-and-control.md",
+    "date": "2026-08-04",
+    "source": "https://claude.com/blog/a-guide-to-cost-visibility-and-control-in-claude",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude Enterprise",
+      "成本管控",
+      "Cost Control",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "面向 IT 管理员的 Claude Enterprise 成本管控指南：访问控制、模型控制、硬性支出上限，以及 API 侧的提示词缓存、批处理、effort 参数与 advisor 策略。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-08-05"
+  },
+  {
+    "title": "Claude 模型详解：为你的使用场景选择最佳模型 / Claude models explained: choosing the best model for your use case",
+    "file": "articles/claude-models-explained.md",
+    "date": "2026-07-24",
+    "source": "https://claude.com/blog/claude-models-explained-choosing-the-best-model-for-your-use-case",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Mythos",
+      "Fable",
+      "Opus",
+      "Sonnet",
+      "Haiku",
+      "Model Selection",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "从 Mythos/Fable 到 Opus、Sonnet 和 Haiku，详解各模型系列的特点、选择策略、顾问策略和评估方法。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-07-25"
+  },
+  {
+    "title": "Claude 5 代模型上下文工程的新规则 / The new rules of context engineering for Claude 5 generation models",
+    "file": "articles/context-engineering-new-rules.md",
+    "date": "2026-07-24",
+    "source": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Context Engineering",
+      "System Prompt",
+      "Claude Code",
+      "Skills",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Anthropic 删除了 80% 的 Claude Code 系统提示词，教你如何为新一代 Claude 5 模型做上下文工程：从给规则到让模型运用判断力。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-07-25"
+  },
+  {
+    "title": "在 Claude Code 中使用 Skills 构建验证循环 / Building verification loops in Claude Code with skills",
+    "file": "articles/verification-loops-claude-code-skills.md",
+    "date": "2026-07-22",
+    "source": "https://claude.com/blog/building-verification-loops-in-claude-code-with-skills",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude Code",
+      "Skills",
+      "Verification",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "将手动检查转化为 Claude Code Skills，让 Claude 自行闭环验证反馈，涵盖内置验证、自定义 Skill 编写与嵌入/链式/PR 三种触发模式。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-07-22"
+  },
+  {
+    "title": "Anthropic 如何保护其 AI 原生软件开发生命周期 / How Anthropic secures its AI-native software development lifecycle",
+    "file": "articles/anthropic-secures-ai-native-sdlc.md",
+    "date": "2026-07-22",
+    "source": "https://claude.com/blog/how-anthropic-secures-its-ai-native-software-development-lifecycle",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "双语翻译",
+      "Security",
+      "SDLC",
+      "Claude Code",
+      "Enterprise AI"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Anthropic 副首席信息安全官 Jason Clinton 介绍安全工程团队如何保护一个 AI 编写了 80% 合并代码的 SDLC，涵盖规划、编码、CI、CD、监控和治理各阶段的安全策略与持久原则。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-07-22"
+  },
+  {
+    "title": "选择 Claude 模型与努力等级 / Choosing a Claude model and effort level in Claude Code",
+    "file": "articles/选择 Claude 模型与努力等级.md",
+    "date": "2026-07-07",
+    "source": "https://claude.com/blog/claude-model-and-effort-level-in-claude-code",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude Code",
+      "双语翻译",
+      "AI Engineering",
+      "最佳实践"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Claude Code 的模型选择与努力等级详解：模型决定能力范围，努力控制工作深度，从默认设置开始按需调整。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-07-20"
+  },
+  {
+    "title": "Claude Fable 5 实战指南：发现你的未知 / A field guide to Claude Fable 5: Finding your unknowns",
+    "file": "articles/claude-fable-finding-unknowns.md",
+    "date": "2026-07-06",
+    "source": "https://claude.com/blog/a-field-guide-to-claude-fable-finding-your-unknowns",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Fable",
+      "双语翻译",
+      "AI Engineering",
+      "最佳实践"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "把 Claude Fable 5 当作未知发现引擎来使用，用 MapReduce 形式构建工作流，让 Fable 探索发现而其他模型实现细节。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-07-20"
+  },
+  {
+    "title": "零风险并非职责所在：CISO 的智能体 AI 指南 / Zero risk isn't the job: a CISO's guide to agentic AI",
+    "file": "articles/零风险并非职责所在 CISO 的智能体 AI 指南.md",
+    "date": "2026-07-17",
+    "source": "https://claude.com/blog/ciso-guide-to-agentic-ai",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "CISO",
+      "安全",
+      "智能体",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Anthropic 副 CISO Jason Clinton 分享评估智能体 AI 安全风险的框架、四大关键问题以及 Claude Cowork 的安全控制措施。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-07-19"
+  },
+  {
+    "title": "A Field Guide to Fable：找到你的未知项 / A Field Guide to Fable: Finding Your Unknowns",
+    "file": "articles/A Field Guide to Fable：找到你的未知项.md",
+    "date": "2026-07-04",
+    "source": "https://x.com/trq212/status/2073100352921215386",
+    "tags": [
+      "Claude",
+      "Fable",
+      "Agentic Coding",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "一篇关于如何在 Agentic Coding 中识别 known knowns、known unknowns、unknown knowns 与 unknown unknowns，并通过盲点扫描、原型、访谈、参考资料和实现笔记提升 Claude/Fable 工作质量的双语文章。",
+    "cover": "articles/assets/covers/a53c307ccfc72160.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-07-07"
+  },
+  {
+    "title": "刚刚，Hermes 上线 /learn 模式：从任何资料提炼 Skill",
+    "file": "articles/刚刚，Hermes 上线 _learn 模式：从任何资料提炼 Skill.md",
+    "date": "2026-06-24",
+    "source": "https://x.com/DracoVibeCoding/status/2069671865518633088",
+    "tags": [
+      "Hermes",
+      "Skills",
+      "learn 模式",
+      "OpenCli"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "Hermes /learn 模式示例：从 GitHub 仓库学习并提炼 Skill，再结合 OpenCli 抓取微信公众号专辑文章。",
+    "cover": "articles/assets/covers/6f89fb837df3fd98.jpg",
+    "published_at": "2026-07-07"
+  },
+  {
+    "title": "AI 能力试验台工程化：把 Skill、Prompt、Harness 变成可复用流程",
+    "file": "articles/AI 能力试验台工程化：把 Skill、Prompt、Harness 变成可复用流程.md",
+    "date": "2026-06-06",
+    "source": "https://chatgpt.com/g/g-p-69ef420d98548191aba106931f0a88a3/c/6a23c58f-8a44-832f-88cf-237c08f13e51",
+    "tags": [
+      "工程化",
+      "Prompt",
+      "Skill",
+      "Harness",
+      "AI Capability Lab"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "关于如何把网上发现的 Skill、Prompt、Harness 纳入固定试验台，以统一输入、统一运行、统一观察、统一沉淀的方式工程化试用 AI 能力。",
+    "cover": "",
+    "published_at": "2026-07-07"
+  },
+  {
+    "title": "Agent identity（代理身份）：Claude Tag 中自主、团队级 AI 的新访问模型 / Agent Identity in Claude Tag: A New Access Model for Autonomous, Team-Wide AI",
+    "file": "articles/claude-tag-agent-identity-access-model.md",
+    "date": "2026-06-24",
+    "source": "https://claude.com/blog/agent-identity-access-model",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude Tag",
+      "Agent Identity",
+      "Security",
+      "Enterprise",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Claude Tag 引入了一个全新的代理身份（agent identity）访问模型，让 Claude 在共享频道中以自己的身份行动，而不是代表单个用户，从而实现安全、自主、跨系统的多人 AI 协作。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-23"
+  },
+  {
+    "title": "从 OpenClaw 到 FastClaw：如何设计优秀的多 Agent 架构",
+    "file": "articles/从 OpenClaw 到 FastClaw：如何设计优秀的多 Agent 架构.md",
+    "date": "2026-06-22",
+    "source": "https://x.com/idoubicc/status/2069014328037330953",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "OpenClaw",
+      "FastClaw",
+      "Agent",
+      "架构设计"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "从 OpenClaw 的单体架构到 FastClaw 的云原生设计，深度拆解多 Agent 框架的核心挑战：多租户隔离、存算分离、插件隔离、Fallback 容错和 Token 管理，总结五条 Agent 基础设施设计经验。",
+    "cover": "articles/assets/covers/5e25e7a359cbc81d.jpg",
+    "published_at": "2026-06-22"
+  },
+  {
+    "title": "Goal + Loop + Workflows 三大利器",
+    "file": "articles/Goal Loop Workflows 三大利器.md",
+    "date": "2026-06-20",
+    "source": "https://x.com/PandaTalk8/status/2065714368071745710",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "Claude Code",
+      "Agent",
+      "Goal",
+      "Loop",
+      "Workflows"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "深度解析 Claude Code 中 /goal、/loop、/workflows 三个命令的本质区别：一个管终点、一个管节奏、一个管规模，并列出五种高频错误用法和正确选择框架。",
+    "cover": "articles/assets/covers/b18f4d2c72c64fd1.jpg",
+    "published_at": "2026-06-20"
+  },
+  {
+    "title": "驾驭 Claude Code：CLAUDE.md、Skills、Hooks、Rules、Subagents 等七种定制方法 / Steering Claude Code: CLAUDE.md files, skills, hooks, rules, subagents and more",
+    "file": "articles/Claude Code 定制指南.md",
+    "date": "2026-06-18",
+    "source": "https://claude.com/blog/steering-claude-code-skills-hooks-rules-subagents-and-more",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude Code",
+      "Skills",
+      "Hooks",
+      "Subagents",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Claude Code 提供七种指令定制方法：CLAUDE.md、Rules、Skills、Subagents、Hooks、输出风格和系统提示追加，各有不同的加载时机、持久性和上下文成本。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-18"
+  },
+  {
+    "title": "零成本副业新风口：用AI帮人改简历赚钱",
+    "file": "零成本副业新风口：用AI帮人改简历赚钱.md",
+    "date": "2026-06-10",
+    "source": "https://x.com/better_christal/status/2064551425087352868",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "AI副业",
+      "简历优化",
+      "Claude"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "2026年5月一个小红书账号靠发简历对比图文月入2.5万+，本文拆解了Claude+DeepSeek-R1双链路、24小时交付SOP、三档定价策略和完整引流流程。",
+    "cover": "articles/assets/covers/ec5cc77c102447df.jpg",
+    "published_at": "2026-06-11"
+  },
+  {
+    "title": "段永平说，买股票就是买公司：从投资原理到实践框架",
+    "file": "段永平说，买股票就是买公司：从投资原理到实践框架.md",
+    "date": "2026-06-11",
+    "source": "https://chatgpt.com/g/g-p-69520e7fabc08191babad8c1d3faa4c6/c/6a2a0e40-f630-8330-9096-96bbc37aa610",
+    "tags": [
+      "AI",
+      "投资",
+      "段永平",
+      "价值投资",
+      "ETF"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "深入解读段永平“买股票就是买公司”的投资理念，结合巴菲特指数基金推荐，提供普通投资者可执行的个股+ETF双框架，含A股行业ETF低谷布局策略。",
+    "cover": "",
+    "published_at": "2026-06-11"
+  },
+  {
+    "title": "代理式交互界面的演进：基于 Claude Managed Agents 构建 / The evolution of agentic surfaces: building with Claude Managed Agents",
+    "file": "building-with-claude-managed-agents.md",
+    "date": "2026-06-10",
+    "source": "https://claude.com/blog/building-with-claude-managed-agents",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "双语翻译",
+      "Claude Managed Agents",
+      "Agent 架构",
+      "Agent SDK"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Anthropic Applied AI 团队详解 Claude 代理架构的演进历程：从简单 API 到 Agent SDK，再到将大脑与双手解耦的 Managed Agents，涵盖凭证安全、延迟优化、会话持久化和企业客户实战案例。",
+    "cover": "articles/assets/covers/62763b291dbbb842.png",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-10"
+  },
+  {
+    "title": "一行命令，让所有Agent共享大脑",
+    "file": "一行命令，让所有Agent共享大脑.md",
+    "date": "2026-06-10",
+    "source": "https://x.com/Zesee/status/2064629321562517662",
+    "tags": [
+      "AI",
+      "Agent",
+      "MemOS",
+      "记忆共享",
+      "效率工具"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "作者分享如何通过 MemOS CLI 打通多个 AI 工具（Claude Code、Cursor、Codex 等）的记忆，实现一行命令让所有 Agent 共享同一个大脑。",
+    "cover": "articles/assets/covers/157330e1ae493144.jpg",
+    "published_at": "2026-06-11"
+  },
+  {
+    "title": "用 Claude 为 Apple 平台构建智能应用 / Building intelligent apps for Apple platforms with Claude in the Foundation Models framework",
+    "file": "claude-for-foundation-models.md",
+    "date": "2026-06-08",
+    "source": "https://claude.com/blog/claude-for-foundation-models",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "双语翻译",
+      "Apple",
+      "Foundation Models"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Anthropic 发布 Swift package，让 Apple 开发者通过 Foundation Models framework 将复杂推理、代码生成和结构化响应交给 Claude。",
+    "cover": "articles/assets/covers/93652fcc5472b713.jpg",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-09"
+  },
+  {
+    "title": "运营 AI 原生工程组织 / Running an AI-native engineering org",
+    "file": "running-an-ai-native-engineering-org.md",
+    "date": "2026-06-03",
+    "source": "https://claude.com/blog/running-an-ai-native-engineering-org",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "双语翻译",
+      "Claude Code"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Claude Code 团队分享在智能体编码成为默认工作方式后，工程规划、代码审查、团队结构与流程指标如何重塑。",
+    "cover": "articles/assets/covers/6ae5625f88d333fa.jpg",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "为每项任务配备 Harness：Claude Code 中的动态工作流 / A harness for every task: dynamic workflows in Claude Code",
+    "file": "a-harness-for-every-task-dynamic-workflows-in-claude-code.md",
+    "date": "2026-06-02",
+    "source": "https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "双语翻译",
+      "Claude Code"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Anthropic 介绍 Claude Code 动态工作流如何按任务即时生成多智能体 harness，并总结适用模式、场景和实践建议。",
+    "cover": "articles/assets/covers/15e2f087fc299978.jpg",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "构建 Claude Code 的经验：我们如何使用 Skills",
+    "file": "构建 Claude Code 的经验：我们如何使用 Skills.md",
+    "date": "2026-06-05",
+    "source": "https://x.com/riba2534/status/2062496438630965457",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "原文链接： Lessons from building Claude Code: How we use skills https://claude.com/blog/lessons-from-building-claud…",
+    "cover": "articles/assets/covers/8dc97e8336608b58.jpg",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "打造0-1爆款文章工作流：我用这套方法10篇爆了8篇 !一次性教会你！",
+    "file": "打造0-1爆款文章工作流：我用这套方法10篇爆了8篇 !一次性教会你！.md",
+    "date": "2026-06-05",
+    "source": "https://x.com/berryxia/status/2062740189588701316",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "兄弟们都知道，我做 AI 博主已经一年多时间了。日常其实最头疼的并不是“写”本身， 更多的是从选题、查资料到写文章、配图、排版这一整个流程。 一个人干完这些，写好一篇文章起码要半天到一天的时间打底。 现在随着 AI 时代…",
+    "cover": "articles/assets/covers/23162f5eabb2d540.jpg",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "十分钟构建个人工作流，仅仅需要一个 Claude Code（CodeX）！",
+    "file": "十分钟构建个人工作流，仅仅需要一个 Claude Code（CodeX）！.md",
+    "date": "2026-06-05",
+    "source": "https://x.com/ZionFeng3364/status/2062702195750191182",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "你每天在重复做的事——写文章、审查代码、分析数据、生成报告，其实都可以变成一句话搞定。 不是夸张。是因为我把整个流程固化成了一个 Skill。 Claude Code 不只是写代码的工具。它是一个可以通过 Skill 无…",
+    "cover": "articles/assets/covers/f345f44df7d93a96.jpg",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "Vibe Coding 零基础指南：rico-md 实战案例教程",
+    "file": "Vibe Coding 零基础指南：rico-md 实战案例教程.md",
+    "date": "2026-06-05",
+    "source": "https://x.com/ricouii/status/2062724435329810547",
+    "tags": [
+      "X Article",
+      "Inbox"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "一、从简单的项目开始 上一篇（一）我们理清了基础概念——前端/后端/数据库的分工、框架和组件库、AI 工具选择，还简单提了一下 PRD 和 Vibe Coding 的核心技巧。 4月29日 但概念终究是概念。 \"道理我都…",
+    "cover": "articles/assets/covers/1d68ab2084cf80c2.jpg",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "Hermes Agent 入门指南：如何用辅助模型提升 Agent 效率「结尾附配置」",
+    "file": "Hermes Agent 入门指南：如何用辅助模型提升 Agent 效率「结尾附配置」.md",
+    "date": "2026-06-05",
+    "source": "https://x.com/Lonely__MH/status/2062368928148701584",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "这篇是 Hermes Agent 入门系列的续篇，主要聊聊 Auxiliary Models（辅助模型） 的配置与使用。 很多刚接触 Agent 的朋友，容易默认“什么任务都丢给主模型”。但实际上，很多杂活、重复任务，完…",
+    "cover": "articles/assets/covers/ae9f0eea22178f37.jpg",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "如何构建在您睡觉时运行的人工智能工作流程 / HOW TO BUILD AI WORKFLOWS THAT RUN WHILE YOU SLEEP",
+    "file": "HOW TO BUILD AI WORKFLOWS THAT RUN WHILE YOU SLEEP.md",
+    "date": "2026-06-05",
+    "source": "https://x.com/mikenevermiss/status/2062441790112764214",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "双语翻译",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "There are 5 workflow types worth your time right now. 译：现在有 5 种工作流程类型值得您花时间。 Everything else is still experime…",
+    "cover": "articles/assets/covers/5c52f4e335080cf4.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "构建云代理基础设施有何不同以及我们学到了什么 / Building cloud agent infrastructure what's different, and what we learned",
+    "file": "Building cloud agent infrastructure what's different, and what we learned.md",
+    "date": "2026-06-05",
+    "source": "https://x.com/intuitiveml/status/2062699747224568212",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "双语翻译",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "Most agent frameworks today assume a desktop. One user, one machine, one process. The agent runs while the lap…",
+    "cover": "articles/assets/covers/2e61001fb3295fbf.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "我每天使用的 7 个克劳德项目改变了我的工作方式 / 7 Claude Projects I Use Every Day That Changed How I Work",
+    "file": "7 Claude Projects I Use Every Day That Changed How I Work.md",
+    "date": "2026-06-05",
+    "source": "https://x.com/0xMortyx/status/2062496856811229235",
+    "tags": [
+      "X Article",
+      "Inbox",
+      "双语翻译",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "Claude Projects are the most underused feature on claude.ai https://claude.ai/ . Most people don't use them at…",
+    "cover": "articles/assets/covers/2d4815635cf6367d.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-05"
+  },
+  {
+    "title": "构建 Claude Code 的教训：我们如何使用技能 / Lessons from building Claude Code: How we use skills",
+    "file": "构建-claude-code-技能的经验教训.md",
+    "date": "2026-06-03",
+    "source": "https://claude.com/blog/lessons-from-building-claude-code-how-we-use-skills",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "双语翻译",
+      "Claude Code",
+      "Skill"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Anthropic 内部数百个技能的使用经验总结，将技能分为九大类别，分享制作、分发和管理技能的最佳实践。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-03"
+  },
+  {
+    "title": "Anthropic 如何用 Claude 实现自助数据分析 / How Anthropic enables self-service data analytics with Claude",
+    "file": "anthropic-用-claude-实现自助数据分析.md",
+    "date": "2026-06-03",
+    "source": "https://claude.com/blog/how-anthropic-enables-self-service-data-analytics-with-claude",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "双语翻译",
+      "数据分析",
+      "Enterprise AI"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Anthropic 数据科学团队分享如何用 Claude Code Skills 实现 95% 业务分析查询自动化，并详解三个失败模式和 agent 分析栈。",
+    "cover": "",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-06-03"
+  },
+  {
+    "title": "A harness for every task dynamic workflows in Claude Code",
+    "file": "A harness for every task dynamic workflows in Claude Code.md",
+    "date": "2026-06-03",
+    "source": "https://x.com/trq212/status/2061907337154367865",
+    "tags": [
+      "Claude Code",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "Last week, we released dynamic workflows in Claude Code. Claude can now write its own…",
+    "cover": "articles/assets/covers/29a9210be5baf044.jpg",
+    "published_at": "2026-06-03"
+  },
+  {
+    "title": "How to master Dynamic Workflows in Claude Code 6 patterns and 14 steps Anthropic engineers actually",
+    "file": "How to master Dynamic Workflows in Claude Code 6 patterns and 14 steps Anthropic engineers actually.md",
+    "date": "2026-06-03",
+    "source": "https://x.com/0xCodez/status/2062127385923776831",
+    "tags": [
+      "Claude Code"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "Most Claude Code users still write their workflows by hand. They chain prompts, copy …",
+    "cover": "articles/assets/covers/5178061e14f46750.jpg",
+    "published_at": "2026-06-03"
+  },
+  {
+    "title": "Pi Coding Agent 最全面指南（完美支持goal）",
+    "file": "Pi Coding Agent 最全面指南（完美支持goal）.md",
+    "date": "2026-06-03",
+    "source": "https://x.com/wquguru/status/2056235143623495975",
+    "tags": [
+      "Claude Code",
+      "Agent",
+      "Skill"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "如果你已经习惯 Claude Code，Pi 第一眼不会显得更省心。Claude Code 的优势是把 subagents、Plan Mode、MCP、权限、上下文压缩、…",
+    "cover": "articles/assets/covers/97023ca3f7f02ad0.jpg",
+    "published_at": "2026-06-03"
+  },
+  {
+    "title": "个人 Agent 搭建完整合集：从 Vibe Coding 到每天都在用的个人工作系统",
+    "file": "个人 Agent 搭建完整合集：从 Vibe Coding 到每天都在用的个人工作系统.md",
+    "date": "2026-06-03",
+    "source": "https://x.com/Xudong07452910/status/2062087939547332948",
+    "tags": [
+      "OpenClaw",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "写在前面：这是一篇个人 Agent 搭建 和 Vibe Coding 方法的合集。",
+    "cover": "articles/assets/covers/82d8807482b39d8d.jpg",
+    "published_at": "2026-06-03"
+  },
+  {
+    "title": "Paul Graham, Founder of Y Combinator, Live from Stockholm",
+    "file": "Paul Graham, Founder of Y Combinator, Live from Stockholm.md",
+    "date": "2026-05-31",
+    "source": "https://www.youtube.com/watch?v=QHJkUw31YX8",
+    "tags": [
+      "AI",
+      "收藏"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "Paul Graham, the Founder of Y Combinator, speaks live from Stockholm Waterfront Congr…",
+    "cover": "articles/assets/covers/8f0cfc262f0f23c6.jpg",
+    "published_at": "2026-05-31"
+  },
+  {
+    "title": "趨勢交易全攻略",
+    "file": "趨勢交易全攻略.md",
+    "date": "2026-05-31",
+    "source": "https://www.youtube.com/watch?v=MTmz6OLCykc",
+    "tags": [
+      "AI",
+      "收藏"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "關於趨勢交易，你需要了解的一切。不論你是初學者還是老司機，看完這期視節目，我相信你一定會對趨勢有全新的認知。以後應對某一類的趨勢，就可以按圖索驥，做到心中有譜。 ————…",
+    "cover": "articles/assets/covers/f882f75258905aa6.jpg",
+    "published_at": "2026-05-31"
+  },
+  {
+    "title": "如何写一个真正能用的 Claude Skill",
+    "file": "如何写一个真正能用的 Claude Skill.md",
+    "date": "2026-05-30",
+    "source": "https://x.com/max_ai_max/status/2060221653259547069",
+    "tags": [
+      "Skill",
+      "提示词"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "很多人第一次看到 SKILL.md 都会觉得\"不就是把提示词写成文件吗\"。写完一两个之后才发现：写得潦草的 skill 要么根本不被触发，要么触发了反而帮倒忙——把上下文…",
+    "cover": "articles/assets/covers/259edc7f0f435068.jpg",
+    "published_at": "2026-05-30"
+  },
+  {
+    "title": "Anthropic 刚发了创始人手册。读完我把自己的产品 pivot 了",
+    "file": "Anthropic 刚发了创始人手册。读完我把自己的产品 pivot 了.md",
+    "date": "2026-05-26",
+    "source": "https://x.com/stometaverse/status/2058910157283962997",
+    "tags": [
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "20260525，读完了 Anthropic 刚发的《The Founder's Playbook: Building an AINative Startup》。35 页…",
+    "cover": "articles/assets/covers/b48c647fe067d759.jpg",
+    "published_at": "2026-05-26"
+  },
+  {
+    "title": "GBRAIN 深度解读：YC 掌门人打造的 AI 知识引擎",
+    "file": "GBRAIN 深度解读：YC 掌门人打造的 AI 知识引擎.md",
+    "date": "2026-05-26",
+    "source": "https://x.com/PandaTalk8/status/2058755496522514853",
+    "tags": [
+      "知识图谱"
+    ],
+    "category": "知识管理",
+    "quality": "A",
+    "summary": "GBrain 是 Y Combinator 现任 CEO Garry Tan 开源的个人知识管理系统。项目地址：github.com/garrytan/gbrain。它的…",
+    "cover": "articles/assets/covers/255affd7a9a8db2b.jpg",
+    "published_at": "2026-05-26"
+  },
+  {
+    "title": "Skill 工程设计指南（3天口播内容skill系统完整搭建复盘），新手友好，后附口播获客github网址，开源分享",
+    "file": "Skill 工程设计指南（3天口播内容skill系统完整搭建复盘），新手友好，后附口播获客github网址，开源分享.md",
+    "date": "2026-05-26",
+    "source": "https://x.com/Astronaut_1216/status/2059180933614330328",
+    "tags": [
+      "Claude Code",
+      "Agent",
+      "Skill",
+      "提示词"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "Skill 不是一段提示词。Skill 是一个有状态、有流程、有知识库、有自检机制的内容生产系统。",
+    "cover": "articles/assets/covers/59233c15454ebf72.jpg",
+    "published_at": "2026-05-26"
+  },
+  {
+    "title": "从 Prompt 到 Harness：Agent 工程真正的分水岭（小白友好版）",
+    "file": "从 Prompt 到 Harness：Agent 工程真正的分水岭（小白友好版）.md",
+    "date": "2026-05-26",
+    "source": "https://x.com/knoYee_/status/2059252983523934371",
+    "tags": [
+      "Claude Code",
+      "Agent",
+      "Skill",
+      "提示词"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "我们经常花很长时间调 Prompt，只为让 Agent 在项目中的表现更稳定。",
+    "cover": "articles/assets/covers/158fcb4d175914a0.jpg",
+    "published_at": "2026-05-26"
+  },
+  {
+    "title": "从 Prompt 到 Harness：如何理解 LLM Engineering",
+    "file": "从 Prompt 到 Harness：如何理解 LLM Engineering.md",
+    "date": "2026-05-26",
+    "source": "https://x.com/yan5xu/status/2059117572826746979",
+    "tags": [
+      "AI",
+      "收藏"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "虽然 LLM 应用的历史始于 2022 年 ChatGPT 问世，但工程实践已经从 Prompt Engineering，经历 Context Engineering，发…",
+    "cover": "",
+    "published_at": "2026-05-26"
+  },
+  {
+    "title": "怎么使用 Codex 和 Claude Code 重构前端 UI",
+    "file": "怎么使用 Codex 和 Claude Code 重构前端 UI.md",
+    "date": "2026-05-26",
+    "source": "https://x.com/leon7hao/status/2059191435753410630",
+    "tags": [
+      "Claude Code"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "Lody 由于底层技术栈和人力的原因，完全使用 Web 来统一构建的网页端、桌面端和移动端。最开始只做了网页端，后续慢慢添加了桌面端和移动端，同时又是几乎在 vibe c…",
+    "cover": "articles/assets/covers/8fad0244a6e8b37e.jpg",
+    "published_at": "2026-05-26"
+  },
+  {
+    "title": "改源代码",
+    "file": "改源代码.md",
+    "date": "2026-05-26",
+    "source": "https://x.com/jianshuo/status/2059197567456666012",
+    "tags": [
+      "Skill"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "今天下午，我在一个叫 SKILL.md 的文件里改了一行字。",
+    "cover": "articles/assets/covers/688e338aba6a7833.jpg",
+    "published_at": "2026-05-26"
+  },
+  {
+    "title": "Agentic Design Patterns：一本让我重新理解\"Agent 到底是什么\"的书",
+    "file": "Agentic Design Patterns：一本让我重新理解_Agent 到底是什么_的书.md",
+    "date": "2026-05-24",
+    "source": "https://x.com/yanhua1010/status/2058552177912947044",
+    "tags": [
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "Antonio Gullí 是 Google 的工程总监。他写了本 453 页的书，把 AI Agent 开发拆成了 21 种设计模式。",
+    "cover": "articles/assets/covers/2d10c22dd551abbe.jpg",
+    "published_at": "2026-05-24"
+  },
+  {
+    "title": "Markdown正在变成AI的语言，而HTML正在变成你的",
+    "file": "Markdown正在变成AI的语言，而HTML正在变成你的.md",
+    "date": "2026-05-24",
+    "source": "https://x.com/Pluvio9yte/status/2058008355353108654",
+    "tags": [
+      "HTML"
+    ],
+    "category": "工具与配置",
+    "quality": "A",
+    "summary": "Markdown正从“人类友好的写作语法”演变为“AI最优的序列化协议”，而HTML则重新成为人类消费复杂信息的默认UI层。",
+    "cover": "articles/assets/covers/167a8816f5f6ab0e.jpg",
+    "published_at": "2026-05-24"
+  },
+  {
+    "title": "为什么你的agent项目总是难以落地",
+    "file": "为什么你的agent项目总是难以落地.md",
+    "date": "2026-05-24",
+    "source": "https://x.com/anorth_chen/status/2058554497333407927",
+    "tags": [
+      "Claude Code",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "绝大部分agent项目在拿到业务正反馈之前，就被耗死在了手搓agent harness这些基础设施上",
+    "cover": "articles/assets/covers/369fb3ae3dfeb952.jpg",
+    "published_at": "2026-05-24"
+  },
+  {
+    "title": "油价砸到多少，中海油才会喊疼？！",
+    "file": "油价砸到多少，中海油才会喊疼？！.md",
+    "date": "2026-05-23",
+    "source": "https://xueqiu.com/7881199090/390581826",
+    "tags": [
+      "AI",
+      "收藏"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "真正看财报、搭模型、做DCF，预测上市公司业绩最准的价投博主",
+    "cover": "articles/assets/covers/c7318216bc89b7fc.jpg",
+    "published_at": "2026-05-23"
+  },
+  {
+    "title": "计算中海油估值，100%的人都错了！",
+    "file": "计算中海油估值，100%的人都错了！.md",
+    "date": "2026-05-23",
+    "source": "https://xueqiu.com/7881199090/390578249",
+    "tags": [
+      "AI",
+      "收藏"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "真正看财报、搭模型、做DCF，预测上市公司业绩最准的价投博主",
+    "cover": "articles/assets/covers/5dc8be5b08e729bf.jpg",
+    "published_at": "2026-05-23"
+  },
+  {
+    "title": "Linear 为什么这么快？技术拆解（中英双语）",
+    "file": "Linear为什么这么快_技术拆解_中英双语.md",
+    "date": "2026-05-21",
+    "source": "https://performance.dev/how-is-linear-so-fast-a-technical-breakdown",
+    "tags": [
+      "Linear",
+      "性能优化",
+      "Web开发",
+      "本地优先",
+      "中英双语"
+    ],
+    "category": "工具与配置",
+    "quality": "A",
+    "summary": "Dennis Brotzky 对 Linear 高性能体验的技术拆解：浏览器本地数据库、同步引擎、首次加载、代码分割、预加载、Service Worker、键盘优先设计与动画约束；已整理为中英双语对照版本。",
+    "cover": "",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-05-21"
+  },
+  {
+    "title": "A股电网设备ETF决策页：AI电力瓶颈的设备侧表达",
+    "file": "A股电网设备ETF决策页_AI电力瓶颈的设备侧表达.md",
+    "date": "2026-05-21",
+    "source": "A股行业ETF研究Agent HTML决策页",
+    "tags": [
+      "ETF",
+      "A股",
+      "电网设备",
+      "HTML决策页",
+      "投资研究"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "预渲染静态HTML决策页，包含结论、假设匹配、雪球行情、ETF对比、持仓暴露、估值质量、反证雷达和后续监控。",
+    "cover": "",
+    "published_at": "2026-05-21"
+  },
+  {
+    "title": "A股电网设备ETF纠偏报告：AI电力瓶颈的设备侧表达",
+    "file": "A股电网设备ETF纠偏报告_AI电力瓶颈的设备侧表达.md",
+    "date": "2026-05-21",
+    "source": "A股行业ETF研究Agent纠偏试运行",
+    "tags": [
+      "ETF",
+      "A股",
+      "电网设备",
+      "电力设备",
+      "AI电力瓶颈",
+      "投资研究"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "纠偏后主观察切换到159326电网设备ETF华夏；561380和159320作为恒生A股电网设备指数对照，159611/561560回到发电运营假设。",
+    "cover": "",
+    "published_at": "2026-05-21"
+  },
+  {
+    "title": "“超级鹿鼎公”的炒股模式",
+    "file": "“超级鹿鼎公”的炒股模式.md",
+    "date": "2026-05-20",
+    "source": "https://xueqiu.com/6502432455/360600282",
+    "tags": [
+      "AI",
+      "收藏"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "雪球“超级鹿鼎公”是我这两年潜心学习的对象，对煤电等行业及公司的研究很深入，他研究的有些公司也是我最近一两年抄作业的对象。比如“陕西能源”的公司分析，鹿鼎公更青睐同类的“…",
+    "cover": "",
+    "published_at": "2026-05-21"
+  },
+  {
+    "title": "万华的模式",
+    "file": "万华的模式.md",
+    "date": "2026-05-20",
+    "source": "https://xueqiu.com/5632341672/376041803",
+    "tags": [
+      "AI",
+      "收藏"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "万华化学，在化工这个公认最反人性的周期赛道里，却活成了所有对手最不想看到的样子。 行业龙头在盈亏线上挣扎，它前三季度仍有91.57亿归母净利润。针对万华MDI的倾销指控幅…",
+    "cover": "",
+    "published_at": "2026-05-21"
+  },
+  {
+    "title": "如何估算10年后的收益",
+    "file": "如何估算10年后的收益.md",
+    "date": "2026-05-20",
+    "source": "https://xueqiu.com/7708198303/376415341",
+    "tags": [
+      "AI",
+      "收藏"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "【散户乙】老窖的主营业务利润率高达50%，净资产收益率去年是45%，高居白酒股第一位。如果稍微有点财务知识的人，就会知道这两个数据的巨大差异意味着什么？",
+    "cover": "articles/assets/covers/3ec06439ccbee2b4.jpg",
+    "published_at": "2026-05-21"
+  },
+  {
+    "title": "我所理解的价值",
+    "file": "我所理解的价值.md",
+    "date": "2026-05-20",
+    "source": "https://xueqiu.com/1965894836/230961579",
+    "tags": [
+      "AI",
+      "收藏"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "从事投资也有十多年了，经历了很多起起落落，有些“价值”回归了，有些始终没有，或者只是一个周期起伏罢了。这让我思考什么是价值。",
+    "cover": "",
+    "published_at": "2026-05-21"
+  },
+  {
+    "title": "Claude Managed Agents 新功能：自托管沙盒与 MCP 隧道（双语）",
+    "file": "Claude_Managed_Agents_自托管沙盒与_MCP_隧道_双语.md",
+    "date": "2026-05-20",
+    "source": "https://claude.com/blog/claude-managed-agents-updates",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Managed Agents",
+      "MCP",
+      "双语翻译"
+    ],
+    "category": "Claude 应用",
+    "quality": "A",
+    "summary": "Claude Managed Agents 新增自托管沙盒与 MCP tunnels，让企业在自有边界内运行工具执行并连接私有服务。",
+    "cover": "articles/assets/covers/4934b72b12b3a1d8.png",
+    "source_name": "Claude Blog",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-05-20"
+  },
+  {
+    "title": "A 股电力 ETF 试运行报告：买到的是电力运营，不是电网设备",
+    "file": "A股电力ETF试运行报告_电力运营而非电网设备.md",
+    "date": "2026-05-20",
+    "source": "A股行业ETF研究Agent试运行",
+    "tags": [
+      "ETF",
+      "A股",
+      "电力",
+      "公用事业",
+      "投资研究",
+      "Agent试运行"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "电力 ETF 更准确表达电力运营商和公用事业现金流，不是电网设备订单弹性；159611 进入主观察池，561560 作为对照。",
+    "cover": "",
+    "published_at": "2026-05-20"
+  },
+  {
+    "title": "CPO 投资阅读版：AI 数据中心光互连瓶颈",
+    "file": "CPO投资阅读版_AI数据中心光互连瓶颈.md",
+    "date": "2026-05-20",
+    "source": "cpo.docx",
+    "tags": [
+      "CPO",
+      "AI数据中心",
+      "光互连",
+      "投资分析",
+      "可视化"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "把 CPO 研究文本重构为投资阅读路径：一句话结论、瓶颈利润池、公司分层、情景推演、验证清单与完整原文核对。",
+    "cover": "visuals/cpo-investment-map/assets/cpo-hero.png",
+    "published_at": "2026-05-20"
+  },
+  {
+    "title": "GPT2 又一套轻盈安静的提示词 x 适配各种用途",
+    "file": "GPT2 又一套轻盈安静的提示词 x 适配各种用途.md",
+    "date": "2026-05-19",
+    "source": "https://x.com/xiaoxiaodong01/status/2056615926724976911",
+    "tags": [
+      "提示词"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "其实这个提示词还是适用，比如说海报、信息图，或者自媒体封面，甚至是朋友圈或者邀请函，还有各式各样的场景都可适合。",
+    "cover": "articles/assets/covers/83707b2d80504522.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "企业级 Agent 构建指南",
+    "file": "企业级 Agent 构建指南.md",
+    "date": "2026-05-19",
+    "source": "https://x.com/ma_zhenyuan/status/2056633189687586958",
+    "tags": [
+      "Agent",
+      "企业级"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "上个月给一个客户定制了一套 Deep Research 系统，本质就是多 Agent，客户的报价 12W。",
+    "cover": "articles/assets/covers/6d2cd581501c29d5.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "你不知道的 AI Coding：非技术人的上手、场景与实战",
+    "file": "你不知道的 AI Coding：非技术人的上手、场景与实战.md",
+    "date": "2026-05-19",
+    "source": "https://x.com/HiTw93/status/2048230976447557787",
+    "tags": [
+      "Claude Code",
+      "AI Coding",
+      "Skill"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "上个月在公司里给产品和业务的小伙伴分享了下如何上手 AI Coding，加上最近又发了条推特，聊到不少同学因为订阅门槛没机会用上一线 AI Coding 工具，方法和习惯…",
+    "cover": "articles/assets/covers/2e50b259f82fda45.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "创建真正可用的 Skill 完整教程 - 拆解公众号排版",
+    "file": "创建真正可用的 Skill 完整教程 - 拆解公众号排版.md",
+    "date": "2026-05-18",
+    "source": "https://x.com/MinLiBuilds/status/2055980925452968351",
+    "tags": [
+      "Skill",
+      "HTML"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "我每次要把 MD 草稿排版到公众号，手动调样式 30 ～120分钟一篇。这种中频场景，非常适合做一个 Skill 。",
+    "cover": "articles/assets/covers/1bee143cf450386a.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "教程：手把手教你玩转Tom老板开源的html-anything项目",
+    "file": "教程：手把手教你玩转Tom老板开源的html-anything项目.md",
+    "date": "2026-05-18",
+    "source": "https://x.com/yinmin1987/status/2056184488376586646",
+    "tags": [
+      "Claude Code",
+      "Agent",
+      "Skill",
+      "HTML"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "Claude Code 团队的工程师 Thariq 最近发了一篇《The Unreasonable Effectiveness of HTML》，核心观点一句话：我们内部…",
+    "cover": "articles/assets/covers/05cb38a14f764c5c.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "我用 Cloudflare 免费搭了一套 AI 内容流水线，真的能跑起来",
+    "file": "我用 Cloudflare 免费搭了一套 AI 内容流水线，真的能跑起来.md",
+    "date": "2026-05-01",
+    "source": "https://x.com/xiangxiang103/status/2050199597113360755",
+    "tags": [
+      "Cloudflare"
+    ],
+    "category": "工具与配置",
+    "quality": "A",
+    "summary": "每天刷那么多信息，有用的记不住、存不下、找不到。",
+    "cover": "articles/assets/covers/4cc2288de5c25f60.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "两天时间，我把巴菲特70年的股东信变成了知识图谱",
+    "file": "两天时间，我把巴菲特70年的股东信变成了知识图谱.md",
+    "date": "2026-04-29",
+    "source": "https://x.com/binbinmath/status/2040690438122987762",
+    "tags": [
+      "Claude Code",
+      "知识图谱"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "有一天晚上，我在读巴菲特2024年的股东信，读到他说可口可乐从1994年给伯克希尔分红7500万美元，到2022年涨到了7.04亿美元——同一笔投资，分红翻了将近10倍。",
+    "cover": "articles/assets/covers/6bebc0ee2e18381b.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "开源「洁癖.Skill」，让你的Agent越用越聪明。",
+    "file": "开源「洁癖.Skill」，让你的Agent越用越聪明。.md",
+    "date": "2026-04-29",
+    "source": "https://x.com/Khazix0918/status/2049345300939391245",
+    "tags": [
+      "OpenClaw",
+      "Claude Code",
+      "Agent",
+      "Skill"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "今天没选题了，所以想开源一个我自己做的，已经用了快1个多月，迭代了好多版的一个我觉得很有用的Skill。",
+    "cover": "articles/assets/covers/35c40c8ab4dcf8ef.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "你不知道的 Claude Code：架构、治理与工程实践",
+    "file": "你不知道的 Claude Code：架构、治理与工程实践.md",
+    "date": "2026-03-13",
+    "source": "https://x.com/HiTw93/article/2032091246588518683",
+    "tags": [
+      "Claude Code",
+      "Agent",
+      "Skill"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "今天这篇文章源于最近半年深度使用 Claude Code、两个账号每月 40 刀氪金换来的一些踩坑经验，希望能给大伙一些输入。",
+    "cover": "articles/assets/covers/355dbc8509304e7a.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "如何让OpenClaw指挥三位大哥协作写代码？ 1",
+    "file": "如何让OpenClaw指挥三位大哥协作写代码？ 1.md",
+    "date": "2026-03-07",
+    "source": "https://mp.weixin.qq.com/s/ZQ0nc2NpXD76VLoan-QIFQ",
+    "tags": [
+      "OpenClaw",
+      "Claude Code",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "原创 刘小排 刘小排r 2026年3月2日 18:54",
+    "cover": "articles/assets/covers/b1c48082a3204319.jpg",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "Claude Native Designer: From Design to Ship (中英双语 / Bilingual)",
+    "file": "The_Claude_Native_Designer_Bilingual.md",
+    "date": "2026-03-05",
+    "source": "https://x.com/felixleezd/status/2029236285005860903",
+    "tags": [
+      "Claude",
+      "AI",
+      "Design",
+      "Figma",
+      "MCP",
+      "Vibe Coding",
+      "中英双语"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "summary": "Felix Lee 分享如何用 Claude Code 和 Figma MCP 从设计到构建完整产品的工作流，中英双语对照。",
+    "cover": "articles/assets/covers/1aac3c611b91f12a.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-03-05"
+  },
+  {
+    "title": "Claude Cowork：终极设置指南（中英双语 / Bilingual）",
+    "file": "Claude_Cowork_终极设置指南_中英双语.md",
+    "date": "2026-03-02",
+    "source": "https://x.com/witcheer/status/2027759832523051263",
+    "tags": [
+      "Claude",
+      "Cowork",
+      "AI",
+      "Agent",
+      "教程",
+      "中英双语"
+    ],
+    "category": "工具与配置",
+    "quality": "S",
+    "summary": "Claude Cowork 完整设置指南，中英双语对照。涵盖工作区配置、上下文文件、插件安装、工具连接和安全最佳实践。",
+    "cover": "articles/assets/covers/2da11f9e07c56e94.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-03-02"
+  },
+  {
+    "title": "如何像量化台一样模拟：完整预测市场模拟指南",
+    "file": "如何像量化台一样模拟_完整预测市场模拟指南.md",
+    "date": "2026-03-02",
+    "source": "https://x.com/gemchange_ltd/status/2027744530124951831",
+    "tags": [
+      "量化",
+      "预测市场",
+      "蒙特卡洛",
+      "AI",
+      "Python"
+    ],
+    "category": "投资研究",
+    "quality": "S",
+    "summary": "从蒙特卡洛基础到重要性抽样、粒子滤波、Copula 建模和基于代理的模拟，完整预测市场量化建模指南（含可运行代码）。",
+    "cover": "articles/assets/covers/c65061c5b4b87927.jpg",
+    "published_at": "2026-03-02"
+  },
+  {
+    "title": "构建 Claude Code 的教训：像 Agent 一样思考",
+    "file": "构建ClaudeCode的教训_像Agent一样思考.md",
+    "date": "2026-03-02",
+    "source": "https://x.com/trq212/status/2027463795355095314",
+    "tags": [
+      "Claude",
+      "Agent",
+      "AI工程",
+      "工具设计",
+      "Anthropic"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Thariq 分享 Anthropic 团队构建 Claude Code 过程中收获的工具设计教训：如何像 Agent 一样思考，从 elicitation 到渐进式披露的艺术。",
+    "cover": "articles/assets/covers/c4bd1adef3ac9437.jpg",
+    "published_at": "2026-03-02"
+  },
+  {
+    "title": "Claude 原生律所：2026 年 AI 法律实践指南",
+    "file": "Claude原生律所_AI法律实践指南.md",
+    "date": "2026-03-01",
+    "source": "https://x.com/zackbshapiro/status/2027389987444957625",
+    "tags": [
+      "AI",
+      "法律",
+      "Claude",
+      "Anthropic",
+      "法律科技"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Zack Shapiro 完整分享他如何用 Claude 经营一家两人律所，涵盖合同评审、修订标注、法律检索、客户沟通等实战工作流。",
+    "cover": "articles/assets/covers/b6eb2e6e9f564861.jpg",
+    "published_at": "2026-03-01"
+  },
+  {
+    "title": "1个个人+1个Agent，27天交付一个商用系统",
+    "file": "1个个人+1个Agent，27天交付一个商用系统.md",
+    "date": "2026-02-28",
+    "source": "https://x.com/wquguru/status/2027716143625187748",
+    "tags": [
+      "OpenClaw",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "1月初，研究火遍全网的开源项目OpenClaw时，我发现创始人Peter在66天内一个人提交了7178次代码，日均127次，其中最多的一天349次——平均每4分钟一次。这…",
+    "cover": "articles/assets/covers/9799e2913a6b0f9b.png",
+    "published_at": "2026-05-19"
+  },
+  {
+    "title": "我只是想试试 OpenClaw 管 VPS，结果顺手抓到一场挖矿入侵",
+    "file": "新手小白也能打赢VPS入侵战_OpenClaw实战复盘.md",
+    "date": "2026-02-28",
+    "source": "内部复盘改写",
+    "tags": [
+      "OpenClaw",
+      "VPS安全",
+      "新手运维",
+      "Docker",
+      "事件响应"
+    ],
+    "category": "工具与配置",
+    "quality": "A",
+    "summary": "以新手第一视角复盘：一次无意试用 OpenClaw 管理 VPS，如何从异常负载发现挖矿入侵并完成止血、清理与加固。",
+    "cover": "",
+    "published_at": "2026-02-28"
+  },
+  {
+    "title": "我的 VPS 被入侵挖矿的完整复盘：从 10 负载到清零",
+    "file": "VPS_被入侵挖矿的完整复盘_从发现到清理.md",
+    "date": "2026-02-28",
+    "source": "内部复盘（twitter-post-vps-hack.md）",
+    "tags": [
+      "安全",
+      "VPS",
+      "Docker",
+      "挖矿木马",
+      "事件响应"
+    ],
+    "category": "工具与配置",
+    "quality": "A",
+    "summary": "从VPS挖矿入侵事件发现、取证到完全清理的完整实录，包含入侵溯源、恶意样本分析和加固方案。",
+    "cover": "",
+    "published_at": "2026-02-28"
+  },
+  {
+    "title": "OpenClaw 从中级到高级完整教程",
+    "file": "OpenClaw_从中级到高级完整教程.md",
+    "date": "2026-02-26",
+    "source": "https://x.com/onehopea9/status/2026905651088339408",
+    "tags": [
+      "OpenClaw",
+      "教程",
+      "进阶"
+    ],
+    "category": "Agent 实战",
+    "quality": "S",
+    "summary": "从 AGENTS.md 工作规范到记忆优化、子 Agent、Cron 定时任务、Skill 开发、多渠道部署与性能调优的完整进阶指南。",
+    "cover": "articles/assets/covers/cf255b6816f95291.jpg",
+    "published_at": "2026-02-26"
+  },
+  {
+    "title": "从想法到实现：OpenClaw 远程调度 Mac 运行 OpenCode 全流程复盘",
+    "file": "从想法到实现_OpenClaw远程调度Mac_OpenCode全流程复盘.md",
+    "date": "2026-02-24",
+    "source": "原创",
+    "tags": [
+      "OpenClaw",
+      "OpenCode",
+      "自动化"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "复盘从自然语言指令到远程执行闭环的落地过程，重点讨论过程可观测与人机协作规划。",
+    "cover": "",
+    "published_at": "2026-02-24"
+  },
+  {
+    "title": "OpenClaw Memory终极指南",
+    "file": "OpenClaw Memory终极指南.md",
+    "date": "2026-02-23",
+    "source": "https://x.com/lijiuer92/status/2025678747509391664?s=20",
+    "tags": [
+      "OpenClaw",
+      "Memory",
+      "Agent"
+    ],
+    "category": "Agent 实战",
+    "quality": "S",
+    "summary": "系统拆解 OpenClaw 记忆架构现状、官方路线、社区方案与学术进展，并给出工程化方向。",
+    "cover": "articles/assets/covers/bdb3eed911c4ef4f.jpg",
+    "published_at": "2026-02-23"
+  },
+  {
+    "title": "为什么你的 OpenClaw 一定要安装 NotebookLM Skill",
+    "file": "为什么你的OpenClaw一定要安装NotebookLMSkill.md",
+    "date": "2026-02-23",
+    "source": "https://x.com/onenewbite/status/2024819940327379286",
+    "tags": [
+      "OpenClaw",
+      "NotebookLM",
+      "X Article"
+    ],
+    "category": "Agent 实战",
+    "quality": "S",
+    "summary": "通过 OpenClaw + NotebookLM 组合，实现 source 导入、清洗、审计与知识生产自动化。",
+    "cover": "articles/assets/covers/94c16637f3087a54.jpg",
+    "published_at": "2026-02-23"
+  },
+  {
+    "title": "如何从0-1在全新Mac mini上的安装OpenClawde？｜文科生学AI系列教程1",
+    "file": "如何从0-1在全新Mac mini上的安装OpenClawde_文科生学AI系列教程1.md",
+    "date": "2026-02-22",
+    "source": "https://x.com/wangdefou/status/2024801707218329982?s=46&t=o6nmInNQm8GsCZeHlQaxjQ",
+    "tags": [
+      "OpenClaw",
+      "Mac mini",
+      "教程"
+    ],
+    "category": "工具与配置",
+    "quality": "S",
+    "summary": "从零开始在 Mac mini 安装 OpenClaw 的完整步骤与关键注意事项。",
+    "cover": "articles/assets/covers/b1210e24608d340d.jpg",
+    "published_at": "2026-02-22"
+  },
+  {
+    "title": "年薪150万的工作，我用500美金的AI完成：个人业务Agent升级指南",
+    "file": "年薪150万的工作_我用500美金的AI完成_个人业务Agent升级指南.md",
+    "date": "2026-02-22",
+    "source": "https://x.com/xingpt/status/2025219080421277813?s=20",
+    "tags": [
+      "AI",
+      "Agent",
+      "效率"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "从时间杠杆转向算法杠杆：知识库、技能框架和自动化执行的个人业务升级路径。",
+    "cover": "articles/assets/covers/0a5a09bd763c6a89.jpg",
+    "published_at": "2026-02-22"
+  },
+  {
+    "title": "CPO 投资阅读版：AI 数据中心光互连瓶颈（交互专题入口）",
+    "file": "articles/CPO投资分析交互专题_AI数据中心光互连瓶颈.md",
+    "date": "2026-05-20",
+    "source": "https://lolock.github.io/halo-notes/visuals/cpo-investment-map/",
+    "tags": [
+      "CPO",
+      "AI数据中心",
+      "光互连",
+      "投资分析",
+      "可视化",
+      "交互专题"
+    ],
+    "category": "投资研究",
+    "quality": "A",
+    "summary": "AI 数据中心光互连瓶颈专题入口页，承接 CPO 长文研究内容并引导到可交互可展开的专题页。",
+    "cover": "visuals/cpo-investment-map/assets/cpo-hero.png",
+    "published_at": "2026-05-20"
+  }
 ]
