@@ -1,5 +1,27 @@
 [
   {
+    "title": "从编译通过到证明能跑：pstack 的单任务开发与排障流程 / From a Green Compile to Proven Working: pstack's Single-Task Development and Debugging Flow",
+    "file": "articles/从编译通过到证明能跑 — 中英双语.md",
+    "date": "2026-11-30",
+    "source": "https://x.com/qiwihuix/status/2127219264948191246",
+    "source_name": "X / qiwihui（@qiwihuix）",
+    "tags": [
+      "AI 编程",
+      "pstack",
+      "Agent 工作流",
+      "代码验收",
+      "TDD",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "拆解 pstack 的单任务开发与排障流程：Feature Playbook 的四道关（/architect 定边界、4 项吞吐检查点、强制写审分离交给 poteto-agent 子代理、有序提交加 /interrogate 对抗审查），以及 Bug fix Playbook 的科学排障四步（真实表面亲自复现、二分定位根因、最小修复后同表面复验、失败复现在先的提交顺序）；底线是 Prove It Works——编译通过、文件时间更新、Mock 单测绿灯都不算交付，验收证据必须来自真实运行的系统。中英双语全文。",
+    "cover": "articles/assets/x-2127219264948191246/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-01"
+  },
+  {
     "title": "从零构建一个多智能体编排器 / How to Build a Multi-Agent Orchestrator from Scratch",
     "file": "articles/从零构建一个多智能体编排器 — 中英双语.md",
     "date": "2026-11-30",
