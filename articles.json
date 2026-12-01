@@ -1,5 +1,28 @@
 [
   {
+    "title": "一天之内，修复你的一生 / How to fix your entire life in 1 day",
+    "file": "articles/一天之内，修复你的一生 — 中英双语.md",
+    "date": "2026-01-12",
+    "source": "https://x.com/thedankoe/status/2010751592346030461",
+    "source_name": "X / Dan Koe（@thedankoe）",
+    "tags": [
+      "行为改变",
+      "身份认同",
+      "心理学",
+      "目标设定",
+      "控制论",
+      "自我发展九阶段",
+      "双语翻译"
+    ],
+    "category": "自我成长",
+    "quality": "S",
+    "summary": "Dan Koe 的长文：真正的改变不是靠自律堆行动，而是换掉产生行动的身份。全文分七个部分——为什么你不是那个「会到那里的人」、你其实并不真想抵达、对身份的恐惧、心智发展的九个阶段、把智力理解为控制论式的反馈与迭代，以及一套可在一天内完成的「心理挖掘 + 打断自动驾驶 + 夜间综合」流程（愿景与反愿景、问卷、定时提醒、一年/一月/每日三层透镜），最后把人生组织成一场有赌注、有 Boss 战、有支线任务的电子游戏。中英双语全文，含 2 张原文配图。",
+    "cover": "articles/assets/x-2010751592346030461/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-01"
+  },
+  {
     "title": "从编译通过到证明能跑：pstack 的单任务开发与排障流程 / From a Green Compile to Proven Working: pstack's Single-Task Development and Debugging Flow",
     "file": "articles/从编译通过到证明能跑 — 中英双语.md",
     "date": "2026-11-30",
