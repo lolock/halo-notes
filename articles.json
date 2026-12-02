@@ -1573,10 +1573,10 @@
     "published_at": "2026-06-20"
   },
   {
-    "title": "驾驭 Claude Code：CLAUDE.md、Skills、Hooks、Rules、Subagents 等七种定制方法 / Steering Claude Code: CLAUDE.md files, skills, hooks, rules, subagents and more",
+    "title": "驾驭 Claude Code：何时用 CLAUDE.md、Skills、Hooks 与 Subagents / Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents",
     "file": "articles/Claude Code 定制指南.md",
     "date": "2026-06-18",
-    "source": "https://claude.com/blog/steering-claude-code-skills-hooks-rules-subagents-and-more",
+    "source": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
     "tags": [
       "Claude",
       "Anthropic",
@@ -1588,9 +1588,9 @@
     ],
     "category": "Claude 应用",
     "quality": "A",
-    "summary": "Claude Code 提供七种指令定制方法：CLAUDE.md、Rules、Skills、Subagents、Hooks、输出风格和系统提示追加，各有不同的加载时机、持久性和上下文成本。",
+    "summary": "Claude Code 的七种指令定制方法——CLAUDE.md、规则、技能、子代理、钩子、输出风格与追加系统提示——在加载时机、压缩行为、上下文成本和权威程度上的完整对照，并给出「何时该换一种方法」的判断清单。",
     "cover": "",
-    "source_name": "Claude Blog",
+    "source_name": "Claude Resources",
     "source_language": "en",
     "bilingual_format": "magazine-v1",
     "published_at": "2026-06-18"
