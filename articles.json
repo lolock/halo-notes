@@ -1,5 +1,25 @@
 [
   {
+    "title": "Prompt和Skill之后，我们可能都得学一点「AI管理学」",
+    "file": "articles/Prompt和Skill之后，我们可能都得学一点「AI管理学」.md",
+    "date": "2026-12-02",
+    "source": "https://x.com/khazix0918/status/2127977232861974939",
+    "source_name": "X / 数字生命卡兹克（@Khazix0918）",
+    "tags": [
+      "AI 管理学",
+      "Agent 组织",
+      "多智能体",
+      "智能治理",
+      "验证成本",
+      "制度设计"
+    ],
+    "category": "AI 与社会",
+    "quality": "S",
+    "summary": "卡兹克从「同时指挥 3000 个 Agent」的思想实验出发，指出能力供给可以指数级增长，而人类驾驭能力的水平几乎不变，于是提出「AI 管理学」的六维能力画像：定义问题、系统抽象、构建真值、配置智能、把判断编译成制度，最终落到治理——一个有 3000 个 Agent 的人如何被自己的价值观放大。",
+    "cover": "articles/assets/x-2127977232861974939/cover.jpg",
+    "published_at": "2026-12-02"
+  },
+  {
     "title": "桌面端、网页与 iOS 应用动画优化教程 / Continuity Animations on Desktop, Web and iOS: A Practical Guide",
     "file": "articles/桌面端、网页与 iOS 应用动画优化教程 — 中英双语.md",
     "date": "2026-12-02",
