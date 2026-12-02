@@ -1,5 +1,29 @@
 [
   {
+    "title": "桌面端、网页与 iOS 应用动画优化教程 / Continuity Animations on Desktop, Web and iOS: A Practical Guide",
+    "file": "articles/桌面端、网页与 iOS 应用动画优化教程 — 中英双语.md",
+    "date": "2026-12-02",
+    "source": "https://x.com/zacharyzhang/status/2127945353873768523",
+    "source_name": "X / 雷电芽衣（@ZacharyZhang）",
+    "tags": [
+      "界面动画",
+      "连续性过渡",
+      "共享元素",
+      "View Transitions",
+      "SwiftUI",
+      "交互设计",
+      "Prompt",
+      "中英双语"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "summary": "ZacharyZhang（雷电芽衣）把「连续性过渡」整理成一套可直接交给 AI 编程工具的施工规范：先说清连续性是什么——被点击的元素变形进入下一状态，中途不消失、不重建；再用八类常见场景（页面导航、卡片展开、迷你播放条、搜索框、数据图表、弹出菜单、标签切换、列表重排）建立元素对应表；接着给出渲染与时间参数（只用 transform、淡入淡出时机、手机与桌面时长差异、手势打断）、无障碍与验收清单；最后按 Web、iOS、Android、Flutter 与 Electron/Tauri 列出各平台官方共享元素 API，并附六个模块的拆解、完整合并版 Prompt 与三步实操流程。全文含 14 张改造前后动图缩略图，中英双语。",
+    "cover": "articles/assets/x-2127945353873768523/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-02"
+  },
+  {
     "title": "学任何东西快到让人以为你在作弊 / Learn Anything So Fast People Think You’re Cheating",
     "file": "articles/学任何东西快到让人以为你在作弊 — 中英双语.md",
     "date": "2026-11-29",
