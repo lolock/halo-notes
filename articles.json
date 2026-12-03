@@ -1971,19 +1971,23 @@
     "published_at": "2026-06-03"
   },
   {
-    "title": "A harness for every task dynamic workflows in Claude Code",
+    "title": "为每个任务定制专属挽具：Claude Code 的动态工作流 / A harness for every task: dynamic workflows in Claude Code",
     "file": "A harness for every task dynamic workflows in Claude Code.md",
-    "date": "2026-06-03",
+    "date": "2026-06-02",
+    "published_at": "2026-06-03",
     "source": "https://x.com/trq212/status/2061907337154367865",
+    "summary": "Claude Code 动态工作流（dynamic workflows）官方长文，中英双语全文：让 Claude 为每个任务即时写出专属挽具，含六种组合模式、九类实战场景与 token 成本取舍。",
+    "category": "Agent 实战",
+    "quality": "S",
+    "cover": "articles/assets/x-2061907337154367865/cover.jpg",
+    "source_name": "X (Anthropic / Claude Code)",
     "tags": [
       "Claude Code",
-      "Agent"
+      "Agent",
+      "Workflows"
     ],
-    "category": "Agent 实战",
-    "quality": "A",
-    "summary": "Last week, we released dynamic workflows in Claude Code. Claude can now write its own…",
-    "cover": "articles/assets/covers/29a9210be5baf044.jpg",
-    "published_at": "2026-06-03"
+    "source_language": "en",
+    "bilingual_format": "magazine-v1"
   },
   {
     "title": "How to master Dynamic Workflows in Claude Code 6 patterns and 14 steps Anthropic engineers actually",
