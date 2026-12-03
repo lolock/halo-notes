@@ -1,5 +1,26 @@
 [
   {
+    "title": "让 Claude 学会我的品味 / Getting Claude to learn my taste using Projects",
+    "file": "articles/x-2127793511445533031.md",
+    "date": "2026-12-01",
+    "source": "https://x.com/dfeinition/status/2127793511445533031",
+    "source_name": "X",
+    "tags": [
+      "Claude Projects",
+      "写作工作流",
+      "品味",
+      "Context",
+      "X Article"
+    ],
+    "category": "Claude 应用",
+    "quality": "S",
+    "summary": "Anthropic Claude 团队的 Dan Fein 讲怎么让 Claude Projects 学会自己的「品味」：先把日常批注攒在同一个项目里，再把窄批注改成能带动同类问题的宽批注（neighbor fixing），最后用一段提示词让 Claude 回读全部线程、把重复出现的偏好提炼成可盲测的原则并写进 skill，每周定时重跑这套「Van Dyck 循环」。中英双语全文，含 3 张配图与 2 段动图。",
+    "cover": "articles/assets/x-2127793511445533031/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-03"
+  },
+  {
     "title": "常驻 Agent 系统架构分析：深度解读 Anthropic《Building always-on agents》",
     "file": "articles/x-riba2534-always-on-agents.md",
     "date": "2026-12-02",
