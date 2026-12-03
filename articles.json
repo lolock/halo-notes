@@ -1,5 +1,24 @@
 [
   {
+    "title": "常驻 Agent 系统架构分析：深度解读 Anthropic《Building always-on agents》",
+    "file": "articles/x-riba2534-always-on-agents.md",
+    "date": "2026-12-02",
+    "source": "https://x.com/riba2534/status/2128267712434765973",
+    "source_name": "X",
+    "tags": [
+      "常驻 Agent",
+      "Anthropic",
+      "架构解读",
+      "Claude Managed Agents",
+      "X Article"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "深度解读 Anthropic《Building always-on agents》：常驻 Agent 的内核与普通 Agent 相同，差别在外围的五个原语——event inbox、timers、memory、permissions 与 outbox。逐章拆解各原语的最小实现、实践要点与 Managed Agents 托管对接面，核对 78%/40% 成本口径、auto mode 0.4%/17% 分类器数据与 webhook 语义，并给出脑手分离架构评估与自建/托管/混合选型路径。",
+    "cover": "articles/assets/x-2128267712434765973/cover.jpg",
+    "published_at": "2026-12-03"
+  },
+  {
     "title": "Prompt和Skill之后，我们可能都得学一点「AI管理学」",
     "file": "articles/Prompt和Skill之后，我们可能都得学一点「AI管理学」.md",
     "date": "2026-12-02",
