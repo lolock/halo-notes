@@ -49,6 +49,8 @@ const message = "<script> & 中文";
 <img src="data:image/svg+xml,bad" onerror="alert(1)">
 <script>window.articleExecuted = true</script>
 <iframe src="https://example.com/embed"></iframe>
+<video src="/halo-notes/articles/assets/demo.mp4" poster="/halo-notes/articles/assets/demo.jpg" loop autoplay muted playsinline controls preload="metadata"></video>
+<video src="javascript:alert(1)" poster="javascript:alert(2)"></video>
 <div style="display:none" id="content">普通文本</div>
 `;
   const metadata = {summary: '摘要 "quoted" <script>bad()</script> & 内容', cover: '/halo-notes/articles/assets/cover.jpg'};
@@ -70,9 +72,15 @@ const message = "<script> & 中文";
   check(content.querySelector('h2').textContent === '一节', 'bilingual heading keeps its Chinese title');
   check(content.querySelector('pre code').textContent === 'const message = "<script> & 中文";\n', 'code is preserved literally');
   check(content.querySelector('img[alt="封面"]').getAttribute('src') === '../articles/assets/cover.jpg', 'Pages-root image becomes portable');
+  const video = content.querySelector('video');
+  check(video.getAttribute('src') === '../articles/assets/demo.mp4', 'Pages-root video becomes portable');
+  check(video.getAttribute('poster') === '../articles/assets/demo.jpg', 'Pages-root poster becomes portable');
+  check(['loop', 'autoplay', 'muted', 'playsinline', 'controls'].every(name => video.hasAttribute(name)), 'video playback attributes survive');
+  check(video.getAttribute('preload') === 'metadata', 'video preload hint survives');
+  check(content.querySelectorAll('video').length === 1, 'unsafe video URLs are removed');
   check([...content.querySelectorAll('a')].find(a => a.textContent === '相对资源').getAttribute('href') === '../articles/assets/data.txt', 'legacy-root relative links survive');
   check([...content.querySelectorAll('a')].find(a => a.textContent === '保留锚点').getAttribute('href') === '#sec-0', 'fragment remains article-local');
-  check(!content.querySelector('script,iframe,[style],[onerror],[href^="javascript:"],[src^="data:"]'), 'unsafe markup and URLs are removed');
+  check(!content.querySelector('script,iframe,[style],[onerror],[href^="javascript:"],[src^="data:"],[poster^="javascript:"]'), 'unsafe markup and URLs are removed');
   check(content.querySelector('#user-content-content'), 'article IDs cannot clobber reader controls');
   check([...doc.querySelectorAll('script[src]')].every(s => /\/reader\.js\?/.test(s.src)), 'static runtime needs only reader enhancement');
   check(!doc.getElementById('tocLinks') && !doc.getElementById('sideToc'), 'no directory is shipped');

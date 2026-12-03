@@ -21,8 +21,8 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(common.source_key('https://twitter.com/author/status/123?s=20&utm_source=x'),common.source_key('https://x.com/other/status/123'))
         self.assertNotEqual(common.source_key('https://example.org/?id=1'), common.source_key('https://example.org/?id=2'))
     def test_resources_include_video_not_code(self):
-        md='[video](/halo-notes/articles/assets/a.mp4)\n![image](articles/assets/a.jpg)\n```html\n<a href="fake">demo</a>\n```\n`[x](fake)`\nhref="css/style.css" is a code explanation'
-        self.assertEqual(common.local_targets(md),['articles/assets/a.jpg','articles/assets/a.mp4'])
+        md='[video](/halo-notes/articles/assets/a.mp4)\n![image](articles/assets/a.jpg)\n<video src="/halo-notes/articles/assets/b.mp4" poster="/halo-notes/articles/assets/b.jpg"></video>\n```html\n<a href="fake">demo</a>\n```\n`[x](fake)`\nhref="css/style.css" is a code explanation'
+        self.assertEqual(common.local_targets(md),['articles/assets/a.jpg','articles/assets/a.mp4','articles/assets/b.jpg','articles/assets/b.mp4'])
     def test_path_boundary(self):
         for p in ('../private.md','articles/../x.md','/tmp/x.md','articles/x.html'):
             with self.assertRaises(ValueError): common.article_path(p)

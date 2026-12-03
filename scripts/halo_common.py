@@ -76,7 +76,8 @@ def local_targets(markdown):
     markdown = re.sub(r'(`+).*?\1', '', '\n'.join(lines))
     markdown = markdown.replace(r'\[', '').replace(r'\]', '')
     targets = re.findall(r'!?\[[^\]]*\]\(<?([^\s)>]+)', markdown)
-    targets += re.findall(r'<[A-Za-z][^>]*?\b(?:src|href)=[\"\']([^\"\']+)', markdown)
+    for tag in re.findall(r'<[A-Za-z][^>]*>', markdown):
+        targets += re.findall(r'\b(?:src|href|poster)=[\"\']([^\"\']+)', tag)
     result = set()
     for target in targets:
         u = urlsplit(target)

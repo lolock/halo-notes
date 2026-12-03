@@ -85,8 +85,8 @@ function renderArticle({template, markdown, metadata = {}, file, siteUrl = DEFAU
     for (const script of doc.querySelectorAll('script[src]')) {
       if (!/\/reader\.js(?:\?|$)/.test(script.getAttribute('src'))) script.remove();
     }
-    doc.querySelectorAll('[href],[src]').forEach(node => {
-      for (const key of ['href', 'src']) {
+    doc.querySelectorAll('[href],[src],[poster]').forEach(node => {
+      for (const key of ['href', 'src', 'poster']) {
         if (node.hasAttribute(key)) node.setAttribute(key, fromArticlePage(node.getAttribute(key), siteUrl));
       }
     });

@@ -106,8 +106,19 @@
 /* A wash behind every capture, so a slow image is never an empty hole. */
 .content img { background: var(--wash); }
 
+.content video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 1.7em 0;
+  border-radius: 4px;
+  background: var(--wash);
+}
+
 @media (min-width: 640px) {
   .content img { width: 100%; margin: 1.9em 0; border-radius: 4px; }
+  .content video { margin: 1.9em 0; }
 }
 
 /* Desktop reading scale: comfortable measure, restrained plate overhang,
@@ -161,6 +172,13 @@
   .content li { text-align: left; }
   .content img {
     display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: min(80vh, 720px);
+    margin: 2em auto;
+    border-radius: 4px;
+  }
+  .content video {
     width: auto;
     max-width: 100%;
     max-height: min(80vh, 720px);
@@ -321,6 +339,7 @@
   .content p, .content li { orphans: 3; widows: 3; }
   .content h1, .content h2, .content h3 { break-after: avoid; }
   .content img { width: 100%; margin: 1em 0; }
+  .content video { width: 100%; margin: 1em 0; }
   .content pre, .content table { overflow: visible; }
   .content pre { white-space: pre-wrap; }
   .content table { display: table; width: 100%; table-layout: fixed; }

@@ -9,16 +9,22 @@
       : {html: marked.parse(md, {gfm: true, breaks: false}), sections: []};
     el.innerHTML = purify.sanitize(reading.html, {
       USE_PROFILES: {html: true},
-      FORBID_TAGS: ['style', 'iframe', 'form', 'input', 'button', 'video', 'audio'],
-      FORBID_ATTR: ['style', 'srcset'], SANITIZE_NAMED_PROPS: true
+      FORBID_TAGS: ['style', 'iframe', 'form', 'input', 'button', 'audio'],
+      FORBID_ATTR: ['style', 'srcset'], SANITIZE_NAMED_PROPS: true,
+      ADD_TAGS: ['video'],
+      ADD_ATTR: ['src', 'poster', 'loop', 'autoplay', 'muted', 'playsinline', 'controls', 'preload']
     });
-    el.querySelectorAll('a[href],img[src]').forEach(node => {
-      const key = node.tagName === 'IMG' ? 'src' : 'href';
-      try {
-        const target = new URL(node.getAttribute(key), doc.baseURI);
-        if (!['http:', 'https:', ...(key === 'href' ? ['mailto:'] : [])].includes(target.protocol)) node.removeAttribute(key);
-      } catch { node.removeAttribute(key); }
-      if (key === 'href') node.rel = 'noopener noreferrer';
+    el.querySelectorAll('a[href],img[src],video').forEach(node => {
+      const keys = node.tagName === 'A' ? ['href'] : node.tagName === 'VIDEO'
+        ? ['src', 'poster'].filter(key => node.hasAttribute(key)) : ['src'];
+      for (const key of keys) {
+        try {
+          const target = new URL(node.getAttribute(key), doc.baseURI);
+          if (!['http:', 'https:', ...(key === 'href' ? ['mailto:'] : [])].includes(target.protocol)) node.removeAttribute(key);
+        } catch { node.removeAttribute(key); }
+      }
+      if (node.tagName === 'VIDEO' && !node.hasAttribute('src')) node.remove();
+      if (node.tagName === 'A') node.rel = 'noopener noreferrer';
     });
     const title = el.querySelector('h1')?.textContent.trim() || '';
     const isBilingual = reading.sections.length > 0;
