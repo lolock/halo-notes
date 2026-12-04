@@ -76,7 +76,6 @@ function renderArticle({template, markdown, metadata = {}, file, siteUrl = DEFAU
     if (!el) throw new Error('reader template is missing the content element');
     const reading = article.render(el, markdown, {marked, purify: createPurify(dom.window), bilingual});
     el.dataset.rendered = 'true';
-    doc.body.classList.toggle('magazine-reader', reading.bilingual);
     const title = reading.title || metadata.title || path.posix.basename(file, '.md');
     const description = descriptionFor(el, metadata);
     const url = articleUrl(file), canonical = new URL(url, siteUrl).href;
