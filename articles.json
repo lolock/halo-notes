@@ -1,5 +1,27 @@
 [
   {
+    "title": "你的野心才是 Agent 的瓶颈 / Your Ambition is your Agent's Bottleneck",
+    "file": "articles/你的野心才是 Agent 的瓶颈 — 中英双语.md",
+    "date": "2026-12-02",
+    "source": "https://x.com/addyosmani/status/2128026328871952420",
+    "source_name": "X / Addy Osmani（@addyosmani）",
+    "tags": [
+      "AI Agent",
+      "野心",
+      "验证",
+      "产品判断",
+      "10x 思维",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Addy Osmani 谈为什么 Agent 的瓶颈通常是你自己的野心：用工厂从蒸汽机换电机却保留旧天轴的例子说明，换了引擎不改布局，产出不变；你要跨过的不只是自己的估计，还有模型对自己能力的估计。文章用 2x、5x、10x、100x 四级阶梯拆出每一级先断的是什么（工具、流程、验证、判断），并给出四条产品野心路径：清空已达成共识的待办、实验二十次而不是争论一次、构建你不知道的部分但要给功能设定死亡日期、以及问『一个新团队会造什么』。最后落到真正的约束——验证、决策、按时砍掉——给出回滚率等三个信号、IMPOSSIBLE.md 和「把估算除以 30」的具体做法。中英双语全文，含原文 18 张配图。",
+    "cover": "articles/assets/x-2128026328871952420/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-04"
+  },
+  {
     "title": "优步如何评估每月百万次 Agent Skill 调用 / How Uber Evals 1 Million Agent Skill Invocations a Month",
     "file": "articles/x-2125008806249930999.md",
     "date": "2026-11-23",
