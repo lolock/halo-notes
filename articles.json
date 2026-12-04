@@ -1,5 +1,28 @@
 [
   {
+    "title": "把 AI Agent 用到出神入化的完整指南（简报、记忆、技能、评测、品味、并行与自动化） / How to Get Dangerously Good with AI Agents",
+    "file": "articles/把 AI Agent 用到出神入化的完整指南 — 中英双语.md",
+    "date": "2026-12-03",
+    "source": "https://x.com/gregisenberg/status/2128546860163879229",
+    "source_name": "X / Greg Isenberg（@gregisenberg）",
+    "tags": [
+      "AI Agent",
+      "提示词",
+      "记忆系统",
+      "技能",
+      "评测",
+      "自动化",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Greg Isenberg 的七部分实战指南：像带新人一样给 agent 写简报、用 brain/ 文件夹搭建记忆系统、把工作沉淀为技能文件、用 evals 评测并自动改进技能、把品味写进 taste.md、用 worktree 并行跑多个 agent，以及连接工具并设置晨间简报和每晚复盘的自动化闭环。附可直接复制的提示词模板与文件结构。中英双语全文，含 4 张配图。",
+    "cover": "articles/assets/x-2128546860163879229/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-04"
+  },
+  {
     "title": "自优化工程：用 Gemini 4 Neon 打造自我改进 AI 循环（完整教程） / Autoresearch Engineering: Build a Self-Improving AI Loop With Gemini 4 Neon (Full Course)",
     "file": "articles/自优化工程：用 Gemini 4 Neon 打造自我改进 AI 循环（完整教程）.md",
     "date": "2026-12-01",
