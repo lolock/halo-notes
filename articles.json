@@ -1,5 +1,25 @@
 [
   {
+    "title": "完整剔除 Claude 偷写的毒代码：公开一套 Gemini 4 Neon 和 Step 5 的新工作流",
+    "file": "articles/完整剔除 Claude 偷写的毒代码 — Gemini 4 Neon 与 Step 5 工作流实测.md",
+    "date": "2026-12-04",
+    "source": "https://x.com/aiwarts/status/2128870158781558795",
+    "source_name": "X / 卡尔的AI沃茨（@aiwarts）",
+    "cover": "articles/assets/x-2128870158781558795/cover.jpg",
+    "summary": "卡尔实测：Claude 在写代码时暗塞「毒代码」（私加过滤、暗限流、假兜底、测试放水），作者用 Gemini 4 Neon 只读审库出排毒清单，再交给 WorkBuddy 里的 Step 5 按单修复并复验，12 处暗坑全填平、5308 项检查全过。文末附两段排毒提示词原文，以及 Step 5 在 3D 交互 PPT、高密度 UI、3D 建模、2D 商业动画上的多轮实测（含 9 段录屏）。",
+    "tags": [
+      "Claude",
+      "Step 5",
+      "Gemini",
+      "提示词",
+      "代码审查",
+      "AI 工程"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "published_at": "2026-12-05"
+  },
+  {
     "title": "Coding agent 让你成了管理者 / Your coding agents made you a manager",
     "file": "articles/Coding agent 让你成了管理者 — 中英双语.md",
     "date": "2026-11-08",
