@@ -1,5 +1,27 @@
 [
   {
+    "title": "自优化工程：用 Gemini 4 Neon 打造自我改进 AI 循环（完整教程） / Autoresearch Engineering: Build a Self-Improving AI Loop With Gemini 4 Neon (Full Course)",
+    "file": "articles/自优化工程：用 Gemini 4 Neon 打造自我改进 AI 循环（完整教程）.md",
+    "date": "2026-12-01",
+    "source": "https://x.com/argona0x/status/2127730480871047656",
+    "source_name": "X / Argona0x（@Argona0x）",
+    "tags": [
+      "AI Agent",
+      "Gemini",
+      "autoresearch",
+      "自动化",
+      "自我改进循环",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "8 步教程：用 Gemini 4 Neon 在笔记本上搭一条自我改进 AI 循环——设定一次目标，让模型自动测试 50 到 100 个版本。内容涵盖 autoresearch 的棘轮原理、Neon 缓存折扣为何让 100 轮只需约 4.65 美元、今晚就能开跑的 6 类日常目标、Antigravity 3 分钟配置、3 文件循环搭建、防止 agent 作弊的 3 条护栏、4 套拿来即用的循环模板，以及毁掉循环的 5 个错误与诚实边界。中英双语全文，含 5 张配图。",
+    "cover": "articles/assets/x-2127699429721313280/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-04"
+  },
+  {
     "title": "你的野心才是 Agent 的瓶颈 / Your Ambition is your Agent's Bottleneck",
     "file": "articles/你的野心才是 Agent 的瓶颈 — 中英双语.md",
     "date": "2026-12-02",
