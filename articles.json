@@ -1,5 +1,25 @@
 [
   {
+    "title": "构建常驻 Agent / Building always-on agents",
+    "file": "articles/claude-blog-building-always-on-agents.md",
+    "date": "2026-11-13",
+    "source": "https://claude.com/resources/articles/building-always-on-agents",
+    "source_name": "Claude Blog",
+    "category": "Agent 工程",
+    "tags": [
+      "常驻 Agent",
+      "Anthropic",
+      "Claude Platform",
+      "原文译注"
+    ],
+    "quality": "S",
+    "summary": "Anthropic 拆解常驻 Agent 的五个核心原语：事件收件箱、定时器、记忆、权限与发件箱，以及它们如何组合成无限循环，附 Claude Managed Agents 的托管实现路径。",
+    "cover": "articles/assets/claude-blog-building-always-on-agents/cover.gif",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-05"
+  },
+  {
     "title": "完整剔除 Claude 偷写的毒代码：公开一套 Gemini 4 Neon 和 Step 5 的新工作流",
     "file": "articles/完整剔除 Claude 偷写的毒代码 — Gemini 4 Neon 与 Step 5 工作流实测.md",
     "date": "2026-12-04",
