@@ -1,5 +1,26 @@
 [
   {
+    "title": "Coding agent 让你成了管理者 / Your coding agents made you a manager",
+    "file": "articles/Coding agent 让你成了管理者 — 中英双语.md",
+    "date": "2026-11-08",
+    "source": "https://x.com/addyosmani/status/2119332146485891501",
+    "source_name": "X / Addy Osmani（@addyosmani）",
+    "cover": "articles/assets/x-2119332146485891501/cover.jpg",
+    "summary": "Addy Osmani 长文（中英双语）：整天和 coding agent 打交道，你其实已经在做管理——选任务、写指令、委派、跟进、验收。文章把优秀工程管理者的做法逐条映射到 Claude Code 工作流：给它验证机制、设定清晰上下文、让纠正复利、默认放手决策、先定计划再动工、尽早纠偏快速重启、委派任务而非判断、设计无人值守的运行、扩展验证而非注意力、决定不做什么，以及类比的边界。",
+    "tags": [
+      "AI 工作流",
+      "Claude Code",
+      "工程管理",
+      "X Article",
+      "中英双语"
+    ],
+    "quality": "S",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "category": "AI 工程",
+    "published_at": "2026-12-04"
+  },
+  {
     "title": "把 AI Agent 用到出神入化的完整指南（简报、记忆、技能、评测、品味、并行与自动化） / How to Get Dangerously Good with AI Agents",
     "file": "articles/把 AI Agent 用到出神入化的完整指南 — 中英双语.md",
     "date": "2026-12-03",
