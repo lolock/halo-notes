@@ -21,6 +21,7 @@
   max-width: 34rem;
   margin: 0 auto;
   padding: 4px 22px calc(56px + env(safe-area-inset-bottom, 0px));
+  container: reader / inline-size;
 }
 @media (min-width: 640px) {
   .reader { padding: 12px 0 120px; }
@@ -114,6 +115,59 @@
   margin: 1.7em 0;
   border-radius: 4px;
   background: var(--wash);
+}
+
+/* Bilingual sources keep both columns. Groups align related passages, never
+   individual lines; narrow measures stack the translation under the Chinese. */
+.bilingual-group { margin: 1.8em 0 2.4em; }
+.bilingual-section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
+.bilingual-column { min-width: 0; }
+.language-label {
+  margin-bottom: 18px;
+  font: 11px/1.5 var(--sans);
+  letter-spacing: .08em;
+  color: var(--meta);
+}
+.bilingual-column[lang="en"] {
+  color: var(--text);
+  font-size: 16px;
+  border-top: 1px solid var(--hair);
+  padding-top: var(--translation-block-padding, 20px);
+}
+.bilingual-column[lang="en"] p,
+.bilingual-column[lang="en"] li { line-height: 1.7; hyphens: auto; }
+.bilingual-column > :last-child { margin-bottom: 0; }
+.bilingual-group--compact .language-label,
+.bilingual-group--intro > .bilingual-section:first-child .language-label { margin-bottom: 8px; }
+.bilingual-group--compact .bilingual-section,
+.bilingual-group--intro > .bilingual-section:first-child {
+  --translation-block-padding: 10px;
+  row-gap: 12px;
+}
+.bilingual-group--after-block { margin-top: .65em; }
+.bilingual-group--before-block { margin-bottom: .65em; }
+.bilingual-group--intro > h2,
+.bilingual-group--intro > h3 { margin-top: .9em; padding-top: .65em; }
+.heading-translation {
+  display: block;
+  font-size: .62em;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0;
+  color: var(--meta);
+  margin-top: .45em;
+}
+.heading-separator { display: none; }
+
+@container reader (min-width: 54rem) {
+  .bilingual-section { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); column-gap: 34px; }
+  .bilingual-column[lang="en"] {
+    font-size: 17px;
+    border-top: 0;
+    padding-top: 0;
+    border-left: 1px solid var(--hair);
+    padding-left: 30px;
+  }
 }
 
 @media (min-width: 640px) {
@@ -221,6 +275,15 @@
     max-height: min(80vh, 720px);
     margin: 2.1em 0;
   }
+}
+
+@media (min-width: 720px) {
+  .magazine-reader .reader,
+  .magazine-reader .topbar {
+    width: min(68rem, calc(100% - 48px));
+    max-width: 68rem;
+  }
+  .magazine-reader .topbar { padding-inline: 0; }
 }
 
 /* The homepage desktop stage embeds .content inside a container whose width
@@ -340,6 +403,9 @@
   .content h1, .content h2, .content h3 { break-after: avoid; }
   .content img { width: 100%; margin: 1em 0; }
   .content video { width: 100%; margin: 1em 0; }
+  .bilingual-group, .bilingual-section { break-inside: auto; }
+  .bilingual-section { display: block; }
+  .bilingual-column[lang="en"] { font-size: inherit; margin-top: 1em; }
   .content pre, .content table { overflow: visible; }
   .content pre { white-space: pre-wrap; }
   .content table { display: table; width: 100%; table-layout: fixed; }

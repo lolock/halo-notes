@@ -94,6 +94,7 @@
       const reading = window.HaloArticle.render(el, markdown, {
         marked: window.marked, purify: window.DOMPurify, bilingual: window.HaloBilingual
       });
+      document.body.classList.toggle('magazine-reader', reading.bilingual);
       document.title = (reading.title || '文章阅读') + ' - Halo Notes';
       initialAnchor = hashTarget();
       alignInitialAnchor();
