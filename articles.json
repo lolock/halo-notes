@@ -1,5 +1,25 @@
 [
   {
+    "title": "谷歌官方释出的 Agent 设计技能全套清单：DESIGN.md、前端设计与图像视频提示指南",
+    "file": "articles/谷歌官方释出的 Agent 设计技能全套清单.md",
+    "date": "2026-12-04",
+    "source": "https://x.com/67bruh67/status/2128790162385895889",
+    "source_name": "X / Nathan（@67bruh67）",
+    "cover": "articles/assets/x-2128790162385895889/cover.jpg",
+    "summary": "Nathan 整理谷歌官方公开的设计体系：gemini-frontend-design 前端技能（官方评测对常见第三方技能 75% 胜率）、DESIGN.md 品牌设计规范与 Atmospheric Glass 完整示例、extract-design-md 抽取技能、enhance-prompt 提示词补全、modern-web-guidance 现代 CSS、可访问性调试、Nano Banana 图像与 Veo 3.1 视频提示公式、Google AI 视觉识别文章与响应式布局课程，附实际效果预览视频。",
+    "tags": [
+      "Google",
+      "Gemini",
+      "DESIGN.md",
+      "Agent 技能",
+      "UI 设计",
+      "提示词"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "published_at": "2026-12-05"
+  },
+  {
     "title": "构建常驻 Agent / Building always-on agents",
     "file": "articles/claude-blog-building-always-on-agents.md",
     "date": "2026-11-13",
