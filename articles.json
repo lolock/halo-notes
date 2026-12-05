@@ -1,5 +1,26 @@
 [
   {
+    "title": "如何让你的 Grokbot 每周自己学会新技能（完整指南） / How To Make Your Grokbots Learn New Skills Every Week (Full Guide)",
+    "file": "articles/x-2128795963494203500.md",
+    "date": "2026-12-04",
+    "source": "https://x.com/HeyYoGB/status/2128795963494203500",
+    "source_name": "X / GBE（@HeyYoGB）",
+    "tags": [
+      "Grok",
+      "Grokbot",
+      "skills",
+      "自动化",
+      "X Article"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "GBE 讲怎么让 Grokbot 团队每周五早上 6 点自动完成一轮自我改进：所有技能放进一个共享 SKILL.md 库、每个 bot 一条窄研究赛道、有封顶的周五研究 pass 配完整提示词、统一技能模板、去重加日志的护栏，以及三周后的成本审计；附 6 组真实学到的技能与 4 个供料模板推荐。中英双语全文。",
+    "cover": "articles/assets/x-2128795963494203500/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-06"
+  },
+  {
     "title": "谷歌官方释出的 Agent 设计技能全套清单：DESIGN.md、前端设计与图像视频提示指南",
     "file": "articles/谷歌官方释出的 Agent 设计技能全套清单.md",
     "date": "2026-12-04",
