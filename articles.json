@@ -1,5 +1,26 @@
 [
   {
+    "title": "Rex：为编码智能体而生的终端 / Rex: The Agent-Native Terminal",
+    "file": "articles/lai-28-rex.md",
+    "date": "2026-12-05",
+    "source": "https://blog.lai.so/2026-12-05/",
+    "source_name": "blog.lai.so / laiso",
+    "tags": [
+      "终端",
+      "编码智能体",
+      "Rex",
+      "多路复用器",
+      "中日双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Ghostty 作者 Mitchell Hashimoto 新公司 Superlogical 的终端/多路复用器 Rex 开放公测。作者认为其本质价值不在客户端，而在承载智能体运行的服务器基础设施：OSC 7501 程序状态协议与 OSC 7577 自动重启协议让智能体可以无头自动操控终端并在进程中断后恢复会话。Rex 瞄准编码智能体的中间件层，加上 Lua 服务端插件系统，可作为多智能体跨会话循环的云端底座。日文原文与中文对照。",
+    "cover": "articles/assets/lai-28-rex/cover.jpg",
+    "source_language": "ja",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-06"
+  },
+  {
     "title": "设计师如何在新经济中蓬勃发展 / How designers can thrive in the new economy",
     "file": "articles/x-2128897166420877779.md",
     "date": "2026-12-04",
