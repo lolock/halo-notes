@@ -1,5 +1,26 @@
 [
   {
+    "title": "AI 智能体 101：是什么、如何运作 / Agentes de IA 101: qué son y cómo funcionan",
+    "file": "articles/Agentes_de_IA_101_中英双语.md",
+    "date": "2026-12-05",
+    "source": "https://x.com/santtiagom_/status/2129233504357507256",
+    "tags": [
+      "Agent",
+      "AI",
+      "入门",
+      "教程",
+      "中西双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "santi 写给初学者的智能体入门长文：用旅行社顾问的例子讲清什么是智能体、模型/指令/tools/循环/上下文/记忆/权限/harness 各部件的作用，workflow 与智能体的取舍，以及如何用 SDK 写出第一个智能体。中文全文翻译 + 西班牙语原文对照。",
+    "cover": "articles/assets/agentes-ia-101/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "source_name": "X / santi（@santtiagom_）",
+    "published_at": "2026-12-07"
+  },
+  {
     "title": "事件驱动架构的基本功 / Fundamentals of event-driven architecture",
     "file": "articles/事件驱动架构的基本功_Fundamentals of event-driven architecture.md",
     "date": "2026-12-04",
