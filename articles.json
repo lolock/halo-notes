@@ -1,5 +1,24 @@
 [
   {
+    "title": "不改光猫桥接，让手机在外走 IPv6 直连回家",
+    "file": "articles/x-2129265545195532582.md",
+    "date": "2026-12-05",
+    "source": "https://x.com/zihua0/status/2129265545195532582",
+    "source_name": "X / yahaa（@zihua0）",
+    "tags": [
+      "IPv6",
+      "家庭网络",
+      "软路由",
+      "Tailscale",
+      "X Article"
+    ],
+    "category": "工具与配置",
+    "quality": "S",
+    "summary": "不改光猫桥接、不动拨号，通过 DHCPv6-PD 让光猫给 Ubuntu 软路由动态委派 /62 前缀，配合 nftables 状态防火墙与 Tailscale，实现手机在外走公网 IPv6 安全直连回家；含完整配置、排障路径与实测数据。",
+    "cover": "articles/assets/x-2129265545195532582/cover.jpg",
+    "published_at": "2026-12-06"
+  },
+  {
     "title": "如何让你的 Grokbot 每周自己学会新技能（完整指南） / How To Make Your Grokbots Learn New Skills Every Week (Full Guide)",
     "file": "articles/x-2128795963494203500.md",
     "date": "2026-12-04",
