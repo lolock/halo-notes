@@ -1,5 +1,27 @@
 [
   {
+    "title": "工单系统对智能体的「不合理的高效」/ The unreasonable effectiveness of ticketing systems for agents",
+    "file": "articles/工单系统对智能体的不合理的高效 — 中英双语.md",
+    "date": "2026-12-05",
+    "source": "https://x.com/hwchase17/status/2129260263098679585",
+    "source_name": "X / Harrison Chase（@hwchase17）",
+    "tags": [
+      "X Article",
+      "Agent 工程",
+      "工单系统",
+      "HITL",
+      "evals",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Harrison Chase 论工单系统作为智能体通信基架的四象限：人类建单人类做单、人类建单智能体做单（评测与规格）、智能体建单人类做单（异步人机协同）、智能体建单智能体做单（长程状态），附 Linear、Decagon、LangChain GTM Agent 与 Factory Workstreams 实例。中英双语全文。",
+    "cover": "articles/assets/x-2129260263098679585/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-06"
+  },
+  {
     "title": "Claude Code 团队如何看待验证 / How the Claude Code team thinks about verification",
     "file": "articles/x-2122590683055993308.md",
     "date": "2026-11-17",
