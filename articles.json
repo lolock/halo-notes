@@ -1,5 +1,26 @@
 [
   {
+    "title": "事件驱动架构的基本功 / Fundamentals of event-driven architecture",
+    "file": "articles/事件驱动架构的基本功_Fundamentals of event-driven architecture.md",
+    "date": "2026-12-04",
+    "source": "https://x.com/boyney123/status/2128760301478682629",
+    "summary": "David Boyne 近十年事件驱动架构经验浓缩为三项基本功：识别事件与系统行为、消息传递与集成模式、长期运维与维护，附全套可视化资源链接。中英双语全文。",
+    "category": "AI 工程",
+    "quality": "A",
+    "cover": "articles/assets/x-2128760301478682629/cover.jpg",
+    "source_name": "X / David Boyne（@boyney123）",
+    "tags": [
+      "事件驱动架构",
+      "EDA",
+      "分布式系统",
+      "架构",
+      "中英双语"
+    ],
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-06"
+  },
+  {
     "title": "Rex：为编码智能体而生的终端 / Rex: The Agent-Native Terminal",
     "file": "articles/lai-28-rex.md",
     "date": "2026-12-05",
