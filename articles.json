@@ -1,5 +1,28 @@
 [
   {
+    "title": "智能体的三层架构：Harness、Loop 与 Graph / Harness, Loop, Graph: The 3 Layers That Decide If Your AI Agent Works",
+    "file": "articles/智能体三层架构_Harness_Loop_Graph_中英双语.md",
+    "date": "2026-11-08",
+    "source": "https://x.com/0xwhitemon/status/2119430401701621865",
+    "source_name": "X / Whitemon（@0xWhitemon）",
+    "tags": [
+      "Agent 工程",
+      "AI",
+      "Harness",
+      "Loop",
+      "Graph",
+      "X Article",
+      "中英双语"
+    ],
+    "category": "Agent 工程",
+    "quality": "S",
+    "summary": "为什么智能体反复失败：问题不在提示词也不在模型，而在模型周围的三层系统——Harness 给能力和边界，Loop 给证据驱动的验证循环，Graph 给多步骤工作流形状。中英双语对照，含故障症状对照表、失败升级归档表和起飞前检查清单。",
+    "cover": "articles/assets/harness-loop-graph/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-06"
+  },
+  {
     "title": "成为 AI 时代的品味创造者 / Becoming a Tastemaker in the Age of AI",
     "file": "articles/x-2129269239810814156.md",
     "date": "2026-12-05",
