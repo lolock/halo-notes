@@ -15,7 +15,7 @@ const DEFAULT_SITE_URL = 'https://lolock.github.io/halo-notes/';
 const OUTPUT_MARKER = '.halo-static-output';
 const MARKER_CONTENT = 'Halo Notes generated site v1\n';
 const PUBLIC_FILES = ['index.html', 'reader.html', 'article.html', 'manifest.webmanifest', '.nojekyll'];
-const PUBLIC_DIRS = ['articles', 'assets', 'visuals'];
+const PUBLIC_DIRS = ['articles', 'assets', 'visuals', 'card'];
 const RENDER_INPUTS = ['scripts/build_site.cjs', 'package-lock.json', 'reader.html', 'assets/article-content.js',
   'assets/bilingual.js', 'assets/vendor/marked.js', 'assets/vendor/purify.js'];
 const sha256 = value => crypto.createHash('sha256').update(value).digest('hex');
@@ -170,7 +170,11 @@ function buildSite({root = ROOT, output = path.join(root, '_site'), siteUrl = DE
   const staging = fs.mkdtempSync(path.join(path.dirname(output), '.halo-site-build-'));
   try {
     for (const file of PUBLIC_FILES) copyPublic(path.join(root, file), path.join(staging, file));
-    for (const dir of PUBLIC_DIRS) copyPublic(path.join(root, dir), path.join(staging, dir));
+    for (const dir of PUBLIC_DIRS) {
+      const source = path.join(root, dir);
+      // card/ is optional: intro cards appear only for articles that generated one.
+      if (fs.existsSync(source)) copyPublic(source, path.join(staging, dir));
+    }
     fs.mkdirSync(path.join(staging, 'read'));
     for (const file of files) {
       const markdown = fs.readFileSync(path.join(root, file), 'utf8');
