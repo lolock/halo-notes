@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rex：为编码智能体而生的终端 · Halo Notes</title>
+<meta name="description" content="Ghostty 作者 Mitchell Hashimoto 新公司 Superlogical 的终端/多路复用器 Rex 开放公测。作者认为其本质价值不在客户端，而在承载智能体运行的服务器基础设施：OSC 7501 程序状态协议与 OSC 7577 自动重启协议让智能体可以无头自动操控终端并在进程中">
+<style>
+:root{--paper:#f7f4ed;--ink:#23211c;--ink-soft:#57534a;--ink-faint:#8a857a;--rule:#ddd6c8;--accent:#8c5a2b;--card:#fffdf8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC','Source Han Serif SC',serif;line-height:1.75;padding:0 20px 96px}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 30% 0%,rgba(255,255,255,.55),transparent 60%)}
+.sheet{max-width:680px;margin:0 auto}
+.masthead{display:flex;justify-content:space-between;align-items:baseline;padding:26px 2px 18px;border-bottom:1px solid var(--ink);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.masthead .brand{font-weight:bold;color:var(--ink);text-decoration:none}
+.masthead .brand:hover{color:var(--accent)}
+.cover{margin:44px 0 0;background:var(--card);padding:10px;border:1px solid var(--rule);box-shadow:0 1px 2px rgba(35,33,28,.06),0 12px 32px rgba(35,33,28,.08)}
+.cover img{display:block;width:100%;height:auto}
+.cover figcaption{padding:10px 4px 4px;font-size:12px;color:var(--ink-faint);font-style:italic}
+.kicker{margin-top:44px;text-align:center;font-size:12px;letter-spacing:.3em;color:var(--accent);text-transform:uppercase}
+h1{margin-top:14px;text-align:center;font-size:clamp(26px,5vw,38px);line-height:1.3;font-weight:bold;letter-spacing:.01em}
+.subtitle{margin-top:10px;text-align:center;font-size:clamp(15px,2.6vw,18px);font-style:italic;color:var(--ink-soft);line-height:1.5}
+.rule{display:flex;align-items:center;justify-content:center;gap:14px;margin:30px 0;color:var(--ink-faint)}
+.rule::before,.rule::after{content:'';width:64px;border-top:1px solid var(--rule)}
+.guide{font-size:16.5px;text-align:justify;text-justify:inter-ideograph}
+.guide p{margin:0 0 1.1em;text-indent:2em}
+.guide p:first-child{text-indent:0}
+.guide p:first-child::first-letter{font-size:2.6em;float:left;line-height:1;padding:4px 10px 0 0;color:var(--accent);font-weight:bold}
+.pull{margin:34px auto;padding:0 8px;text-align:center;max-width:34em}
+.pull p{font-size:clamp(19px,3.6vw,23px);line-height:1.7;font-style:italic;color:var(--ink)}
+.pull p::before{content:'「';color:var(--accent)}
+.pull p::after{content:'」';color:var(--accent)}
+.pull p + p{margin-top:14px}
+.meta{margin-top:38px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:14px 4px;display:flex;flex-wrap:wrap;gap:6px 26px;font-size:13px;color:var(--ink-soft)}
+.meta dt{color:var(--ink-faint);letter-spacing:.08em;font-size:11px;text-transform:uppercase}
+.meta dd{margin-left:6px;display:inline}
+.meta div{display:flex;align-items:baseline}
+.meta a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:3px}
+.meta a:hover{color:var(--accent)}
+.cta{margin-top:46px;text-align:center}
+.cta a{display:inline-block;padding:15px 44px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-size:16px;letter-spacing:.22em;background:var(--card);transition:all .25s ease;box-shadow:3px 3px 0 var(--rule)}
+.cta a:hover{background:var(--ink);color:var(--paper);box-shadow:3px 3px 0 var(--accent)}
+.cta .hint{margin-top:12px;font-size:12px;color:var(--ink-faint)}
+.colophon{margin-top:64px;text-align:center;font-size:12px;color:var(--ink-faint);letter-spacing:.1em}
+@media (max-width:560px){body{padding:0 16px 72px}.guide{font-size:16px;text-align:left}.cover{padding:6px}.meta{gap:4px 16px}}
+</style>
+</head>
+<body>
+<div class="sheet">
+<header class="masthead"><a class="brand" href="../index.html">Halo Notes</a><span>文章卡片 · Article Card</span></header>
+<figure class="cover"><img src="../articles/assets/lai-28-rex/cover.jpg" alt="封面题图 / cover" loading="lazy"></figure>
+<p class="kicker">AI 工程</p>
+<h1>Rex：为编码智能体而生的终端</h1>
+<p class="subtitle">Rex: The Agent-Native Terminal</p>
+<div class="rule">◆</div>
+<div class="guide"><p>Ghostty 作者 Mitchell Hashimoto 新公司 Superlogical 的终端 Rex 开放公测，但它的本质不是客户端，而是承载编码智能体运行的服务器基础设施：OSC 7501/7577 协议让智能体可以无头操控终端、在中断后恢复会话，Lua 服务端插件又把扩展性推向 Vim/Emacs 的方向。</p></div>
+<div class="pull"><p>Rex 的本质价值不在客户端应用，而在于包括服务器端在内的智能体运行基础设施。</p><p>如果是「智能体使用智能体来延续」的循环概念，能做的事情应该更多。</p></div>
+<dl class="meta">
+<div><dt>作者</dt><dd>blog.lai.so / laiso</dd></div>
+<div><dt>日期</dt><dd>2026-12-05</dd></div>
+<div><dt>来源</dt><dd><a href="https://blog.lai.so/2026-12-05/" rel="noopener noreferrer">原文 ↗</a></dd></div>
+</dl>
+<div class="cta">
+<a href="../read/lai-28-rex.html">阅读全文</a>
+<p class="hint">中英对照全文 · full bilingual text</p>
+</div>
+<footer class="colophon">Halo Notes — 纸上留白，字里有光</footer>
+</div>
+</body>
+</html>
