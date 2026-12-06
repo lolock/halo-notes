@@ -79,6 +79,7 @@ def render_card(
     scale: float = 2.0,
     max_height: int = 20000,
     timeout: float = 60,
+    selector: str = "",
 ) -> dict:
     html_path = str(Path(html_path).resolve())
     output_path = str(Path(output_path).resolve())
@@ -157,17 +158,34 @@ def render_card(
             )
             time.sleep(0.6)
 
-            height = cdp.call(
-                "Runtime.evaluate",
-                {
-                    "expression": (
-                        "Math.ceil(Math.max("
-                        "document.documentElement.scrollHeight,"
-                        "document.body ? document.body.scrollHeight : 0))"
-                    ),
-                    "returnByValue": True,
-                },
-            )["result"].get("value", 1000)
+            height = 0
+            if selector:
+                # A fixed-size design (e.g. a 16:9 card) is smaller than the
+                # synthetic viewport, so document scrollHeight reports the
+                # viewport and leaves a paper-coloured band below the artwork.
+                # Measure the element itself instead.
+                expr = (
+                    "(() => { const el = document.querySelector(%r);"
+                    " if (!el) return null; const r = el.getBoundingClientRect();"
+                    " return [Math.ceil(r.width), Math.ceil(r.height)]; })()" % selector
+                )
+                box = cdp.call(
+                    "Runtime.evaluate", {"expression": expr, "returnByValue": True}
+                )["result"].get("value")
+                if box:
+                    width, height = int(box[0]), int(box[1])
+            if not (selector and height):
+                height = cdp.call(
+                    "Runtime.evaluate",
+                    {
+                        "expression": (
+                            "Math.ceil(Math.max("
+                            "document.documentElement.scrollHeight,"
+                            "document.body ? document.body.scrollHeight : 0))"
+                        ),
+                        "returnByValue": True,
+                    },
+                )["result"].get("value", 1000)
             height = max(1, min(int(height), max_height))
 
             cdp.call(
@@ -224,6 +242,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--scale", type=float, default=2.0, help="Device scale factor for retina output (default 2)")
     parser.add_argument("--max-height", type=int, default=20000, help="Height cap in CSS px")
     parser.add_argument("--timeout", type=float, default=60)
+    parser.add_argument(
+        "--selector",
+        default="",
+        help="Crop to this CSS selector's box instead of the whole document",
+    )
     return parser.parse_args()
 
 
@@ -236,6 +259,7 @@ def main() -> int:
         scale=args.scale,
         max_height=args.max_height,
         timeout=args.timeout,
+        selector=args.selector,
     )
     print(json.dumps(info, ensure_ascii=False))
     return 0
