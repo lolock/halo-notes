@@ -1,5 +1,26 @@
 [
   {
+    "title": "Claude Code 团队如何看待验证 / How the Claude Code team thinks about verification",
+    "file": "articles/x-2122590683055993308.md",
+    "date": "2026-11-17",
+    "source": "https://x.com/addyosmani/status/2122590683055993308",
+    "source_name": "X / Addy Osmani（@addyosmani）",
+    "cover": "articles/assets/x-2122590683055993308/cover.jpg",
+    "tags": [
+      "Claude Code",
+      "验证",
+      "测试",
+      "AI 工程",
+      "X Article"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Claude Code 团队约 90% 的代码由 Claude 编写并评审。文章系统讲了三类最值得投入的测试（E2E、属性测试、差分测试），以及团队的验证工程实践：verify 冒烟技能、失败三轮转人工、39 项 diff 触发的可靠性清单、变更不能修改评判自己的检查、观察模式上线的提交卡口、把漏网案例提炼成规则的两条路径，以及如何用正式评估防止评审系统过拟合。",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-06"
+  },
+  {
     "title": "不改光猫桥接，让手机在外走 IPv6 直连回家",
     "file": "articles/x-2129265545195532582.md",
     "date": "2026-12-05",
