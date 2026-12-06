@@ -1,5 +1,26 @@
 [
   {
+    "title": "设计师如何在新经济中蓬勃发展 / How designers can thrive in the new economy",
+    "file": "articles/x-2128897166420877779.md",
+    "date": "2026-12-04",
+    "source": "https://x.com/dannydecimals/status/2128897166420877779",
+    "source_name": "X / Danny Martinez（@dannydecimals）",
+    "tags": [
+      "X Article",
+      "设计师",
+      "AI 原型",
+      "设计系统",
+      "中英双语"
+    ],
+    "category": "创作与设计",
+    "quality": "A",
+    "summary": "PM 都在用 AI 做原型，设计师该反对还是收拾残局？答案是都不选。作者用 1927 年有声电影和 1985 年 Mac 排版革命两段历史说明：每次新工具出现都会引发地盘之争，而终局总是工作本身被重新设计、掌握新工具的人胜出。2026 年的新瓶颈是「知道该造什么」——设计师的出路是停止守护产出，转而把判断编成设计系统与护栏，投入理解用户这个始终稀缺的本质。中英双语对照。",
+    "cover": "articles/assets/x-2128897166420877779/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-06"
+  },
+  {
     "title": "智能体的三层架构：Harness、Loop 与 Graph / Harness, Loop, Graph: The 3 Layers That Decide If Your AI Agent Works",
     "file": "articles/智能体三层架构_Harness_Loop_Graph_中英双语.md",
     "date": "2026-11-08",
