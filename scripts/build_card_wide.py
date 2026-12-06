@@ -1,24 +1,26 @@
 #!/usr/bin/env python3
-"""Generate the phone-first in-chat article card (4:3, cover on top, paper panel below).
+"""Generate the phone in-chat article card (0.83 portrait, large type).
 
-Why this shape:
-  * Chat clients paint an inline image at
-    ``width = min(frameHeight * ratio, maxWidth, 100%)``. A portrait card
-    (ratio ~0.73) therefore renders at roughly half the column width, while a
-    ratio above ~0.95 spans the full message column. 4:3 (1.333) fills it.
-  * A phone message column is ~390 CSS px, so the card is authored at 2x that
-    (780x585): every type size is exactly twice its on-device size. Anything
-    under ~20 design px (10 device px) is unreadable there, so the card carries
-    a headline, one dek and a meta line - never a full introduction.
-  * Text never sits on the artwork. A photographic cover with type over it is
-    illegible at phone size and collides with whatever the illustration already
-    says; a solid paper panel keeps contrast at 100%.
+Canvas shape is dictated by the phone client, not by taste: the chat view paints
+an inline image into a fixed portrait frame with `object-fit: cover`, and that
+frame measures ~0.83 (width/height) on the phone. A 4:3 landscape card is
+therefore cropped at both sides - headlines lose their first and last characters
+- while a card at the frame's own ratio is shown whole. Hence 830x1000.
+
+  * Phone shows the card at roughly 300-360 CSS px, about 0.40x of 830: every
+    type size below is ~2.4x its on-device size, and nothing under 24 design px
+    (10 device px) is legible there. The card carries a headline, one dek and a
+    meta line - never a full introduction.
+  * Text never sits on the artwork: the cover is its own band at the top and the
+    panel is paper. Type over a photo is illegible at this size.
+  * The dek is pinned above the meta line with `margin-top:auto`, so a long dek
+    never pushes the footer out of the canvas.
 
 Usage:
     python3 scripts/build_card_wide.py --file articles/<name>.md \
         [--quote TEXT | --dek TEXT] [--output <path>.html]
 
-Then: python3 scripts/render_card_image.py <html> -o <png> --width 780 --scale 2 --selector .card
+Then: python3 scripts/render_card_image.py <html> -o <png> --width 830 --scale 3 --selector .card
 """
 import argparse
 import base64
@@ -30,8 +32,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_card import ROOT, load_entry, parse_markdown, split_title, strip_md  # noqa: E402
 
-W, H = 780, 585
-COVER_H = 220
+W, H = 830, 1000
+COVER_H = 470
 
 STYLE = f"""
 *{{margin:0;padding:0;box-sizing:border-box}}
@@ -40,18 +42,18 @@ body{{background:#efeade;font-family:Georgia,'Songti SC','Noto Serif CJK SC',ser
   border:1px solid #ded6c6;display:flex;flex-direction:column;position:relative}}
 .cover{{position:relative;height:{COVER_H}px;flex:none;overflow:hidden;background:#e4ddcd}}
 .cover img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
-.strip{{position:absolute;left:0;top:0;bottom:0;width:6px;background:#a8622c}}
-.panel{{flex:1;padding:20px 30px 20px;display:flex;flex-direction:column;min-height:0}}
-.kicker{{flex:none;font-family:Helvetica,'PingFang SC',sans-serif;font-size:19px;letter-spacing:.2em;
+.spine{{position:absolute;left:0;top:0;bottom:0;width:8px;background:#a8622c}}
+.panel{{flex:1;min-height:0;padding:32px 62px 28px;display:flex;flex-direction:column;min-height:0}}
+.kicker{{flex:none;font-family:Helvetica,'PingFang SC',sans-serif;font-size:26px;letter-spacing:.14em;
   text-transform:uppercase;color:#a8622c}}
-h1{{flex:none;margin-top:10px;font-size:40px;line-height:1.28;font-weight:700;letter-spacing:-.01em;
+h1{{flex:none;margin-top:16px;font-size:58px;line-height:1.24;font-weight:700;letter-spacing:-.015em;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}
+.en{{flex:none;margin-top:12px;font-size:27px;line-height:1.38;font-style:italic;color:#6d6558;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
-.en{{flex:none;margin-top:8px;font-size:20px;line-height:1.4;font-style:italic;color:#6d6558;
-  display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}}
-.dek{{flex:none;margin-top:auto;font-size:28px;line-height:1.5;color:#3a352c;border-left:3px solid #c98a52;
-  padding-left:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
-.meta{{flex:none;margin-top:12px;padding-top:12px;border-top:1px solid #ded6c6;display:flex;align-items:baseline;
-  gap:16px;font-family:Helvetica,'PingFang SC',sans-serif;font-size:20px;color:#6d6558}}
+.dek{{flex:none;margin-top:auto;font-size:32px;line-height:1.6;color:#332e26;border-left:5px solid #c98a52;
+  padding-left:20px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}}
+.meta{{flex:none;margin-top:22px;padding-top:18px;border-top:1.5px solid #ded6c6;display:flex;
+  align-items:baseline;gap:18px;font-family:Helvetica,'PingFang SC',sans-serif;font-size:26px;color:#6d6558}}
 .meta .read{{margin-left:auto;color:#a8622c;font-weight:700}}
 """
 
@@ -103,7 +105,7 @@ def build(args) -> Path:
     elif args.dek:
         dek = args.dek.strip()
     else:
-        dek = whole_sentences(first_paragraph(zh_lines) or entry.get('summary', ''), 48)
+        dek = whole_sentences(first_paragraph(zh_lines) or entry.get('summary', ''), 60)
 
     img = ROOT / (entry.get('cover') or '').lstrip('/')
     bg = f'<img alt="" src="{data_url(img)}">' if img.is_file() else ''
@@ -114,7 +116,7 @@ def build(args) -> Path:
 <html lang="zh-CN"><head><meta charset="utf-8"><title>{html.escape(zh_title)}</title>
 <style>{STYLE}</style></head><body>
 <div class="card">
-  <div class="cover"><span class="strip"></span>{bg}</div>
+  <div class="cover"><span class="spine"></span>{bg}</div>
   <div class="panel">
     <div class="kicker">{html.escape(entry.get('category', 'Halo Notes'))} · 导读</div>
     <h1>{html.escape(zh_title)}</h1>
