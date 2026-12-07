@@ -1,5 +1,27 @@
 [
   {
+    "title": "Rex：Ghostty 作者的免费终端复用器，手机丝滑远程控制 AI Coding Agent 全攻略（中英双语 / Bilingual）",
+    "file": "articles/Rex_Ghostty作者终端复用器_手机远程AI_Agent全攻略_中英双语.md",
+    "date": "2026-12-05",
+    "source": "https://x.com/boss_leo_liu/status/2129081598176096670",
+    "tags": [
+      "Rex",
+      "Ghostty",
+      "终端",
+      "Claude Code",
+      "远程开发",
+      "中英双语"
+    ],
+    "category": "工具与配置",
+    "quality": "S",
+    "cover": "articles/assets/rex-ghostty-harness/cover.jpg",
+    "summary": "Ghostty 作者 Mitchell Hashimoto Hashimoto 新公司 Superlogical 推出的免费终端 Rex：libghostty 渲染内核 + 持久化复用器 + Agent 控制平面。全文实测 iTerm2 vs Ghostty vs Rex 边界、41 套主题与视觉调校、init.lua 完整配置模板、iPhone 扫码配对与代理排坑全实录。",
+    "source_name": "X / 刘老板（赛博版）（@boss_leo_liu）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-07"
+  },
+  {
     "title": "AI 智能体 101：是什么、如何运作 / Agentes de IA 101: qué son y cómo funcionan",
     "file": "articles/Agentes_de_IA_101_中英双语.md",
     "date": "2026-12-05",
