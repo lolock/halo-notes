@@ -1,5 +1,26 @@
 [
   {
+    "title": "提示词终极指南：土豆姐 lauren 是怎么跟 AI 对话的？（附 12 套大白话提示词写法） / The Ultimate Prompting Guide: How lauren Talks to AI",
+    "file": "articles/x-2129796770049773568.md",
+    "date": "2026-12-07",
+    "source": "https://x.com/suoha_ai/status/2129810628533440681",
+    "tags": [
+      "提示词工程",
+      "AI Agent",
+      "Grok Bot",
+      "X Article",
+      "中英双语"
+    ],
+    "category": "Agent 实战",
+    "quality": "A",
+    "summary": "梭哈.AI 梳理 xAI Grok Bot 负责人 lauren（@poteto）全部提示词方法论：8 条核心原推文（敢提狂想级目标、先复述对齐、拒绝最小改动补丁、实证验收、攒专业词、规则消融盲测、裸跑观察后固化检查、pstack 只是临时补丁），加上 Addy Osmani、Matt Pocock、Ibelick、Brian D. Evans 与 swyx 峰会的落地案例，并整理出 12 套可直接复制的大白话提示词模板，逐套标注适用与禁用边界。中英双语全文。",
+    "cover": "articles/assets/x-2129796770049773568/cover.jpg",
+    "source_name": "X / 梭哈.AI（@SUOHA_AI）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-07"
+  },
+  {
     "title": "智能的两条前沿 / The Two Frontiers of Intelligence",
     "file": "articles/x-2129601701812592963.md",
     "date": "2026-12-06",
