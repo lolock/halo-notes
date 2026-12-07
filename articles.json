@@ -1,5 +1,26 @@
 [
   {
+    "title": "智能的两条前沿 / The Two Frontiers of Intelligence",
+    "file": "articles/x-2129601701812592963.md",
+    "date": "2026-12-06",
+    "source": "https://x.com/satyanadella/status/2129601701812592963",
+    "tags": [
+      "AI 战略",
+      "微软",
+      "智能经济学",
+      "X Article",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "微软 CEO 萨提亚·纳德拉谈智能的两条前沿：第一条是构建智能本身，第二条是构建\"成本—产出\"前沿——为每个任务匹配恰当水平的智能而非堆最强的模型。他以斯蒂格勒的信息经济学为框架，给出五步法：从结果出发、按业务结果写评测、选恰当的智能、按难度路由、让循环持续运转，并引用 GitHub Copilot Fusion 与联合利华贸易理赔系统的例子。中英双语全文。",
+    "cover": "",
+    "source_name": "X / Satya Nadella（@satyanadella）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-07"
+  },
+  {
     "title": "AI 写作不行，但可以是个极好的编辑 / The slop machine is a great editor",
     "file": "articles/AI写作不行但可以是个极好的编辑_The_slop_machine_is_a_great_editor.md",
     "date": "2026-12-04",
