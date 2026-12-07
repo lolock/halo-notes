@@ -1,5 +1,26 @@
 [
   {
+    "title": "AI 写作不行，但可以是个极好的编辑 / The slop machine is a great editor",
+    "file": "articles/AI写作不行但可以是个极好的编辑_The_slop_machine_is_a_great_editor.md",
+    "date": "2026-12-04",
+    "source": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/",
+    "tags": [
+      "写作",
+      "AI 写作",
+      "Claude",
+      "工作流",
+      "中英双语"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "summary": "Anthropic 工程师 Felix Rieseberg 谈写作与 AI：大语言模型生成的文字仍像电梯音乐，但 AI 是极好的编辑。给出五步工作流——先想清楚要说啥、搭大纲、写注定扔掉的草稿、让模型当编辑、玩弄语言，附起手提示词，并解释写作为何比编程和数学更难被 AI 攻克。中英双语全文。",
+    "cover": "articles/assets/slop-machine-editor/cover.jpg",
+    "source_name": "Felix Rieseberg 博客（felixrieseberg.com）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-07"
+  },
+  {
     "title": "Rex：Ghostty 作者的免费终端复用器，手机丝滑远程控制 AI Coding Agent 全攻略（中英双语 / Bilingual）",
     "file": "articles/Rex_Ghostty作者终端复用器_手机远程AI_Agent全攻略_中英双语.md",
     "date": "2026-12-05",
