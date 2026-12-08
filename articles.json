@@ -1,5 +1,26 @@
 [
   {
+    "title": "从 P vs NP 聊聊造 benchmark",
+    "file": "articles/x-2129974615502209272.md",
+    "date": "2026-12-07",
+    "source": "https://x.com/JamesZhu1102/status/2129974615502209272",
+    "source_name": "X / James Zhu（@JamesZhu1102）",
+    "cover": "articles/assets/x-2129974615502209272/cover.jpg",
+    "tags": [
+      "benchmark",
+      "评测",
+      "AI 评测方法论",
+      "X Article",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "summary": "James Zhu 从计算复杂性里的 P vs NP 切入，提出造领域 benchmark 的核心方法：找「Hard to find, easy to verify」的产物——先用人类专家的高质量交付物确定好解存在，再据此写出验收 verifier（从 P 映射到 NP），把模型能否端到端做出同类产物变成可 eval 的 benchmark 题。中英双语对照版。",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "设计师的色彩指南 / Color for Designers",
     "file": "articles/x-2130374365435060500.md",
     "date": "2026-12-08",
