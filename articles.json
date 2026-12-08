@@ -1,5 +1,26 @@
 [
   {
+    "title": "设计师的色彩指南 / Color for Designers",
+    "file": "articles/x-2130374365435060500.md",
+    "date": "2026-12-08",
+    "source": "https://x.com/isaacdsign/status/2130374365435060500",
+    "source_name": "X / Isaac（@isaacdsign）",
+    "cover": "articles/assets/x-2130374365435060500/cover.jpg",
+    "tags": [
+      "设计",
+      "色彩",
+      "UI 设计",
+      "X Article",
+      "中英双语"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "summary": "Isaac 字体排版文章的续篇，讲界面设计中选色与用色的实战经验：让大部分颜色保持低饱和、把亮色留给需要注意力的地方、用灰度测试检验明暗对比、一个品牌色配大量中性色、60-30-10 比例分配、搭建十级色阶而不是随手发明新色、按用途而非外观命名颜色、可点击元素专属一个颜色、设计按钮的全部五种状态、深色模式不是简单反色、正文对比度至少 4.5:1、不要只靠颜色传达错误信息、黄色和蓝色同明度值观感却不同、给灰色和阴影掺入品牌色调、颜色要放在真实设计环境里判断。中英双语全文，附 14 张作者自制示意配图。",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "好文章，用不用 Agent 都一样 / Good writing, with or without an agent",
     "file": "articles/x-2130198795678015606.md",
     "date": "2026-12-08",
