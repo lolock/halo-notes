@@ -1,5 +1,27 @@
 [
   {
+    "title": "DESIGN.md 究竟该怎么写？拆完 Google 与 Vercel，我整理出这套 1+7 模板体系 / How Should DESIGN.md Be Written? A 1+7 Template System Distilled from Google and Vercel",
+    "file": "articles/x-2130183785908232650.md",
+    "date": "2026-12-08",
+    "source": "https://x.com/tanglele0318/status/2130183785908232650",
+    "tags": [
+      "DESIGN.md",
+      "AI 前端",
+      "设计规范",
+      "Grok Bot",
+      "X Article",
+      "中英双语"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "summary": "乐乐（@tanglele0318）拆解 Google Stitch、Vercel 与 awesome-design-md 三类公开 DESIGN.md 的优劣，给出自己的 1+7 设计规范体系：顶部 YAML 参数头加 omitted 待补清单、五段式正文骨架、总分模块化挂载、精准还原与风格迁移双模式、未知项留白防编造、文档即事实源的工作闭环，附完整模板骨架与九套模板对照表。中英双语全文。",
+    "cover": "articles/assets/x-2130183785908232650/cover.jpg",
+    "source_name": "X / 乐乐（@tanglele0318）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-08"
+  },
+  {
     "title": "提示词终极指南：土豆姐 lauren 是怎么跟 AI 对话的？（附 12 套大白话提示词写法） / The Ultimate Prompting Guide: How lauren Talks to AI",
     "file": "articles/x-2129796770049773568.md",
     "date": "2026-12-07",
