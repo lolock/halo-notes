@@ -1,5 +1,26 @@
 [
   {
+    "title": "好文章，用不用 Agent 都一样 / Good writing, with or without an agent",
+    "file": "articles/x-2130198795678015606.md",
+    "date": "2026-12-08",
+    "source": "https://x.com/addyosmani/status/2130198795678015606",
+    "source_name": "X / Addy Osmani（@addyosmani）",
+    "cover": "articles/assets/x-2130198795678015606/cover.jpg",
+    "tags": [
+      "写作",
+      "AI Agent",
+      "AI 写作",
+      "X Article",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "summary": "Addy Osmani 谈好写作的本质：有用、清晰、属于你自己，而只有最后一条是模型做不到的。Agent 可以帮你构思、列大纲、当对抗性编辑和技术审校，但机械的部分最容易，真正难的是模型做不到的东西——你的亲身经历、你测出的数字、你搞砸过的事、你愿意公开捍卫的信念。文章给出具体做法：为一个你能想象的具体读者写作、文章中心是一句话的论点而非话题、问自己这段能否原样搬进别人的文章、具体优于笼统、警惕两个不完整句子并排造成的伪论证、删掉华丽隐喻与 hedging、用第一句邀请第二句、改写是重组而非打磨、朗读检查、语音听写保留自己的声音、以及把 Pangram 当向导而非终点。中英双语全文，附 Pangram 检测图。",
+    "published_at": "2026-12-08"
+  },
+  {
     "title": "DESIGN.md 究竟该怎么写？拆完 Google 与 Vercel，我整理出这套 1+7 模板体系 / How Should DESIGN.md Be Written? A 1+7 Template System Distilled from Google and Vercel",
     "file": "articles/x-2130183785908232650.md",
     "date": "2026-12-08",
