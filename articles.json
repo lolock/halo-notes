@@ -1,5 +1,25 @@
 [
   {
+    "title": "领域驱动设计基础 / Fundamentals of domain-driven design",
+    "file": "articles/x-2130617214831075444.md",
+    "date": "2026-12-09",
+    "source": "https://x.com/boyney123/status/2130617214831075444",
+    "source_name": "X / David Boyne（@boyney123）",
+    "tags": [
+      "X Article",
+      "领域驱动设计",
+      "软件架构",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "EventCatalog 作者 David Boyne 的领域驱动设计入门笔记：战略 DDD（领域与子域、通用语言、限界上下文、上下文映射）与战术 DDD（聚合、实体、值对象、领域事件）两大板块的核心概念速览，并附 Evans 蓝皮书、Vernon 红皮书、DDD Crew 工具与 EventStorming 等延伸资源链接。在 AI 大量代写代码的时代，DDD 是让 Agent 产出与业务对齐的方案的关键基本功。中英双语对照。",
+    "cover": "articles/assets/x-2130617214831075444/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "如何用 LangChain 为 Agent 搭建知识工厂 / How To Build A Knowledge Factory For Agents Using LangChain",
     "file": "articles/x-2130504280545317333.md",
     "date": "2026-12-09",
