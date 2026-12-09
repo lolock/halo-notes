@@ -1,5 +1,26 @@
 [
   {
+    "title": "Nature｜科学家如何使用ChatGPT？",
+    "file": "articles/Nature_科学家如何使用ChatGPT.md",
+    "date": "2026-12-09",
+    "source": "https://x.com/drrabbitai/status/2130505760669053070",
+    "source_name": "X / Roxy（@DrRabbitAI）",
+    "tags": [
+      "Nature",
+      "ChatGPT",
+      "科研",
+      "AI",
+      "中英双语"
+    ],
+    "category": "AI 与社会",
+    "quality": "A",
+    "summary": "基于 OpenAI 58万条真实科研消息的 Nature 报道研究报告解读：全球科学家如何使用 ChatGPT——读写算编占85%、使用鸿沟、选题风险、人工纠偏与「全自动科研」的真相。中英双语对照。",
+    "cover": "articles/assets/x-2130505760669053070/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "别再动不动就把业务问题交给 AI 智能体了 / Stop Turning Every Business Problem Into an AI Agent",
     "file": "articles/别再动不动就把业务问题交给AI智能体了_中英双语.md",
     "date": "2026-12-08",
