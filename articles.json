@@ -1,5 +1,27 @@
 [
   {
+    "title": "如何让「规格」而非代码成为团队真正维护的东西（中英双语 / Bilingual）",
+    "file": "articles/规格即源码_让规格而非代码成为团队维护的东西_中英双语.md",
+    "date": "2026-12-09",
+    "source": "https://x.com/sermakarevich/status/2130657647946793459",
+    "tags": [
+      "Spec-Driven Development",
+      "规格驱动开发",
+      "AI 编程",
+      "Agent",
+      "软件工程",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "规格驱动开发（SDD）深度综述：基于 2026 年十篇论文与业界实践，论证为什么「代码即真相」正在失效、可再生的规格需要包含什么、系统如何长期保持一致、如何从单特性扩展到整个系统，以及何时值得投入、如何开始。中英双语对照。",
+    "cover": "articles/assets/spec-as-source/cover.jpg",
+    "source_name": "X / Sergii Makarevych（@sermakarevich）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "一位业余生物学家和几个 Agent，用两周发现 20 万种细菌 / How an amateur biologist and a few agents discovered 200k species of bacteria in 2 weeks",
     "file": "articles/x-2130348094030045526.md",
     "date": "2026-12-08",
