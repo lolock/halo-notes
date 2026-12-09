@@ -1,5 +1,26 @@
 [
   {
+    "title": "一位业余生物学家和几个 Agent，用两周发现 20 万种细菌 / How an amateur biologist and a few agents discovered 200k species of bacteria in 2 weeks",
+    "file": "articles/x-2130348094030045526.md",
+    "date": "2026-12-08",
+    "source": "https://x.com/small_LM/status/2130348094030045526",
+    "source_name": "X / ryan（@small_LM）",
+    "tags": [
+      "X Article",
+      "AI Agent",
+      "生物信息学",
+      "宏基因组",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "ryan（@small_LM）记录的一次完全由 AI Agent 驱动的科研过程：用 1 万美元算力预算、两周时间，在公共宏基因组数据中重建出约 20 万个微生物新物种（含候选新门）；核心方法是把组装（assembly）与分箱（binning）统一为单一图问题、保留 200bp 短 unitig、并按深度噪声建模，同时把 MEGAHIT、MetaBAT2、CheckM2 等标准工具链加速 10 倍以上。全文含与 Agent 的原始对话、消融实验、基准对比、四阶段搜索策略与完整参考文献。中英双语对照。",
+    "cover": "articles/assets/x-2130348094030045526/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "让人沉迷的心理学：六个大脑杠杆完整大师课 / The Psychology of Making People Obsessed (Complete Masterclass)",
     "file": "articles/让人沉迷的心理学：六个大脑杠杆完整大师课 — 中英双语.md",
     "date": "2026-12-08",
