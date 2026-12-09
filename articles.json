@@ -1,5 +1,26 @@
 [
   {
+    "title": "别再动不动就把业务问题交给 AI 智能体了 / Stop Turning Every Business Problem Into an AI Agent",
+    "file": "articles/别再动不动就把业务问题交给AI智能体了_中英双语.md",
+    "date": "2026-12-08",
+    "source": "https://x.com/jorgevayron/status/2130377153321505101",
+    "tags": [
+      "AI 工程",
+      "智能体",
+      "自动化",
+      "架构决策",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "AI Operator 系列第三篇：什么时候该建智能体、自动化、技能或传统软件。用 AI 处理模糊性，用代码处理确定性；五种实现架构、自治等级、权限设计、失败预案与经济性对比，附自动化决策树与 ADR 模板，中英双语对照。",
+    "cover": "articles/assets/bie-ba-yewu-wenti-dou-jiaogei-ai-agent/cover.jpg",
+    "source_name": "X / Jorge Vayron（@jorgevayron）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "模块二：写作技巧与方法论（中英双语 / Bilingual）",
     "file": "articles/模块二写作技巧与方法论_中英双语.md",
     "date": "2026-12-08",
