@@ -1,5 +1,26 @@
 [
   {
+    "title": "这 7 个习惯会让你用 Hermes Agent 强到离谱（中英双语 / Bilingual）",
+    "file": "articles/Hermes-Agent七个习惯_用一个提示词搭起3个Bot的团队_中英双语.md",
+    "date": "2026-12-09",
+    "source": "https://x.com/tomcrawshaw01/status/2130668045907742741",
+    "tags": [
+      "Hermes Agent",
+      "多 Bot 团队",
+      "自动化",
+      "工作流",
+      "中英双语"
+    ],
+    "category": "Agent 实战",
+    "quality": "S",
+    "summary": "手把手教程：用一条提示词在 Hermes Agent 里搭起 3 个 Bot 的团队（收件、调度、检查），自动处理维修工单邮件。涵盖如何挑选值得自动化的工作、一 Bot 一职、共享 company.md、按 Bot 分配模型、人工批准把关、用脏乱邮件测试、定时任务上线这 7 个关键习惯。中英双语对照。",
+    "cover": "articles/assets/hermes-7-habits/cover.jpg",
+    "source_name": "X / Tom（@tomcrawshaw01）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-10"
+  },
+  {
     "title": "如何让「规格」而非代码成为团队真正维护的东西（中英双语 / Bilingual）",
     "file": "articles/规格即源码_让规格而非代码成为团队维护的东西_中英双语.md",
     "date": "2026-12-09",
