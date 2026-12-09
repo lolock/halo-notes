@@ -1,5 +1,25 @@
 [
   {
+    "title": "模块二：写作技巧与方法论（中英双语 / Bilingual）",
+    "file": "articles/模块二写作技巧与方法论_中英双语.md",
+    "date": "2026-12-08",
+    "source": "https://x.com/camelliayang/status/2130102804257927546",
+    "tags": [
+      "写作",
+      "方法论",
+      "创作",
+      "中英双语"
+    ],
+    "category": "创作与设计",
+    "quality": "A",
+    "summary": "大卫·佩雷尔写作课第二模块：CLEAR 法则、三类冗余词语删减、岛屿与桥梁结构法、摘要框技巧、「但是/因此」叙事规则、FAST 快速写作、口述转文字与边走边写，中英双语对照。",
+    "cover": "articles/assets/xiezuo-mokuai2/cover.jpg",
+    "source_name": "X / Camellia翊瑄（@camelliayang）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "解开 Agent 套具的束缚 / Unhobbling Agent Harnesses",
     "file": "articles/claude-blog-unhobbling-agent-harnesses.md",
     "date": "2026-12-08",
