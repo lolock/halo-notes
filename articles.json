@@ -1,5 +1,26 @@
 [
   {
+    "title": "如何用 LangChain 为 Agent 搭建知识工厂 / How To Build A Knowledge Factory For Agents Using LangChain",
+    "file": "articles/x-2130504280545317333.md",
+    "date": "2026-12-09",
+    "source": "https://x.com/himanshutwtxs/status/2130504280545317333",
+    "source_name": "X / Himanshu Sangshetti（@himanshutwtxs）",
+    "tags": [
+      "X Article",
+      "LangChain",
+      "知识管理",
+      "Agent 记忆",
+      "中英双语"
+    ],
+    "category": "Agent 工程",
+    "quality": "A",
+    "summary": "借鉴丰田生产系统的「安灯、改善、自働化、横展」四件武器，作者用 LangChain 全家桶搭了一座「知识工厂」：白天 Agent 在快循环里工作并用 flag 工具标记不满，夜里策展 Agent（Deep Agents）在慢循环里通读聊天与连接器数据，把重复模式提炼为知识与记忆，经 LangSmith 新旧对比实验验证、人工批准后横展到整个组织。知识与记忆按公司-团队-成员-Agent 分层存放，隐私不向上泄漏。仓库可一键克隆，让 Agent 自己完成搭建。中英双语对照。",
+    "cover": "articles/assets/x-2130504280545317333/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "假如AGI终结了所有脑力工作？ / What If AGI Eats All Knowledge Work?",
     "file": "articles/x-2130556643448594613.md",
     "date": "2026-12-09",
