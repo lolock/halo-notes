@@ -1,5 +1,26 @@
 [
   {
+    "title": "解开 Agent 套具的束缚 / Unhobbling Agent Harnesses",
+    "file": "articles/claude-blog-unhobbling-agent-harnesses.md",
+    "date": "2026-12-08",
+    "source": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "source_name": "Claude Blog",
+    "cover": "articles/assets/claude-blog-unhobbling-agent-harnesses/cover.jpg",
+    "tags": [
+      "agent harness",
+      "上下文工程",
+      "Claude",
+      "Claude Blog",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "summary": "Claude 官方博客总结 agent harness 的四类反模式：修补模型已不具备的短板（验证仪式、冗余审查、推理脚手架）、替 Claude 规定解题路径（固定流程、窄工具、校准失当的子代理）、隐藏或扭曲资源信号（过小的 token 预算、无时间感、助推词），以及相应的增删结构指南。配套 /claude-api 的 harness-audit 与 prompt-audit 命令，在其客服台架基准上每单成本平均降约 23%。中英双语对照版，含 10 张原图。",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "从 P vs NP 聊聊造 benchmark",
     "file": "articles/x-2129974615502209272.md",
     "date": "2026-12-07",
