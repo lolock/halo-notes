@@ -1,5 +1,26 @@
 [
   {
+    "title": "哈佛式 AI 导师搭建指南（学生学习量翻倍、用时更短） / Learn Any Skill With An AI Tutor Set Up Like Harvard's (Students Learned Twice As Much In Less Time)",
+    "file": "articles/x-2125992238836793399.md",
+    "date": "2026-11-26",
+    "source": "https://x.com/zephyr_hg/status/2125992238836793399",
+    "source_name": "X / Zephyr（@Zephyr_hg）",
+    "tags": [
+      "AI",
+      "学习方法",
+      "提示词",
+      "AI 导师",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "哈佛随机试验显示 AI 导师学习收益翻倍、用时更短。本文拆解其提示词规则（克制、分步、答案钥匙、顺序控制），并给出可在 Claude/ChatGPT/Gemini 项目中复制的完整搭建方案。中英双语对照。",
+    "cover": "articles/assets/x-2125992238836793399/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-09"
+  },
+  {
     "title": "Nature｜科学家如何使用ChatGPT？",
     "file": "articles/Nature_科学家如何使用ChatGPT.md",
     "date": "2026-12-09",
