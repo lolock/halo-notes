@@ -1,11 +1,70 @@
-/* Reading surface: theme, deep-link alignment and the legacy Markdown fallback.
-   No directory, no progress line, no pinned bar — nothing follows the reader. */
+/* Reading surface: theme, saved reading position, deep-link alignment and the
+   legacy Markdown fallback. No directory, no progress line, no pinned bar —
+   nothing follows the reader. */
 (() => {
   const el = document.getElementById('content');
   if (!el) return;
   const toggle = document.getElementById('themeToggle');
   // Resolving from this shared asset also works under a Pages project prefix.
   const siteRoot = new URL('../', document.currentScript.src);
+
+  // We restore our own saved position; Safari's built-in restoration only
+  // covers history navigation and would otherwise fight it.
+  try { history.scrollRestoration = 'manual'; } catch {}
+
+  /* ---------- reading position ---------- */
+  const positionKey = (() => {
+    const file = new URLSearchParams(location.search).get('file');
+    let slug = file ? file.replace(/^articles\//, '').replace(/\.md$/, '') : '';
+    if (!slug) {
+      const match = location.pathname.match(/\/read\/([^/]+)\.html$/);
+      if (match) {
+        try { slug = decodeURIComponent(match[1]); } catch { slug = match[1]; }
+      }
+    }
+    return slug ? 'halo_pos:' + slug : null;
+  })();
+  function readPosition() {
+    if (!positionKey) return null;
+    try { return JSON.parse(localStorage.getItem(positionKey) || 'null'); } catch { return null; }
+  }
+  function savePosition() {
+    if (!positionKey) return;
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    if (max <= 0) return;
+    const y = Math.max(0, Math.min(max, window.scrollY));
+    try {
+      localStorage.setItem(positionKey, JSON.stringify({
+        y, tp: y / max, bp: (y + window.innerHeight) / doc.scrollHeight,
+        w: window.innerWidth, t: Date.now()
+      }));
+    } catch {}
+  }
+  // Pixels are exact on the same width; the ratio keeps the place when the
+  // viewport changed (rotation, another device). bp >= 98% means finished.
+  function positionTarget(position) {
+    if (!position || typeof position !== 'object') return null;
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    if (max <= 0) return null;
+    if (Number(position.bp) >= 0.98) return 0;
+    const saved = Number(position.w) === window.innerWidth ? Number(position.y) : Number(position.tp) * max;
+    return Number.isFinite(saved) ? Math.max(0, Math.min(max, saved)) : null;
+  }
+  // Read before any listener could overwrite it.
+  const savedPosition = readPosition();
+
+  let saveTimer = 0;
+  function scheduleSave() {
+    if (saveTimer) return;
+    saveTimer = setTimeout(() => { saveTimer = 0; savePosition(); }, 1000);
+  }
+  window.addEventListener('scroll', scheduleSave, {passive: true});
+  window.addEventListener('pagehide', savePosition);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') savePosition();
+  });
 
   /* ---------- theme ---------- */
   function themeLabel() {
@@ -27,6 +86,7 @@
 
   /* ---------- deep links ---------- */
   let initialAnchor = null;
+  let pendingPosition = null;
 
   function hashTarget(hash = location.hash) {
     let id;
@@ -39,20 +99,52 @@
     const offset = parseFloat(getComputedStyle(initialAnchor).scrollMarginTop) || 0;
     window.scrollTo({top: initialAnchor.getBoundingClientRect().top + window.scrollY - offset, behavior: 'instant'});
   }
-  const stopInitialAlignment = () => { initialAnchor = null; };
+  function applyPendingPosition() {
+    if (pendingPosition === null) return;
+    const y = positionTarget(pendingPosition);
+    if (y !== null) window.scrollTo({top: y, behavior: 'instant'});
+  }
+  const stopAlignment = () => { initialAnchor = null; pendingPosition = null; };
 
   window.addEventListener('hashchange', () => {
-    stopInitialAlignment();
+    stopAlignment();
     initialAnchor = hashTarget();
     alignInitialAnchor();
   });
   // Late images, fonts and an opened source panel can move a deep link, but the
   // page must never pull a reader back once they have started scrolling.
   for (const type of ['wheel', 'touchstart', 'pointerdown']) {
-    window.addEventListener(type, stopInitialAlignment, {passive: true});
+    window.addEventListener(type, stopAlignment, {passive: true});
   }
-  window.addEventListener('keydown', stopInitialAlignment);
+  window.addEventListener('keydown', stopAlignment);
   el.addEventListener('toggle', () => { if (initialAnchor) alignInitialAnchor(); }, true);
+
+  function settleLayout() {
+    const pending = [...el.querySelectorAll('img')].filter(img => !img.complete);
+    return Promise.all([
+      ...pending.map(img => new Promise(resolve => {
+        img.addEventListener('load', resolve, {once: true});
+        img.addEventListener('error', resolve, {once: true});
+      })),
+      document.fonts?.ready
+    ]);
+  }
+  function alignAfterSettle() {
+    if (!initialAnchor && pendingPosition === null) return;
+    settleLayout().then(() => requestAnimationFrame(() => {
+      if (initialAnchor) alignInitialAnchor();
+      applyPendingPosition();
+      initialAnchor = null;
+      pendingPosition = null;
+    }));
+  }
+  function restorePosition() {
+    initialAnchor = hashTarget();
+    pendingPosition = initialAnchor ? null : savedPosition;
+    applyPendingPosition();
+    alignInitialAnchor();
+    alignAfterSettle();
+  }
 
   /* ---------- legacy Markdown fallback ---------- */
   function articlePath(file) {
@@ -95,10 +187,9 @@
         marked: window.marked, purify: window.DOMPurify, bilingual: window.HaloBilingual
       });
       document.title = (reading.title || '文章阅读') + ' - Halo Notes';
-      initialAnchor = hashTarget();
-      alignInitialAnchor();
+      restorePosition();
     } catch (error) {
-      stopInitialAlignment();
+      stopAlignment();
       el.replaceChildren(document.createTextNode('加载失败：' + error.message + ' '));
       const retry = document.createElement('button');
       retry.textContent = '重试'; retry.className = 'retry';
@@ -107,21 +198,8 @@
     }
   }
 
-  initialAnchor = hashTarget();
   if (el.dataset.rendered === 'true') {
-    alignInitialAnchor();
-    // Late images and fonts may move a deep link, but never pull the reader back
-    // once they have started interacting with the page.
-    const images = [...el.querySelectorAll('img')].filter(img => !img.complete);
-    Promise.all([
-      ...images.map(img => new Promise(resolve => {
-        img.addEventListener('load', resolve, {once: true});
-        img.addEventListener('error', resolve, {once: true});
-      })),
-      document.fonts?.ready
-    ]).then(() => {
-      if (initialAnchor) requestAnimationFrame(() => { alignInitialAnchor(); initialAnchor = null; });
-    });
+    restorePosition();
   } else {
     load();
   }

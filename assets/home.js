@@ -44,6 +44,48 @@ function markRead(a) {
 }
 const articleSlug = a => String(a.file || '').replace(/^articles\//, '').replace(/\.md$/, '');
 
+/* ---------- reading position ---------- */
+let stageArticle = null;   // the article whose text is actually in the stage
+const positionKey = a => 'halo_pos:' + articleSlug(a);
+function readPosition(a) {
+  try { return JSON.parse(localStorage.getItem(positionKey(a)) || 'null'); } catch { return null; }
+}
+function savePosition(a = stageArticle) {
+  if (!a || !stage) return;
+  const max = stage.scrollHeight - stage.clientHeight;
+  if (max <= 0) return;
+  const y = Math.max(0, Math.min(max, stage.scrollTop));
+  try {
+    localStorage.setItem(positionKey(a), JSON.stringify({
+      y, tp: y / max, bp: (y + stage.clientHeight) / stage.scrollHeight,
+      w: stage.clientWidth, t: Date.now()
+    }));
+  } catch {}
+}
+// Pixels are exact on the same width; the ratio keeps the place when the
+// viewport changed. bp >= 98% means finished, so the next visit starts over.
+function positionTarget(position) {
+  if (!position || typeof position !== 'object' || !stage) return null;
+  const max = stage.scrollHeight - stage.clientHeight;
+  if (max <= 0) return null;
+  if (Number(position.bp) >= 0.98) return 0;
+  const saved = Number(position.w) === stage.clientWidth ? Number(position.y) : Number(position.tp) * max;
+  return Number.isFinite(saved) ? Math.max(0, Math.min(max, saved)) : null;
+}
+let saveTimer = 0;
+function scheduleSave() {
+  if (saveTimer) return;
+  saveTimer = setTimeout(() => { saveTimer = 0; savePosition(); }, 1000);
+}
+let stageRestoreToken = 0;
+for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown']) {
+  window.addEventListener(type, () => { stageRestoreToken++; }, {passive: true});
+}
+window.addEventListener('pagehide', () => savePosition());
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') savePosition();
+});
+
 function applyTheme(dark) {
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
   const label = dark ? '切换至浅色模式' : '切换至深色模式';
@@ -156,7 +198,9 @@ function renderQueue() {
   if (!rows.length) {
     loadSeq++;
     lastStageURL = '';
+    savePosition();
     selected = null;
+    stageArticle = null;
     homeShell.dataset.hasArticle = 'false';
     stageContent.innerHTML = '<div class="stage-empty">没有匹配的文章。</div>';
     syncStageNav();
@@ -168,6 +212,7 @@ function renderQueue() {
 
 function selectArticle(a, {push = true} = {}) {
   if (!a) { selected = null; syncStageNav(); return; }
+  if (stageArticle) savePosition(stageArticle);
   selected = a;
   main.querySelectorAll('.qi[aria-current]').forEach(el => el.removeAttribute('aria-current'));
   const el = main.querySelector('.qi[data-file="' + CSS.escape(a.file) + '"]');
@@ -185,9 +230,38 @@ function selectArticle(a, {push = true} = {}) {
 }
 
 let lastStageURL = '';
+function restoreStagePosition(seq, position) {
+  if (seq !== loadSeq || !stage) return;
+  const y = positionTarget(position) ?? 0;
+  stage.scrollTop = y;
+  // A restored jump is not the reader scrolling; keep the bar put.
+  lastStageTop = y;
+  downAcc = upAcc = 0;
+  setStageBar(false);
+}
+function settleStagePosition(seq, position) {
+  if (!position) return;
+  const token = ++stageRestoreToken;
+  const pending = [...stageContent.querySelectorAll('img')].filter(img => !img.complete);
+  Promise.all([
+    ...pending.map(img => new Promise(resolve => {
+      img.addEventListener('load', resolve, {once: true});
+      img.addEventListener('error', resolve, {once: true});
+    })),
+    document.fonts?.ready
+  ]).then(() => requestAnimationFrame(() => {
+    if (seq !== loadSeq || token !== stageRestoreToken) return;
+    const y = positionTarget(position);
+    if (y === null) return;
+    stage.scrollTop = y;
+    lastStageTop = y;
+    downAcc = upAcc = 0;
+  }));
+}
 function loadStage(a) {
   const seq = ++loadSeq;
   const url = articleURL(a);
+  const savedPosition = readPosition(a);
   lastStageURL = url;
   syncStageNav();
   setStageBar(false);
@@ -212,14 +286,17 @@ function loadStage(a) {
     node.removeAttribute('id');
     stageContent.replaceChildren(...node.childNodes);
     homeShell.dataset.hasArticle = 'true';
+    stageArticle = a;
     // Old content stays on screen until this swap, so switching never flashes
-    // a blank column; the scroll resets only once new text is in place.
-    stage.scrollTop = 0;
+    // a blank column; the saved place is restored only once text is in place.
+    restoreStagePosition(seq, savedPosition);
+    settleStagePosition(seq, savedPosition);
     document.title = homeTitle(a) + ' - Halo Notes';
     markRead(a);
     syncStageNav();
   }).catch(() => {
     if (seq !== loadSeq) return;
+    stageArticle = null;
     homeShell.dataset.hasArticle = 'false';
     stageContent.innerHTML = '<div class="stage-empty">正文加载失败。<a href="' + esc(url) + '">直接打开文章</a></div>';
   });
@@ -246,6 +323,7 @@ function stepArticle(delta) {
 function setStageBar(hidden) { if (stageBar) stageBar.dataset.hidden = String(hidden); }
 let lastStageTop = 0, downAcc = 0, upAcc = 0;
 if (stage) stage.addEventListener('scroll', () => {
+  scheduleSave();
   const top = stage.scrollTop;
   const delta = top - lastStageTop;
   lastStageTop = top;
@@ -389,8 +467,10 @@ function onBreakpoint() {
     initDesktop();
   } else if (!nowDesktop && wasDesktop) {
     clearTimeout(queueSearchTimer);
+    savePosition();
     loadSeq++;
     selected = null;
+    stageArticle = null;
     lastStageURL = '';
     homeShell.dataset.hasArticle = 'false';
     closePopover();
