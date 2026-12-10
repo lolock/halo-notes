@@ -1,5 +1,26 @@
 [
   {
+    "title": "消除\"AI味\"的设计生成术 / 【ブクマ必須】AIっぽさをなくせるデザイン生成術",
+    "file": "articles/kimu-28-ai-design.md",
+    "date": "2026-08-16",
+    "source": "https://x.com/kimuai08/status/2088946724878618748",
+    "source_name": "X / キム|AIで作業効率化（@kimuai08）",
+    "tags": [
+      "AI 设计",
+      "提示词工程",
+      "Claude Code",
+      "落地页",
+      "中日双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "AI 生成的设计千篇一律并非 AI 品位差，而是人把未定义的设计判断丢给了模型——Anthropic 称之为 distributional convergence（分布收敛），禁掉紫色渐变它只会转向下一个平均值（Space Grotesk 被写进官方禁止名单就是证据）。对策是把设计拆成四个角色：Director 从行业固有词汇收集材料并只定一个 Signature，System 用 DESIGN.md 固定设计变量，Builder 实现时不以构建成功为完成，Critic 让另一个 AI 看渲染画面而非代码严格打分。另含幻灯片与日语排版特有的 AI 味陷阱。日文原文与中文对照。",
+    "cover": "articles/assets/kimu-28-ai-design/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-10"
+  },
+  {
     "title": "Unix 编程艺术与个人知识库构建 / Unix Philosophy and Building a Personal Knowledge Base",
     "file": "articles/x-2130699727973011723.md",
     "date": "2026-12-09",
