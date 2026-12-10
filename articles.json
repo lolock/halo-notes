@@ -1,5 +1,26 @@
 [
   {
+    "title": "AI并未泛化到不可验证领域：我们只是在把测量产业化（中英双语 / Bilingual）",
+    "file": "articles/AI并未泛化到不可验证领域_我们只是在把测量产业化_中英双语.md",
+    "date": "2026-12-10",
+    "source": "https://x.com/ccatalini/status/2130815420408209678",
+    "tags": [
+      "AI",
+      "测量",
+      "自动化",
+      "经济学",
+      "中英双语"
+    ],
+    "category": "AI 与社会",
+    "quality": "S",
+    "summary": "Christian Catalini 反驳可验证性泛化论：AI 并非在泛化到不可验证领域，而是测量被产业化——验证成本曲线才是安全自动化的真正约束，价值将流向 ground truth、顶尖人才、物理瓶颈与不可测量之物。",
+    "cover": "articles/assets/catalini-measurability/cover.jpg",
+    "source_name": "X / Christian Catalini（@ccatalini）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-10"
+  },
+  {
     "title": "Agent Cast：让 Claude、GPT 和 Gemini 完美协同的调度 Skill / A Skill for Orchestrating Agents: Claude, GPT and Gemini in Perfect Harmony",
     "file": "articles/Agent Cast：让 Claude、GPT 和 Gemini 完美协同的调度 Skill.md",
     "date": "2026-12-10",
