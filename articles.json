@@ -1,5 +1,27 @@
 [
   {
+    "title": "工程师必须解决的新一代难题",
+    "file": "articles/工程师必须解决的新一代难题_中英双语.md",
+    "date": "2026-10-26",
+    "source": "https://x.com/katelyn_lesse/status/2114542280535318557",
+    "tags": [
+      "AI",
+      "Agent",
+      "多智能体系统",
+      "软件工程",
+      "基础设施",
+      "中英双语"
+    ],
+    "category": "Agent 工程",
+    "quality": "S",
+    "summary": "Anthropic 平台负责人 Katelyn Lesse：多智能体系统正带来一组全新的软件工程难题——基础设施、身份与访问、安全与隔离、监控与制动；解决这些难题是解锁 AI 真正潜力的关键，中英双语对照。",
+    "cover": "articles/assets/x-2114542280535318557/cover.jpg",
+    "source_name": "X / Katelyn Lesse（@katelyn_lesse）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-11"
+  },
+  {
     "title": "AI并未泛化到不可验证领域：我们只是在把测量产业化",
     "file": "articles/AI并未泛化到不可验证领域_我们只是在把测量产业化_中英双语.md",
     "date": "2026-12-10",
