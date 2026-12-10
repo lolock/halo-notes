@@ -1,5 +1,26 @@
 [
   {
+    "title": "Zellij 官方立场：关于闭源 Rex 与 Superlogical，以及为什么我们相信开源和社区资助的软件（中英双语 / Bilingual）",
+    "file": "articles/zellij-rex-闭源之争_中英双语.md",
+    "date": "2026-12-08",
+    "source": "https://zellij.dev/news/rex-closed-source/",
+    "tags": [
+      "Zellij",
+      "终端",
+      "开源",
+      "商业模式",
+      "中英双语"
+    ],
+    "category": "工具与配置",
+    "quality": "A",
+    "summary": "Zellij 官方回应风投支持的闭源终端 Rex：技术上肯定其 OSC 7501 等贡献，但指出其并非架构突破；更核心的争论在商业模式——闭源、无公开盈利计划、对投资人负责的结构性风险，对比社区资助开源项目的多样性与用户问责。中英双语对照。",
+    "cover": "",
+    "source_name": "Zellij Blog / Aram Drevekenin",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-10"
+  },
+  {
     "title": "这 7 个习惯会让你用 Hermes Agent 强到离谱（中英双语 / Bilingual）",
     "file": "articles/Hermes-Agent七个习惯_用一个提示词搭起3个Bot的团队_中英双语.md",
     "date": "2026-12-09",
