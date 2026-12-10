@@ -1,5 +1,27 @@
 [
   {
+    "title": "让 AI 像真正的动效设计师一样给 UI 做动画（完整教程） / How to Make AI Animate UI Like a Real Motion Designer (Full Course)",
+    "file": "articles/让 AI 像真正的动效设计师一样给 UI 做动画（完整教程） — 中英双语.md",
+    "date": "2026-12-09",
+    "source": "https://x.com/heyyashd/status/2130575302044827696",
+    "source_name": "X / Yash（@heyyashd）",
+    "tags": [
+      "动效设计",
+      "AI 编程",
+      "UI 设计",
+      "弹簧物理",
+      "d3motion",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "作者指出 AI 生成的 UI 动画千篇一律（同样的 ease-in-out、紫色辉光、脉动徽章、50% 进度硬切文本），根源是所有动效选择都停在默认值、背后没有物理。他为此构建了 d3motion-pro 技能：描述卡片或小部件，即产出交互式弹簧 UI、全周期编舞和确定性 60/120fps MP4 导出（内置 window.d3motion.renderAt(t) 钩子），全程纯 HTML/CSS/canvas，无 After Effects 和 Lottie。五条可偷走的方法论：物理 UI 上杀死 ease-in-out 改用刚度阻尼弹簧；状态切换层叠交叉淡化而非硬切；先修同心圆角和表格化数字的几何再动像素；识别四大 AI 动效破绽（translateY(20px) 淡入、霓虹辉光、漂移 keyframes、布局跳动计数器）；乱序拖拽测试帧一致性。附三段演示视频：前后对比、十个小部件总览、皮革钱包/连胜弹出/饼干形变特写。中英双语全文。",
+    "cover": "articles/assets/x-2130575302044827696/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-11"
+  },
+  {
     "title": "工程师必须解决的新一代难题",
     "file": "articles/工程师必须解决的新一代难题_中英双语.md",
     "date": "2026-10-26",
