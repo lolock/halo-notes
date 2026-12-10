@@ -1,4 +1,4 @@
-# AI并未泛化到不可验证领域：我们只是在把测量产业化（中英双语 / Bilingual）
+# AI并未泛化到不可验证领域：我们只是在把测量产业化
 - 原始链接：https://x.com/ccatalini/status/2130815420408209678
 - 作者：Christian Catalini（@ccatalini）
 - 发布时间：2026-12-10

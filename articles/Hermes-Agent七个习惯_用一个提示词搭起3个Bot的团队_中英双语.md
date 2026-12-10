@@ -1,4 +1,4 @@
-# 这 7 个习惯会让你用 Hermes Agent 强到离谱（中英双语 / Bilingual）
+# 这 7 个习惯会让你用 Hermes Agent 强到离谱
 
 - 原始链接：https://x.com/tomcrawshaw01/status/2130668045907742741
 - 作者：Tom（@tomcrawshaw01）

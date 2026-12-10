@@ -1,4 +1,4 @@
-# Zellij 官方立场：关于闭源 Rex 与 Superlogical，以及为什么我们相信开源和社区资助的软件（中英双语 / Bilingual）
+# Zellij 官方立场：关于闭源 Rex 与 Superlogical，以及为什么我们相信开源和社区资助的软件
 
 - 原始链接：https://zellij.dev/news/rex-closed-source/
 - 作者：Aram Drevekenin（Zellij 项目）

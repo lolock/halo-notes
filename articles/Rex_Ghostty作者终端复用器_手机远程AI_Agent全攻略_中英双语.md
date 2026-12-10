@@ -1,4 +1,4 @@
-# Rex：Ghostty 作者的免费终端复用器，手机丝滑远程控制 AI Coding Agent 全攻略（中英双语 / Bilingual）
+# Rex：Ghostty 作者的免费终端复用器，手机丝滑远程控制 AI Coding Agent 全攻略
 - 原始链接：https://x.com/boss_leo_liu/status/2129081598176096670
 - 作者：刘老板（赛博版）（@boss_leo_liu）
 - 发布时间：2026-12-05
