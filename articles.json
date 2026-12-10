@@ -1,5 +1,29 @@
 [
   {
+    "title": "Agent Cast：让 Claude、GPT 和 Gemini 完美协同的调度 Skill / A Skill for Orchestrating Agents: Claude, GPT and Gemini in Perfect Harmony",
+    "file": "articles/Agent Cast：让 Claude、GPT 和 Gemini 完美协同的调度 Skill.md",
+    "date": "2026-12-10",
+    "source": "https://x.com/khazix0918/status/2130869392066126206",
+    "source_name": "X / 数字生命卡兹克（@Khazix0918）",
+    "tags": [
+      "Agent Cast",
+      "多Agent协同",
+      "Claude",
+      "GPT",
+      "Gemini",
+      "skills",
+      "开源",
+      "X Article"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "数字生命卡兹克开源多 Agent 协同调度 Skill「Agent Cast」（MIT 协议）：不重造各家的 Harness，只做薄薄一层——Skill.md 传话机制加中台脚本加可自定义场景文件，让 Claude、Codex、Antigravity 及国产模型互相派活；归纳出五种协同场景（各出一份方案、顾问看方案、派活、审改动、随便问），支持 ACP 协议与命令行适配，主 Agent 不限定，每个场景一个 Markdown 文件可自由增改。中英双语全文。",
+    "cover": "articles/assets/x-2130869392066126206/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-10"
+  },
+  {
     "title": "消除\"AI味\"的设计生成术 / 【ブクマ必須】AIっぽさをなくせるデザイン生成術",
     "file": "articles/kimu-28-ai-design.md",
     "date": "2026-08-16",
