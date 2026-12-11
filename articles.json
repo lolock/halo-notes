@@ -1,5 +1,27 @@
 [
   {
+    "title": "如何构建自我改进的软件工厂 / How to build a software factory that self-improves",
+    "file": "articles/软件工厂自我改进_中英双语.md",
+    "date": "2026-12-09",
+    "source": "https://x.com/bholmesdev/status/2130735556640362575",
+    "source_name": "X / Ben Holmes（@BHolmesDev）",
+    "tags": [
+      "X Article",
+      "Warp",
+      "Agent",
+      "软件工厂",
+      "AI 工程",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "Warp 团队详解如何度量并自我改进「软件工厂」代理系统：以每 PR 成本等定量指标加 LLM 裁判评分器做定性评估，再由定时自我改进代理汇总失败模式并自动提交改进 PR，形成闭环。中英双语对照。",
+    "cover": "articles/assets/x-2130735556640362575/cover.png",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-11"
+  },
+  {
     "title": "让 AI 像真正的动效设计师一样给 UI 做动画（完整教程） / How to Make AI Animate UI Like a Real Motion Designer (Full Course)",
     "file": "articles/让 AI 像真正的动效设计师一样给 UI 做动画（完整教程） — 中英双语.md",
     "date": "2026-12-09",
