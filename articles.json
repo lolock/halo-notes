@@ -1,5 +1,27 @@
 [
   {
+    "title": "上下文工程实战指南：驯服有限注意力窗口 / Context Engineering: Taming the Finite Attention Window",
+    "file": "articles/x-2131323608366764503.md",
+    "date": "2026-12-11",
+    "source": "https://x.com/xiangnong111/status/2131323608366764503",
+    "source_name": "X / ssldy（@xiangnong111）",
+    "tags": [
+      "X Article",
+      "Context Engineering",
+      "Prompt Caching",
+      "Compaction",
+      "Sub-Agent",
+      "中英双语"
+    ],
+    "category": "Agent 工程",
+    "quality": "S",
+    "summary": "顺着 Anthropic 技术报告与 Cookbook 主线，作者用 DeepSeek 真机实验补齐上下文工程的工程细节：Prompt Caching 前缀匹配、Tool Clearing 低频大清与粘性投影、锚点压缩与 /memories 外部记忆、异步无感压缩（单飞守卫、auto_10x 成本路由、Δ 代际变基）把 26.55 秒同步卡顿压到 0.05ms，再到 Sub-Agent 空间隔离，拼出时间×存储×空间的三维完整蓝图。中英双语对照。",
+    "cover": "articles/assets/x-2131323608366764503/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-11"
+  },
+  {
     "title": "如何构建自我改进的软件工厂 / How to build a software factory that self-improves",
     "file": "articles/软件工厂自我改进_中英双语.md",
     "date": "2026-12-09",
