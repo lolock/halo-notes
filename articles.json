@@ -1,5 +1,28 @@
 [
   {
+    "title": "人人都是好编剧：如何把一个灵光乍现的点子变成好故事 / Everyone Is a Screenwriter: How to Turn a Flash of Inspiration into a Good Story",
+    "file": "articles/人人都是好编剧如何把点子变成好故事_中英双语.md",
+    "date": "2026-12-03",
+    "source": "https://x.com/eianlu/status/2128447410905178221",
+    "tags": [
+      "X Article",
+      "写作",
+      "编剧",
+      "故事创作",
+      "AI 写作",
+      "Prompt",
+      "中英双语"
+    ],
+    "category": "创作与设计",
+    "quality": "A",
+    "summary": "绝大多数好故事都始于一个梦、一个念头、一闪而过的画面，但 99% 的灵感死在「从点子到故事」的路上。作者用好莱坞叙事宗师罗伯特·麦基的故事六要素（人物、激励事件、进展纠葛、危机、高潮、结尾），拆解如何把灵光乍现的点子锻造成完整故事：先判断灵感属于四种形式中的哪一种，再用「因此/但是」法则替代流水账，现场用一个「凌晨三点的记忆当铺」脑洞演示因果逼问法，最后给出 4 套可直接复制的 AI 编剧室 Prompt——脑暴总监、故事结构师、毒舌剧本医生、去 AI 味写作，让 AI 当你的专业下属而不是代写。",
+    "cover": "articles/assets/haobianju-story/cover.jpg",
+    "source_name": "X / Eian EianLu（@EianLu）",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-12"
+  },
+  {
     "title": "非专业背景，我如何靠 AI 音乐半年赚到 30W+ / No Music Background: How I Made 300K+ in Half a Year with AI Music",
     "file": "articles/非专业背景我如何靠AI音乐半年赚到30W+_中英双语.md",
     "date": "2026-12-11",
