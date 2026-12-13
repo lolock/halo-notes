@@ -1,5 +1,27 @@
 [
   {
+    "title": "完全小白｜怎么靠蒸馏土豆姐走捷径成为 Vibe Coding 大师 / How a Complete Beginner Can Distill Lauren Tan's Playbook into Vibe Coding Mastery",
+    "file": "articles/完全小白蒸馏土豆姐VibeCoding大师8捷径_中英双语.md",
+    "date": "2026-12-12",
+    "source": "https://x.com/shing19_eth/status/2131631652044677537",
+    "tags": [
+      "X Article",
+      "Vibe Coding",
+      "AI 编程",
+      "Agent 实战",
+      "提示词",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "作者系统拆解了土豆姐（Lauren Tan / @poteto）的 121 条原帖、5 场深度访谈、5 个核心开源项目和 227 条评论区翻车案例，为零代码新手提炼出 8 条可直接照抄的 Vibe Coding 捷径：语音输入法提高指令密度、让 AI 先复述反问再动手、装 3 个开源 Skill 补审美、大胆许愿式编程配实证验收、工程师行话词库、功能地图防失忆、大白话状态图揪逻辑漏洞、4 套自动化测试指令抓假绿灯。每条捷径都附可直接复制的中文指令模板。",
+    "cover": "articles/assets/distill-poteto-8-shortcuts/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "source_name": "X / shing（@shing19_eth）",
+    "published_at": "2026-12-13"
+  },
+  {
     "title": "如何变得擅长研究到危险的程度：16 条黄金法则 / How to Become Dangerously Good at Research: 16 Golden Rules",
     "file": "articles/如何变得擅长研究到危险的程度16条黄金法则_中英双语.md",
     "date": "2026-12-07",
