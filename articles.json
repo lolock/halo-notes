@@ -1,5 +1,25 @@
 [
   {
+    "title": "AI 智能体的有效上下文工程 / Effective context engineering for AI agents",
+    "file": "articles/effective-context-engineering-for-ai-agents_中英双语.md",
+    "date": "2025-11-04",
+    "source": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+    "source_name": "Anthropic / Applied AI Team",
+    "tags": [
+      "上下文工程",
+      "Agent",
+      "Claude",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "cover": "articles/assets/anthropic-effective-context-engineering/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "summary": "Anthropic 应用 AI 团队系统阐述上下文工程：注意力预算是有限资源，系统提示词要在恰到好处的抽象高度，压缩、结构化笔记与子智能体架构是长时程任务的三大支柱。",
+    "published_at": "2026-12-13"
+  },
+  {
     "title": "六台机器的家庭 AI 智能体机队：分工、巡逻与常开 QA / My Six-Machine AI Agent Fleet at Home",
     "file": "articles/x-2132134802128355726.md",
     "date": "2026-12-13",
