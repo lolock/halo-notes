@@ -1,5 +1,27 @@
 [
   {
+    "title": "我终于搞懂了什么叫 AI 味：11 种句式拆解，从底层逻辑到一键去除 / Finally Understanding What \"AI Flavor\" Means: 11 Sentence Patterns Decoded, from First Principles to One-Click Removal",
+    "file": "articles/我终于搞懂了什么叫AI味_AI味拆解与去AI味Skill.md",
+    "date": "2026-12-12",
+    "source": "https://x.com/waterkk0720/status/2131701473419620657",
+    "source_name": "X / 草木沛沛（@waterkk0720）",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "草木沛沛拆解中文互联网 11 种最典型的 AI 味句式：占位符逻辑句、虚空立靶的否定、预告式开头、单字评价、承诺腔、打分腔、重动词短句、情绪跳步、车轱辘话、标准答案感、以及去 AI 味过程中长出的新 AI 味，并开源了带四维检测细则与克制改写边界的 de-ai-writing Skill。中英双语全文。",
+    "tags": [
+      "中英双语",
+      "X Article",
+      "AI 写作",
+      "提示词",
+      "Skill",
+      "中文写作"
+    ],
+    "cover": "articles/assets/x-2131701473419620657/cover.jpg",
+    "published_at": "2026-12-13"
+  },
+  {
     "title": "从想法到 10 天 1 万美元：我的完整应用发布复盘 / From Idea to $10K in 10 Days: My Full App Launch",
     "file": "articles/从想法到10天1万美元应用发布复盘_中英双语.md",
     "date": "2026-12-12",
