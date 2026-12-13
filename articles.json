@@ -1,5 +1,27 @@
 [
   {
+    "title": "从想法到 10 天 1 万美元：我的完整应用发布复盘 / From Idea to $10K in 10 Days: My Full App Launch",
+    "file": "articles/从想法到10天1万美元应用发布复盘_中英双语.md",
+    "date": "2026-12-12",
+    "source": "https://x.com/betomoedano/status/2131803435733270741",
+    "tags": [
+      "X Article",
+      "独立开发",
+      "App Store",
+      "产品营销",
+      "AI 编程",
+      "中英双语"
+    ],
+    "category": "营销创意",
+    "quality": "A",
+    "summary": "独立开发者 Beto 复盘 Nimvo（iPhone/iPad 遥控 Mac 的应用）从想法到 10 天卖出 1 万美元的全过程：借 iPhone Duo 新品浪潮选题、先发 demo 验证需求再开发、542 个 commit 打磨产品、等待名单预售 500 人、App Review 被驳回更名、上线后定价从 $9.99 提到 $49.99 仍持续出单、一条「iPhone Duo users, thank me later」推文带来 2 万访问和 $4,000 销售。他把成交拆成 9 张多米诺骨牌——帖子、主页、落地页、App Store 页面、社会证明、首次打开、付费墙、退款差评、用户留存——每一张都必须立着，并论证真正的护城河是质量加营销分发而非代码。",
+    "cover": "articles/assets/nimvo-idea-to-10k/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "source_name": "X / Beto Moedano（@betomoedano）",
+    "published_at": "2026-12-13"
+  },
+  {
     "title": "完全小白｜怎么靠蒸馏土豆姐走捷径成为 Vibe Coding 大师 / How a Complete Beginner Can Distill Lauren Tan's Playbook into Vibe Coding Mastery",
     "file": "articles/完全小白蒸馏土豆姐VibeCoding大师8捷径_中英双语.md",
     "date": "2026-12-12",
