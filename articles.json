@@ -1,5 +1,27 @@
 [
   {
+    "title": "六台机器的家庭 AI 智能体机队：分工、巡逻与常开 QA / My Six-Machine AI Agent Fleet at Home",
+    "file": "articles/x-2132134802128355726.md",
+    "date": "2026-12-13",
+    "source": "https://x.com/HiTw93/status/2132134802128355726",
+    "source_name": "X / Tw93（@HiTw93）",
+    "tags": [
+      "X Article",
+      "Agent 实战",
+      "AI 编程",
+      "CI",
+      "多设备",
+      "中英双语"
+    ],
+    "category": "Agent 实战",
+    "quality": "S",
+    "summary": "Tw93 用 6 台机器搭起家庭 AI 智能体机队：Mac mini 做 24/7 运维构建、旧 MacBook 专职 UI 真机 QA、ThinkPad 抓虚拟机藏不住的问题，附三条可复制的实战经验，中英双语对照。",
+    "cover": "articles/assets/x-2132134802128355726/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-13"
+  },
+  {
     "title": "神经可塑性：重复如何悄悄决定你成为谁 / Neuroplasticity: How Repetition Quietly Decides Who You Become",
     "file": "articles/neuroplasticity-how-repetition-decides-who-you-become.md",
     "date": "2026-08-08",
