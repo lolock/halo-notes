@@ -1,5 +1,26 @@
 [
   {
+    "title": "神经可塑性：重复如何悄悄决定你成为谁 / Neuroplasticity: How Repetition Quietly Decides Who You Become",
+    "file": "articles/neuroplasticity-how-repetition-decides-who-you-become.md",
+    "date": "2026-08-08",
+    "source": "https://x.com/alexeixbt/status/2086051211271196886",
+    "source_name": "X / alexei（@alexeixbt）",
+    "tags": [
+      "神经科学",
+      "自我成长",
+      "习惯",
+      "学习",
+      "中英双语"
+    ],
+    "category": "自我成长",
+    "quality": "S",
+    "summary": "神经可塑性全景科普：从伦敦出租车司机的海马体到前中扣带皮层的意志力训练，解释重复如何在物理层面重塑大脑，中英双语对照。",
+    "cover": "articles/assets/neuroplasticity-repetition/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-13"
+  },
+  {
     "title": "我终于搞懂了什么叫 AI 味：11 种句式拆解，从底层逻辑到一键去除 / Finally Understanding What \"AI Flavor\" Means: 11 Sentence Patterns Decoded, from First Principles to One-Click Removal",
     "file": "articles/我终于搞懂了什么叫AI味_AI味拆解与去AI味Skill.md",
     "date": "2026-12-12",
