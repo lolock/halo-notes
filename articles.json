@@ -1,5 +1,24 @@
 [
   {
+    "title": "一些 UX 设计的常用原则 / Essential Principles of UX Design",
+    "file": "articles/oil-ux-principles_中英双语.md",
+    "date": "2026-12-14",
+    "source": "https://x.com/i_am_oil_oil/status/2132346343452704791",
+    "source_name": "X / oil-oil（@i_am_oil_oil）",
+    "tags": [
+      "UX 设计",
+      "产品设计",
+      "中英双语"
+    ],
+    "category": "创作与设计",
+    "quality": "A",
+    "cover": "articles/assets/oil-ux-principles/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "summary": "oil-oil 按一次操作的先后顺序讲 UX 常用原则：心智模型与雅各布定律、意符与反馈、希克定律、渐进式披露、费茨定律、多尔蒂阈值、用户控制与自由、峰终定律，每条配可动手试的交互演示，最后用尼尔森十原则自查。",
+    "published_at": "2026-12-14"
+  },
+  {
     "title": "AI 智能体的有效上下文工程 / Effective context engineering for AI agents",
     "file": "articles/effective-context-engineering-for-ai-agents_中英双语.md",
     "date": "2025-11-04",
