@@ -1,5 +1,25 @@
 [
   {
+    "title": "用 Claude Code 构建应用的十个心得 / How I use Claude Code to build apps",
+    "file": "articles/用 Claude Code 构建应用的十个心得.md",
+    "date": "2026-12-15",
+    "source": "https://x.com/addyosmani/status/2132737146096353512",
+    "source_name": "X / Addy Osmani（@addyosmani）",
+    "tags": [
+      "Claude Code",
+      "AI 工程",
+      "agent 工作流",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "Addy Osmani 以圣诞滑雪游戏 Shred The Halls 为例，总结用 Claude Code 构建应用的十条心得：野心要大到一次要完整成品、让 Claude 能自己玩和验证应用、用项目协调多线程、artifact 决策、子代理分工、TLA+ 状态机验证、云端会话、worktree 收件箱、压缩策略与 mods 自动化。中英双语全文。",
+    "cover": "articles/assets/x-2132737146096353512/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-16"
+  },
+  {
     "title": "你不是笨，你只是缺了前置知识 / You Are NOT Dumb, You Just Lack the Prerequisites",
     "file": "articles/你不是笨你只是缺了前置知识.md",
     "date": "2024-08-19",
