@@ -24,7 +24,10 @@ from pathlib import Path, PurePosixPath
 from typing import Iterable, Optional
 from urllib.parse import unquote
 
-from PIL import Image, ImageOps, ImageSequence
+try:
+    from PIL import Image, ImageOps
+except ImportError:
+    Image = ImageOps = None, ImageSequence
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 

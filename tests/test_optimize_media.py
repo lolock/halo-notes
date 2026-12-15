@@ -10,7 +10,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from PIL import Image
+try:
+    from PIL import Image
+except ImportError:
+    Image = None
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
@@ -58,6 +61,7 @@ class TestPathContract(unittest.TestCase):
         self.assertIsNone(om.normalize_repo_rel_path("data:image/png;base64,abc"))
 
 
+@unittest.skipUnless(Image is not None, 'Pillow not installed')
 class TestOptimizeMediaPipeline(unittest.TestCase):
     def setUp(self) -> None:
         self.tmp = tempfile.TemporaryDirectory()
