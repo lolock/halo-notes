@@ -73,8 +73,8 @@
     toggle.setAttribute('aria-label', label);
     toggle.title = label;
     toggle.setAttribute('aria-pressed', String(dark));
-    const color = getComputedStyle(document.documentElement).getPropertyValue('--paper').trim();
-    if (color) document.querySelectorAll('meta[name="theme-color"]').forEach(m => m.content = color);
+    const color = dark ? '#0f0f0f' : '#fcfcfc';
+    document.querySelectorAll('meta[name="theme-color"]').forEach(m => m.content = color);
   }
   toggle?.addEventListener('click', () => {
     const theme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
@@ -120,13 +120,16 @@
   el.addEventListener('toggle', () => { if (initialAnchor) alignInitialAnchor(); }, true);
 
   function settleLayout() {
-    const pending = [...el.querySelectorAll('img')].filter(img => !img.complete);
-    return Promise.all([
-      ...pending.map(img => new Promise(resolve => {
-        img.addEventListener('load', resolve, {once: true});
-        img.addEventListener('error', resolve, {once: true});
-      })),
-      document.fonts?.ready
+    const pending = [...el.querySelectorAll('img')].filter(img => !img.complete && img.loading !== 'lazy');
+    return Promise.race([
+      Promise.all([
+        ...pending.map(img => new Promise(resolve => {
+          img.addEventListener('load', resolve, {once: true});
+          img.addEventListener('error', resolve, {once: true});
+        })),
+        document.fonts?.ready
+      ]),
+      new Promise(resolve => setTimeout(resolve, 800))
     ]);
   }
   function alignAfterSettle() {
@@ -196,6 +199,23 @@
       retry.addEventListener('click', load, {once: true});
       el.append(retry);
     }
+  }
+
+  let warmedCatalog = false;
+  function warmCatalog() {
+    if (warmedCatalog) return;
+    warmedCatalog = true;
+    try { fetch(new URL('index.html', siteRoot).href, {priority: 'low'}).catch(() => {}); } catch {}
+  }
+  document.querySelectorAll('.back, .topbar-back, a[href"index.html"]').forEach(link => {
+    link.addEventListener('pointerenter', warmCatalog, {once: true, passive: true});
+    link.addEventListener('touchstart', warmCatalog, {once: true, passive: true});
+  });
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register(new URL('sw.js', siteRoot).href).catch(() => {});
+    }, {once: true});
   }
 
   if (el.dataset.rendered === 'true') {
