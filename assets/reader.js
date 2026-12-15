@@ -207,7 +207,7 @@
     warmedCatalog = true;
     try { fetch(new URL('index.html', siteRoot).href, {priority: 'low'}).catch(() => {}); } catch {}
   }
-  document.querySelectorAll('.back, .topbar-back, a[href"index.html"]').forEach(link => {
+  document.querySelectorAll('.back, .topbar-back, a[href$="index.html"]').forEach(link => {
     link.addEventListener('pointerenter', warmCatalog, {once: true, passive: true});
     link.addEventListener('touchstart', warmCatalog, {once: true, passive: true});
   });
