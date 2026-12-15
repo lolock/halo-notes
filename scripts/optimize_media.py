@@ -25,9 +25,9 @@ from typing import Iterable, Optional
 from urllib.parse import unquote
 
 try:
-    from PIL import Image, ImageOps
+    from PIL import Image, ImageOps, ImageSequence
 except ImportError:
-    Image = ImageOps = None, ImageSequence
+    Image = ImageOps = ImageSequence = None
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
