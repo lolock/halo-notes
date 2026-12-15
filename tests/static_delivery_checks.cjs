@@ -5,7 +5,7 @@ const os = require('node:os');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const {JSDOM} = require('jsdom');
-const {buildSite, renderArticle, normalizeSource, articleUrl, fromArticlePage, OUTPUT_MARKER} = require('../scripts/build_site.cjs');
+const {buildSite, renderArticle, readImageDimensions, normalizeSource, articleUrl, fromArticlePage, OUTPUT_MARKER} = require('../scripts/build_site.cjs');
 const ROOT = path.resolve(__dirname, '..');
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'halo-static-tests-'));
 const template = fs.readFileSync(path.join(ROOT, 'reader.html'), 'utf8');
@@ -167,6 +167,120 @@ const message = "<script> & 中文";
   fs.symlinkSync(path.join(occupied, 'keep.txt'), path.join(fixture, 'assets/private.txt'));
   assert.throws(() => buildSite({root: fixture}), /symlink/); assertions++;
   check(fs.existsSync(path.join(tiny.output, OUTPUT_MARKER)), 'failed build preserves previous generated site');
+
+
+  // Phase 2: image dimensions, <picture> WebP opt, SSR index.html, catalog-version.json, sw.js stamping, determinism
+  {
+    const mediaDir = path.join(temp, 'media-fixture');
+    fs.mkdirSync(mediaDir, {recursive: true});
+    // Minimal valid PNG (320x240)
+    const pngBuf = Buffer.alloc(24);
+    Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]).copy(pngBuf, 0);
+    pngBuf.writeUInt32BE(320, 16); pngBuf.writeUInt32BE(240, 20);
+    const pngPath = path.join(mediaDir, 'test.png');
+    fs.writeFileSync(pngPath, pngBuf);
+    assert.deepStrictEqual(readImageDimensions(pngPath), {width: 320, height: 240}); assertions++;
+
+    // Minimal valid GIF89a (120x80)
+    const gifBuf = Buffer.alloc(10);
+    gifBuf.write('GIF89a', 0, 'ascii');
+    gifBuf.writeUInt16LE(120, 6); gifBuf.writeUInt16LE(80, 8);
+    const gifPath = path.join(mediaDir, 'test.gif');
+    fs.writeFileSync(gifPath, gifBuf);
+    assert.deepStrictEqual(readImageDimensions(gifPath), {width: 120, height: 80}); assertions++;
+
+    // Minimal valid JPEG SOF0 (640x480)
+    const jpgBuf = Buffer.from([0xff, 0xd8, 0xff, 0xc0, 0x00, 0x0b, 0x08, 0x01, 0xe0, 0x02, 0x80, 0x01, 0x01, 0x11, 0x00, 0xff, 0xd9]);
+    const jpgPath = path.join(mediaDir, 'test.jpg');
+    fs.writeFileSync(jpgPath, jpgBuf);
+    assert.deepStrictEqual(readImageDimensions(jpgPath), {width: 640, height: 480}); assertions++;
+
+    // Minimal valid WebP VP8X (800x600)
+    const webpBuf = Buffer.alloc(30);
+    webpBuf.write('RIFF', 0, 'ascii'); webpBuf.write('WEBP', 8, 'ascii'); webpBuf.write('VP8X', 12, 'ascii');
+    webpBuf.writeUIntLE(799, 24, 3); webpBuf.writeUIntLE(599, 27, 3);
+    const webpPath = path.join(mediaDir, 'test.webp');
+    fs.writeFileSync(webpPath, webpBuf);
+    assert.deepStrictEqual(readImageDimensions(webpPath), {width: 800, height: 600}); assertions++;
+    check(readImageDimensions(path.join(mediaDir, 'missing.png')) === null, 'missing image returns null');
+
+    // Fixture with local images, opt WebP, thumb WebP, and sw.js template
+    const ssrFix = path.join(temp, 'ssr-fixture');
+    fs.mkdirSync(ssrFix, {recursive: true});
+    for (const relative of ['index.html', 'reader.html', 'article.html', 'manifest.webmanifest', '.nojekyll', 'package-lock.json', 'scripts/build_site.cjs',
+      'assets/article-content.js', 'assets/bilingual.js', 'assets/vendor/marked.js', 'assets/vendor/purify.js']) {
+      fs.mkdirSync(path.dirname(path.join(ssrFix, relative)), {recursive: true});
+      fs.copyFileSync(path.join(ROOT, relative), path.join(ssrFix, relative));
+    }
+    fs.mkdirSync(path.join(ssrFix, 'articles/assets/demo'), {recursive: true});
+    fs.mkdirSync(path.join(ssrFix, 'articles/opt/assets/demo'), {recursive: true});
+    fs.mkdirSync(path.join(ssrFix, 'articles/thumbs/assets/demo'), {recursive: true});
+    fs.writeFileSync(path.join(ssrFix, 'articles/assets/demo/hero.jpg'), jpgBuf);
+    fs.writeFileSync(path.join(ssrFix, 'articles/assets/demo/second.png'), pngBuf);
+    fs.writeFileSync(path.join(ssrFix, 'articles/opt/assets/demo/hero.webp'), webpBuf);
+    fs.writeFileSync(path.join(ssrFix, 'articles/thumbs/assets/demo/hero.webp'), webpBuf);
+    fs.writeFileSync(path.join(ssrFix, 'articles/first.md'), '# First Article\n\n![Hero](articles/assets/demo/hero.jpg)\n\n![Second](articles/assets/demo/second.png)\n');
+    fs.writeFileSync(path.join(ssrFix, 'articles/older.md'), '# Older Article\n\nBody text.\n');
+    fs.writeFileSync(path.join(ssrFix, 'articles.json'), JSON.stringify([
+      {file: 'articles/older.md', title: 'Older Article', category: '技术', date: '2026-01-01', summary: 'Older'},
+      {file: 'articles/first.md', title: 'First Article', category: '设计', published_at: '2026-12-15', date: '2026-12-14', summary: 'Newest', cover: 'articles/assets/demo/hero.jpg'}
+    ]));
+    fs.writeFileSync(path.join(ssrFix, 'sw.js'), "const BUILD_HASH = '__HALO_BUILD_HASH__';\nconst PRECACHE = '__HALO_PRECACHE__';\n");
+
+    const run1 = buildSite({root: ssrFix});
+    const out1 = run1.output;
+    const firstPageHtml = fs.readFileSync(path.join(out1, 'read/first.html'), 'utf8');
+    const firstDom = new JSDOM(firstPageHtml);
+    const firstImgs = [...firstDom.window.document.querySelectorAll('#content img')];
+    check(firstImgs.length === 2, 'both inline images rendered');
+    check(firstImgs[0].getAttribute('width') === '640' && firstImgs[0].getAttribute('height') === '480', 'first image has width/height');
+    check(firstImgs[0].getAttribute('decoding') === 'async', 'first image has decoding=async');
+    check(firstImgs[0].getAttribute('fetchpriority') === 'high' && !firstImgs[0].hasAttribute('loading'), 'first image has fetchpriority=high without loading=lazy');
+    check(firstImgs[0].parentElement.tagName === 'PICTURE', 'first image wrapped in <picture> when opt WebP exists');
+    check(firstImgs[0].parentElement.querySelector('source[type="image/webp"]')?.getAttribute('srcset') === '../articles/opt/assets/demo/hero.webp', 'picture source points to opt WebP');
+    check(firstImgs[0].getAttribute('src') === '../articles/assets/demo/hero.jpg', 'img src stays original fallback');
+    check(firstImgs[1].getAttribute('width') === '320' && firstImgs[1].getAttribute('height') === '240', 'second image has width/height');
+    check(firstImgs[1].getAttribute('loading') === 'lazy', 'second image has loading=lazy');
+    check(firstImgs[1].parentElement.tagName !== 'PICTURE', 'second image without opt WebP is not wrapped in <picture>');
+    firstDom.window.close();
+
+    // Check catalog-version.json & enriched articles.json
+    const catVer = JSON.parse(fs.readFileSync(path.join(out1, 'catalog-version.json'), 'utf8'));
+    const artJsonRaw = fs.readFileSync(path.join(out1, 'articles.json'), 'utf8');
+    check(catVer.v === digest(artJsonRaw).slice(0, 16) && catVer.count === 2, 'catalog-version.json matches articles.json sha256 and count');
+    const artList = JSON.parse(artJsonRaw);
+    const enrichedFirst = artList.find(a => a.file === 'articles/first.md');
+    check(enrichedFirst.cover === 'articles/assets/demo/hero.jpg', 'cover stays repo-relative original');
+    check(enrichedFirst.thumb === 'articles/thumbs/assets/demo/hero.webp' && enrichedFirst.tw === 800 && enrichedFirst.th === 600, 'thumb and tw/th populated');
+
+    // Check SSR index.html
+    const ssrIndexHtml1 = fs.readFileSync(path.join(out1, 'index.html'), 'utf8');
+    const idxDom = new JSDOM(ssrIndexHtml1);
+    const idxDoc = idxDom.window.document;
+    const bootEl = idxDoc.getElementById('halo-boot');
+    check(bootEl && bootEl.dataset.version === catVer.v, '#halo-boot present with catalog version');
+    const bootData = JSON.parse(bootEl.textContent);
+    check(bootData.length === 2 && bootData[0].file === 'articles/first.md', '#halo-boot sorted newest first');
+    check(idxDoc.querySelector('#main article.lead') && idxDoc.querySelectorAll('#main article.story').length === 1, '#main pre-rendered .lead and .story cards');
+    check(idxDoc.querySelector('#stage-content')?.dataset.ssrFile === 'articles/first.md', '#stage-content has data-ssr-file for newest article');
+    check(idxDoc.querySelector('.home-shell')?.dataset.hasArticle === 'true', '.home-shell has data-has-article=true');
+    check(idxDoc.querySelector('#stage-content img')?.getAttribute('src') === './articles/assets/demo/hero.jpg', '#stage-content rewrote ../ URLs to ./');
+    check(idxDoc.querySelector('#stage-content source[type="image/webp"]')?.getAttribute('srcset') === './articles/opt/assets/demo/hero.webp', '#stage-content rewrote source[srcset] to ./');
+    check(idxDoc.querySelector('link[rel="preload"][as="fetch"][href="./articles.json"]'), 'preload articles.json injected');
+    check(idxDoc.querySelector('link[rel="preload"][as="image"][fetchpriority="high"]'), 'preload hero image injected');
+    idxDom.window.close();
+
+    // Check deterministic sw.js stamping
+    const sw1 = fs.readFileSync(path.join(out1, 'sw.js'), 'utf8');
+    check(!sw1.includes('__HALO_BUILD_HASH__') && !sw1.includes('__HALO_PRECACHE__'), 'sw.js placeholders replaced');
+    check(sw1.includes('./index.html') && sw1.includes('./assets/home.js?v='), 'sw.js precache includes index and versioned assets');
+
+    // Second run determinism
+    buildSite({root: ssrFix});
+    check(fs.readFileSync(path.join(out1, 'index.html'), 'utf8') === ssrIndexHtml1, 'SSR index.html is deterministic');
+    check(fs.readFileSync(path.join(out1, 'sw.js'), 'utf8') === sw1, 'stamped sw.js is deterministic');
+    check(fs.readFileSync(path.join(out1, 'catalog-version.json'), 'utf8') === JSON.stringify(catVer) + '\n', 'catalog-version.json is deterministic');
+  }
 
   console.log(`Static delivery checks passed: ${assertions} assertions, ${built.count} articles.`);
 } finally { fs.rmSync(temp, {recursive: true, force: true}); }

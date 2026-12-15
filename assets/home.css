@@ -78,7 +78,7 @@
 
 /* ---- the list: no lines, just air between stories ---- */
 .feed { display: block; }
-.story { padding: 24px 0 0; }
+.story { padding: 24px 0 0; content-visibility: auto; contain-intrinsic-size: auto 104px; }
 .story + .story { margin-top: 24px; }
 .story-main { display: flex; gap: 16px; align-items: start; }
 .story-copy { flex: 1; min-width: 0; }
@@ -213,6 +213,7 @@ dialog h2 { font: 500 20px var(--serif); margin: 0; }
    :has(.home-shell) so the standalone reader pages can never inherit this.
    ========================================================================== */
 @media (min-width: 1024px) {
+  #main > .lead, #main > .feed, #main > .story, #main > .end-note { display: none; }
   html:has(.home-shell), body:has(.home-shell) {
     height: 100dvh;
     overflow: hidden;
@@ -353,6 +354,8 @@ dialog h2 { font: 500 20px var(--serif); margin: 0; }
 
   .qi {
     display: grid;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 68px;
     grid-template-columns: minmax(0, 1fr) auto;
     column-gap: 10px;
     align-items: start;
