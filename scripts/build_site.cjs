@@ -20,6 +20,123 @@ const RENDER_INPUTS = ['scripts/build_site.cjs', 'package-lock.json', 'reader.ht
   'assets/bilingual.js', 'assets/vendor/marked.js', 'assets/vendor/purify.js'];
 const sha256 = value => crypto.createHash('sha256').update(value).digest('hex');
 const encodedPath = value => value.split('/').map(encodeURIComponent).join('/');
+const escHtml = s => String(s || '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const dimCache = new Map();
+
+function decodeRelPath(rel) {
+  try {
+    return rel.split('/').map(decodeURIComponent).join('/');
+  } catch {
+    return rel;
+  }
+}
+
+function mediaSubWebp(rel) {
+  const sub = rel.startsWith('articles/') ? rel.slice('articles/'.length) : rel;
+  return sub.replace(/\.[^./]+$/, '.webp');
+}
+
+function thumbCandidate(rel) {
+  return 'articles/thumbs/' + mediaSubWebp(rel);
+}
+
+function optCandidate(rel) {
+  return 'articles/opt/' + mediaSubWebp(rel);
+}
+
+function resolveLocalFile(root, rel) {
+  if (!rel || /^(?:[a-z][a-z\d+.-]*:|\/\/|\/)/i.test(rel)) return null;
+  const clean = decodeRelPath(rel.split(/[?#]/)[0]);
+  if (!clean || clean.includes('..') || clean.includes('\0')) return null;
+  const realRoot = path.resolve(root);
+  const abs = path.resolve(realRoot, clean);
+  if (!abs.startsWith(realRoot + path.sep)) return null;
+  try {
+    if (!fs.existsSync(abs) || !fs.statSync(abs).isFile()) return null;
+    return {abs, rel: clean};
+  } catch {
+    return null;
+  }
+}
+
+function parseImageDimensions(buf) {
+  if (!buf || buf.length < 10) return null;
+  // PNG IHDR
+  if (buf.length >= 24 && buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47
+    && buf[4] === 0x0d && buf[5] === 0x0a && buf[6] === 0x1a && buf[7] === 0x0a) {
+    const width = buf.readUInt32BE(16);
+    const height = buf.readUInt32BE(20);
+    return width > 0 && height > 0 ? {width, height} : null;
+  }
+  // GIF87a / GIF89a
+  if (buf.length >= 10) {
+    const sig = buf.toString('ascii', 0, 6);
+    if (sig === 'GIF87a' || sig === 'GIF89a') {
+      const width = buf.readUInt16LE(6);
+      const height = buf.readUInt16LE(8);
+      return width > 0 && height > 0 ? {width, height} : null;
+    }
+  }
+  // WebP (RIFF....WEBP)
+  if (buf.length >= 30 && buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') {
+    const chunk = buf.toString('ascii', 12, 16);
+    if (chunk === 'VP8 ' && buf[23] === 0x9d && buf[24] === 0x01 && buf[25] === 0x2a) {
+      const width = buf.readUInt16LE(26) & 0x3fff;
+      const height = buf.readUInt16LE(28) & 0x3fff;
+      return width > 0 && height > 0 ? {width, height} : null;
+    }
+    if (chunk === 'VP8L' && buf[20] === 0x2f) {
+      const bits = buf.readUInt32LE(21);
+      const width = (bits & 0x3fff) + 1;
+      const height = ((bits >> 14) & 0x3fff) + 1;
+      return width > 0 && height > 0 ? {width, height} : null;
+    }
+    if (chunk === 'VP8X') {
+      const width = buf.readUIntLE(24, 3) + 1;
+      const height = buf.readUIntLE(27, 3) + 1;
+      return width > 0 && height > 0 ? {width, height} : null;
+    }
+  }
+  // JPEG SOF0 / SOF1 / SOF2
+  if (buf.length >= 4 && buf[0] === 0xff && buf[1] === 0xd8) {
+    let offset = 2;
+    while (offset + 4 < buf.length) {
+      if (buf[offset] !== 0xff) break;
+      while (offset < buf.length && buf[offset] === 0xff) offset++;
+      if (offset >= buf.length) break;
+      const marker = buf[offset++];
+      if (marker === 0xd9 || marker === 0xda) break;
+      if ((marker >= 0xd0 && marker <= 0xd8) || marker === 0x01) continue;
+      if (offset + 2 > buf.length) break;
+      const len = buf.readUInt16BE(offset);
+      if (len < 2 || offset + len > buf.length) break;
+      if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+        if (offset + 7 <= buf.length) {
+          const height = buf.readUInt16BE(offset + 3);
+          const width = buf.readUInt16BE(offset + 5);
+          return width > 0 && height > 0 ? {width, height} : null;
+        }
+        break;
+      }
+      offset += len;
+    }
+  }
+  return null;
+}
+
+function readImageDimensions(absPath) {
+  if (!absPath || typeof absPath !== 'string') return null;
+  if (dimCache.has(absPath)) return dimCache.get(absPath);
+  let dims = null;
+  try {
+    const buf = fs.readFileSync(absPath);
+    dims = parseImageDimensions(buf);
+  } catch {
+    dims = null;
+  }
+  dimCache.set(absPath, dims);
+  return dims;
+}
 
 function normalizeSiteUrl(value) {
   const url = new URL(value);
@@ -65,9 +182,10 @@ function descriptionFor(el, metadata) {
   return Array.from(text).slice(0, 180).join('');
 }
 
-function renderArticle({template, markdown, metadata = {}, file, siteUrl = DEFAULT_SITE_URL}) {
+function renderArticle({template, markdown, metadata = {}, file, siteUrl = DEFAULT_SITE_URL, root = ROOT}) {
   siteUrl = normalizeSiteUrl(siteUrl);
   file = normalizeSource(file);
+  root = path.resolve(root);
   // JSDOM defaults deliberately do not run scripts or fetch resources.
   const dom = new JSDOM(template, {url: new URL('reader.html', siteUrl).href});
   try {
@@ -91,6 +209,38 @@ function renderArticle({template, markdown, metadata = {}, file, siteUrl = DEFAU
       }
     });
 
+    // Enhance images inside #content: dimensions, decoding, priority/lazy, inline WebP <picture>
+    const imgs = [...el.querySelectorAll('img')];
+    imgs.forEach((img, idx) => {
+      img.setAttribute('decoding', 'async');
+      if (idx === 0) {
+        img.setAttribute('fetchpriority', 'high');
+        img.removeAttribute('loading');
+      } else {
+        img.setAttribute('loading', 'lazy');
+      }
+      const rawSrc = img.getAttribute('src') || '';
+      if (rawSrc.startsWith('../')) {
+        const local = resolveLocalFile(root, rawSrc.slice(3));
+        if (local) {
+          const dims = readImageDimensions(local.abs);
+          if (dims) {
+            img.setAttribute('width', String(dims.width));
+            img.setAttribute('height', String(dims.height));
+          }
+          const optRel = optCandidate(local.rel);
+          if (fs.existsSync(path.join(root, optRel)) && img.parentElement && img.parentElement.tagName !== 'PICTURE') {
+            const picture = doc.createElement('picture');
+            const source = doc.createElement('source');
+            source.setAttribute('type', 'image/webp');
+            source.setAttribute('srcset', fromArticlePage(optRel, siteUrl));
+            img.parentElement.insertBefore(picture, img);
+            picture.append(source, img);
+          }
+        }
+      }
+    });
+
     doc.querySelectorAll('meta[name="description"],meta[property^="og:"],link[rel="canonical"]').forEach(node => node.remove());
     const canonicalLink = doc.createElement('link'); canonicalLink.rel = 'canonical'; canonicalLink.href = canonical;
     doc.head.append(canonicalLink);
@@ -105,8 +255,161 @@ function renderArticle({template, markdown, metadata = {}, file, siteUrl = DEFAU
       const absolute = new URL(cover, canonical);
       if (['http:', 'https:'].includes(absolute.protocol)) meta('og:image', absolute.href, true);
     }
-    return {html: dom.serialize() + '\n', url, title, description};
+    return {html: dom.serialize() + '\n', url, title, description, contentHtml: el.innerHTML};
   } finally { dom.window.close(); }
+}
+
+function ssrMediaHref(value) {
+  if (!value || typeof value !== 'string') return '';
+  if (/^(?:https?:|\/\/)/i.test(value)) return value;
+  return './' + encodedPath(decodeRelPath(value.replace(/^\.\//, '')));
+}
+
+function ssrArticleHref(a) {
+  const file = String(a.file || '').replace(/^articles\//, '');
+  const generated = 'read/' + encodeURIComponent(file.replace(/\.md$/, '')) + '.html';
+  return a.url === generated ? './' + generated : './reader.html?file=' + encodeURIComponent(a.file);
+}
+
+function rewriteStageUrls(container) {
+  const rewriteVal = raw => (raw && raw.startsWith('../') ? './' + raw.slice(3) : raw);
+  container.querySelectorAll('img[src]').forEach(el => {
+    const v = el.getAttribute('src');
+    if (v && v.startsWith('../')) el.setAttribute('src', rewriteVal(v));
+  });
+  container.querySelectorAll('source[srcset]').forEach(el => {
+    const v = el.getAttribute('srcset');
+    if (v && v.startsWith('../')) el.setAttribute('srcset', rewriteVal(v));
+  });
+  container.querySelectorAll('a[href]').forEach(el => {
+    const v = el.getAttribute('href');
+    if (v && v.startsWith('../')) el.setAttribute('href', rewriteVal(v));
+  });
+  container.querySelectorAll('video[src]').forEach(el => {
+    const v = el.getAttribute('src');
+    if (v && v.startsWith('../')) el.setAttribute('src', rewriteVal(v));
+  });
+  container.querySelectorAll('video[poster]').forEach(el => {
+    const v = el.getAttribute('poster');
+    if (v && v.startsWith('../')) el.setAttribute('poster', rewriteVal(v));
+  });
+}
+
+function renderSsrIndex({indexHtml, sortedIndex, contentHtmlByFile, catalogVersion, siteUrl}) {
+  const dom = new JSDOM(indexHtml, {url: new URL('index.html', siteUrl).href});
+  try {
+    const doc = dom.window.document;
+    // Preload articles.json
+    const fetchPreload = doc.createElement('link');
+    fetchPreload.setAttribute('rel', 'preload');
+    fetchPreload.setAttribute('as', 'fetch');
+    fetchPreload.setAttribute('href', './articles.json');
+    fetchPreload.setAttribute('crossorigin', '');
+    doc.head.append(fetchPreload);
+
+    const shownDate = a => a.published_at || a.date || '';
+    const homeTitle = a => escHtml(String(a.title || '').split(' / ')[0]);
+    const metaHtml = a => '<div class="eyebrow"><span>' + escHtml(a.category || '未分类') + '</span><time>' + escHtml(shownDate(a)) + '</time></div>';
+    const figureHtml = (a, lead) => {
+      const media = a.thumb || a.cover;
+      if (!media) return '';
+      const href = ssrMediaHref(media);
+      if (!href) return '';
+      const dims = (a.tw && a.th) ? ' width="' + a.tw + '" height="' + a.th + '"' : '';
+      const prio = lead ? ' fetchpriority="high"' : ' loading="lazy"';
+      return '<figure class="' + (lead ? 'lead-media' : 'thumb') + '">'
+        + '<a href="' + escHtml(ssrArticleHref(a)) + '" aria-label="' + homeTitle(a) + '" tabindex="-1">'
+        + '<img src="' + escHtml(href) + '" alt=""' + dims + ' decoding="async"' + prio + '></a></figure>';
+    };
+
+    if (sortedIndex.length > 0) {
+      const first = sortedIndex[0];
+      const firstMedia = first.thumb || first.cover || '';
+      if (firstMedia) {
+        const imgPreload = doc.createElement('link');
+        imgPreload.setAttribute('rel', 'preload');
+        imgPreload.setAttribute('as', 'image');
+        imgPreload.setAttribute('href', ssrMediaHref(firstMedia));
+        imgPreload.setAttribute('fetchpriority', 'high');
+        doc.head.append(imgPreload);
+      }
+
+      // Populate #topics
+      const topicsEl = doc.getElementById('topics');
+      if (topicsEl) {
+        const categories = ['全部', ...new Set(sortedIndex.map(a => a.category || '未分类'))];
+        topicsEl.replaceChildren();
+        for (const c of categories) {
+          const b = doc.createElement('button');
+          b.dataset.cat = c;
+          b.textContent = c;
+          b.setAttribute('aria-pressed', String(c === '全部'));
+          topicsEl.append(b);
+        }
+      }
+
+      // Populate #main with first 24 articles
+      const mainEl = doc.getElementById('main');
+      if (mainEl) {
+        const batch = sortedIndex.slice(0, 24);
+        const lead = batch[0];
+        const rest = batch.slice(1);
+        mainEl.innerHTML = '<article class="lead">'
+          + figureHtml(lead, true)
+          + '<div class="lead-copy">' + metaHtml(lead)
+          + '<h1><a class="story-title" href="' + escHtml(ssrArticleHref(lead)) + '">' + homeTitle(lead) + '</a></h1>'
+          + '<p class="deck">' + escHtml(lead.summary) + '</p></div></article>'
+          + '<section class="feed" aria-label="更多文章">'
+          + rest.map(a => '<article class="story">'
+            + '<div class="story-main"><div class="story-copy">' + metaHtml(a)
+            + '<h2><a class="story-title" href="' + escHtml(ssrArticleHref(a)) + '">' + homeTitle(a) + '</a></h2>'
+            + '<p class="deck">' + escHtml(a.summary) + '</p></div>'
+            + figureHtml(a, false) + '</div></article>').join('')
+          + '</section>';
+      }
+
+      // Populate #stage-content with #1 newest article
+      const stageContent = doc.getElementById('stage-content');
+      const homeShell = doc.querySelector('.home-shell');
+      const firstFile = normalizeSource(first.file);
+      const firstContent = contentHtmlByFile.get(firstFile);
+      if (stageContent && typeof firstContent === 'string') {
+        stageContent.innerHTML = firstContent;
+        rewriteStageUrls(stageContent);
+        stageContent.dataset.ssrFile = first.file;
+        if (homeShell) homeShell.dataset.hasArticle = 'true';
+      }
+    }
+
+    // Embed #halo-boot right before home.js
+    const bootScript = doc.createElement('script');
+    bootScript.id = 'halo-boot';
+    bootScript.type = 'application/json';
+    bootScript.dataset.version = catalogVersion;
+    bootScript.textContent = JSON.stringify(sortedIndex.slice(0, 30)).replace(/</g, '\\u003c');
+    const homeScript = [...doc.querySelectorAll('script[src]')].find(s => /home\.js(?:\?|$)/.test(s.getAttribute('src') || ''));
+    if (homeScript && homeScript.parentNode) homeScript.parentNode.insertBefore(bootScript, homeScript);
+    else doc.body.append(bootScript);
+
+    return dom.serialize() + '\n';
+  } finally {
+    dom.window.close();
+  }
+}
+
+function collectVersionedAssets(root) {
+  const assets = new Set();
+  for (const htmlFile of ['index.html', 'reader.html']) {
+    const abs = path.join(root, htmlFile);
+    if (!fs.existsSync(abs)) continue;
+    const text = fs.readFileSync(abs, 'utf8');
+    const re = /(?:\.\/)?(assets\/[^"'\s]+\.(?:css|js)\?v=[^"'\s]+)/g;
+    let match;
+    while ((match = re.exec(text)) !== null) {
+      assets.add('./' + match[1]);
+    }
+  }
+  return [...assets].sort();
 }
 
 function copyPublic(source, target) {
@@ -149,6 +452,7 @@ function checkOutput(root, output) {
 function buildSite({root = ROOT, output = path.join(root, '_site'), siteUrl = DEFAULT_SITE_URL} = {}) {
   root = path.resolve(root); output = path.resolve(output); siteUrl = normalizeSiteUrl(siteUrl);
   checkOutput(root, output);
+  dimCache.clear();
   if (!fs.lstatSync(path.join(root, 'articles.json')).isFile()) throw new Error('articles.json must be a regular file');
   const index = JSON.parse(fs.readFileSync(path.join(root, 'articles.json'), 'utf8'));
   if (!Array.isArray(index)) throw new Error('articles.json must be an array');
@@ -163,6 +467,7 @@ function buildSite({root = ROOT, output = path.join(root, '_site'), siteUrl = DE
   for (const file of byFile.keys()) if (!files.includes(file)) throw new Error('missing Markdown: ' + file);
   const template = fs.readFileSync(path.join(root, 'reader.html'), 'utf8');
   const manifest = Object.create(null);
+  const contentHtmlByFile = new Map();
   const rendererHash = crypto.createHash('sha256');
   for (const input of RENDER_INPUTS) rendererHash.update(input + '\0').update(fs.readFileSync(path.join(root, input))).update('\0');
   const build = {version: 1, site_url: siteUrl, renderer_sha256: rendererHash.digest('hex'), articles: Object.create(null)};
@@ -178,21 +483,71 @@ function buildSite({root = ROOT, output = path.join(root, '_site'), siteUrl = DE
     fs.mkdirSync(path.join(staging, 'read'));
     for (const file of files) {
       const markdown = fs.readFileSync(path.join(root, file), 'utf8');
-      const page = renderArticle({template, markdown, metadata: byFile.get(file), file, siteUrl});
+      const page = renderArticle({template, markdown, metadata: byFile.get(file), file, siteUrl, root});
       fs.writeFileSync(path.join(staging, 'read', path.posix.basename(file, '.md') + '.html'), page.html);
       manifest[file] = page.url;
+      contentHtmlByFile.set(file, page.contentHtml);
       build.articles[file] = {url: page.url, source_sha256: sha256(markdown), html_sha256: sha256(page.html)};
     }
-    const writeJson = (name, value) => fs.writeFileSync(path.join(staging, name), JSON.stringify(value, null, 2) + '\n');
-    writeJson('articles.json', index.map(metadata => {
+
+    const publishedIndex = index.map(metadata => {
       const published = {...metadata, url: manifest[normalizeSource(metadata.file)]};
       // The catalog is served at the site root, unlike articles in read/.
       // Normalize legacy Pages-prefixed covers for root and custom-prefix hosts.
       if (typeof metadata.cover === 'string') published.cover = fromArticlePage(metadata.cover, siteUrl).replace(/^\.\.\//, '');
+      if (typeof published.cover === 'string' && published.cover && !/^(?:[a-z][a-z\d+.-]*:|\/\/|\/)/i.test(published.cover)) {
+        const decodedCover = decodeRelPath(published.cover.split(/[?#]/)[0]);
+        const tRel = thumbCandidate(decodedCover);
+        const tAbs = path.join(root, tRel);
+        if (fs.existsSync(tAbs) && fs.statSync(tAbs).isFile()) {
+          published.thumb = tRel;
+          const dims = readImageDimensions(tAbs);
+          if (dims) { published.tw = dims.width; published.th = dims.height; }
+        } else {
+          const localCover = resolveLocalFile(root, published.cover);
+          if (localCover) {
+            const dims = readImageDimensions(localCover.abs);
+            if (dims) { published.tw = dims.width; published.th = dims.height; }
+          }
+        }
+      }
       return published;
-    }));
-    writeJson('static-articles.json', manifest);
-    writeJson('article-build.json', build);
+    });
+
+    const articlesJsonText = JSON.stringify(publishedIndex) + '\n';
+    fs.writeFileSync(path.join(staging, 'articles.json'), articlesJsonText);
+    fs.writeFileSync(path.join(staging, 'static-articles.json'), JSON.stringify(manifest) + '\n');
+    fs.writeFileSync(path.join(staging, 'article-build.json'), JSON.stringify(build, null, 2) + '\n');
+
+    const catalogVersion = sha256(articlesJsonText).slice(0, 16);
+    fs.writeFileSync(path.join(staging, 'catalog-version.json'), JSON.stringify({v: catalogVersion, count: publishedIndex.length}) + '\n');
+
+    // Build-time SSR of _site/index.html
+    const shownDate = a => a.published_at || a.date || '';
+    const sortedIndex = publishedIndex
+      .map((a, idx) => ({a, idx}))
+      .sort((x, y) => {
+        const cmp = shownDate(y.a).localeCompare(shownDate(x.a));
+        return cmp !== 0 ? cmp : x.idx - y.idx;
+      })
+      .map(x => x.a);
+    const indexHtml = fs.readFileSync(path.join(staging, 'index.html'), 'utf8');
+    const ssrIndex = renderSsrIndex({indexHtml, sortedIndex, contentHtmlByFile, catalogVersion, siteUrl});
+    fs.writeFileSync(path.join(staging, 'index.html'), ssrIndex);
+
+    // Deterministic Service Worker stamping
+    const swPath = path.join(root, 'sw.js');
+    if (fs.existsSync(swPath) && fs.statSync(swPath).isFile()) {
+      const swTemplate = fs.readFileSync(swPath, 'utf8');
+      const assetList = collectVersionedAssets(root);
+      const buildHash = sha256(articlesJsonText + swTemplate + assetList.join(',')).slice(0, 12);
+      const precache = ['./', './index.html', './manifest.webmanifest', './assets/icon-192.png', ...assetList];
+      const stampedSw = swTemplate
+        .replace(/__HALO_BUILD_HASH__/g, buildHash)
+        .replace(/['"]__HALO_PRECACHE__['"]/g, JSON.stringify(precache));
+      fs.writeFileSync(path.join(staging, 'sw.js'), stampedSw);
+    }
+
     fs.writeFileSync(path.join(staging, OUTPUT_MARKER), MARKER_CONTENT);
     // Recheck immediately before replacing a previously generated build.
     checkOutput(root, output);
@@ -217,4 +572,4 @@ if (require.main === module) {
   } catch (error) { console.error('Static build failed: ' + error.message); process.exitCode = 1; }
 }
 
-module.exports = {buildSite, renderArticle, normalizeSource, articleUrl, fromArticlePage, DEFAULT_SITE_URL, OUTPUT_MARKER};
+module.exports = {buildSite, renderArticle, readImageDimensions, normalizeSource, articleUrl, fromArticlePage, DEFAULT_SITE_URL, OUTPUT_MARKER};
