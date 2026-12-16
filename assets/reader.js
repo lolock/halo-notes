@@ -149,6 +149,37 @@
     alignAfterSettle();
   }
 
+  /* ---------- progressive image fade-in & lookahead ---------- */
+  let imgObserver = null;
+  function enhanceImages(rootEl) {
+    if (!rootEl) return;
+    if (imgObserver) { imgObserver.disconnect(); imgObserver = null; }
+    const imgs = [...rootEl.querySelectorAll('img')];
+    for (const img of imgs) {
+      if (!img.complete) {
+        img.classList.add('img-loading');
+        const reveal = () => img.classList.remove('img-loading');
+        img.addEventListener('load', reveal, {once: true});
+        img.addEventListener('error', reveal, {once: true});
+        setTimeout(reveal, 1500);
+      }
+    }
+    if ('IntersectionObserver' in window) {
+      const lazyImgs = imgs.filter(img => img.getAttribute('loading') === 'lazy');
+      if (lazyImgs.length) {
+        imgObserver = new IntersectionObserver(entries => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            const img = entry.target;
+            img.loading = 'eager';
+            imgObserver.unobserve(img);
+          }
+        }, {rootMargin: '1600px 0px'});
+        for (const img of lazyImgs) imgObserver.observe(img);
+      }
+    }
+  }
+
   /* ---------- legacy Markdown fallback ---------- */
   function articlePath(file) {
     if (!file) throw new Error('缺少文章地址');
@@ -190,6 +221,7 @@
         marked: window.marked, purify: window.DOMPurify, bilingual: window.HaloBilingual
       });
       document.title = (reading.title || '文章阅读') + ' - Halo Notes';
+      enhanceImages(el);
       restorePosition();
     } catch (error) {
       stopAlignment();
@@ -206,6 +238,7 @@
   }
 
   if (el.dataset.rendered === 'true') {
+    enhanceImages(el);
     restorePosition();
   } else {
     load();
