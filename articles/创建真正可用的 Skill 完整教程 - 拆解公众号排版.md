@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HIfdulbbsAA3t2o?format=jpg&name=large)
+![图像](articles/assets/ext-0f8b08eeb1cd/ext-001.jpg)
 
 我每次要把 MD 草稿排版到公众号，手动调样式 30 ～120分钟一篇。这种中频场景，非常适合做一个 Skill 。
 
@@ -45,7 +45,7 @@ wechat-publish-template/
 
 左边是Ring-1T-2.6做的，右边是Claude Opus 4.7做的，效果都非常好。而且Ring xhigh只花了2m17s就完成了，claude花了4m30s。后面有无删减评测视频。
 
-![](https://pbs.twimg.com/amplify_video_thumb/2055856084305469440/img/jJTpkp8E7-bp73Tu.jpg?name=large)
+![](articles/assets/ext-0f8b08eeb1cd/ext-002.jpg)
 
 ## 二、Skill 的通用结构
 
@@ -184,7 +184,7 @@ MD 模式 ：对应 block
 
 两家官方都做了"帮你写 skill 的 skill"。基础逻辑都一样——访谈你 → 帮你生成 SKILL.md + 相关文件夹。
 
-![图像](https://pbs.twimg.com/media/HIffkMObwAA-_NS?format=jpg&name=large)
+![图像](articles/assets/ext-0f8b08eeb1cd/ext-003.jpg)
 
 不管用哪个，**前面那两类测试都要自己跑**。工具能帮你写，没法替你保证质量。
 

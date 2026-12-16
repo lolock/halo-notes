@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJPvoV5bYAAm3dc?format=jpg&name=large)
+![图像](articles/assets/ext-213909aea502/ext-001.jpg)
 
 我们经常花很长时间调 Prompt，只为让 Agent 在项目中的表现更稳定。
 
@@ -19,7 +19,7 @@
 
 > **因为真正的问题，根本不在模型。**
 
-![图像](https://pbs.twimg.com/media/HJPtbJ1bkAAPkqZ?format=jpg&name=large)
+![图像](articles/assets/ext-213909aea502/ext-002.jpg)
 
 Mitchell Hashimoto 管这个叫“打地鼠式循环”：
 
@@ -44,7 +44,7 @@ Anthropic 给过一个最简单的定义：
 
 > 除了模型以外的一切。
 
-![图像](https://pbs.twimg.com/media/HJPtun-aIAAlGn7?format=jpg&name=large)
+![图像](articles/assets/ext-213909aea502/ext-003.jpg)
 
 Phil Schmid 的类比更直观：
 
@@ -56,7 +56,7 @@ Phil Schmid 的类比更直观：
 
 ## 第一，上下文管理。
 
-![图像](https://pbs.twimg.com/media/HJPtzcJbUAAHYu0?format=jpg&name=large)
+![图像](articles/assets/ext-213909aea502/ext-004.jpg)
 
 Agent 每次执行前，能不能拿到对的信息。
 
@@ -68,7 +68,7 @@ Claude Code 的 MCP 搜索能做到 95% 的上下文缩减。
 
 ## 第二，工具层。
 
-![图像](https://pbs.twimg.com/media/HJPt_bpbAAAUHOe?format=jpg&name=large)
+![图像](articles/assets/ext-213909aea502/ext-005.jpg)
 
 Agent 能调什么，怎么调。
 
@@ -82,7 +82,7 @@ OpenAI 用 patch-based 编辑，Anthropic 用字符串替换。
 
 ## 第三，执行循环。
 
-![图像](https://pbs.twimg.com/media/HJPuDolaEAAnWxR?format=jpg&name=large)
+![图像](articles/assets/ext-213909aea502/ext-006.jpg)
 
 读上下文，定计划，调工具，观察结果。
 
@@ -94,7 +94,7 @@ Cursor 发现，GPT-5-Codex 的推理 trace 如果被意外丢弃，性能会直
 
 ## 第四，错误恢复。
 
-![图像](https://pbs.twimg.com/media/HJPuKSfaAAA1R2Z?format=jpg&name=large)
+![图像](articles/assets/ext-213909aea502/ext-007.jpg)
 
 工具调用失败之后怎么办？
 
@@ -108,7 +108,7 @@ Cursor 把工具错误分成五类：
 
 ## 第五，上下文防腐。
 
-![图像](https://pbs.twimg.com/media/HJPuPjYbwAA05WK?format=jpg&name=large)
+![图像](articles/assets/ext-213909aea502/ext-008.jpg)
 
 Agent 每犯一次错，每次调用失败，错误信息都会留在上下文窗口里。
 
@@ -120,7 +120,7 @@ Cursor 管这叫 context rot。
 
 ## 第六，检查点。
 
-![图像](https://pbs.twimg.com/media/HJPuUj1bgAA5MUD?format=jpg&name=large)
+![图像](articles/assets/ext-213909aea502/ext-009.jpg)
 
 Agent 执行到一半断了怎么办？
 

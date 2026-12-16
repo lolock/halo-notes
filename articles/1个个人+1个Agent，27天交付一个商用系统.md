@@ -33,7 +33,7 @@ Peter的提交分类分布是：fix 31%、docs 14%、feat 10%、chore 9%。fix�
 
 但当我把自己AgentWay的commit按阶段拆开看，发现了一模一样的规律，只是更极端：
 
-![图像](https://pbs.twimg.com/media/HCPiQVpbEAQ7gAS?format=png&name=large)
+![图像](articles/assets/ext-47887b027e7f/ext-001.png)
 
 原型期Agent几乎不犯错，你描述页面结构它就能给出可运行的骨架——79%都是feat，日均59次，两天搭完设计系统和17个页面模板。但到了商业化期，彻底反转：feat只剩30%，fix飙到42%，日均降到23次。
 

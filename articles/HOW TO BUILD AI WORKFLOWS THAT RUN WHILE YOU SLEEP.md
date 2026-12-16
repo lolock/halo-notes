@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJ9Day8WkAAOmCQ?format=jpg&name=large)
+![图像](articles/assets/ext-54c3ad8b9b12/ext-001.jpg)
 
 ## 五种值得投入的工作流程 / Five workflow types worth your time
 

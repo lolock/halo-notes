@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJOuBwfWgAA1Rov?format=jpg&name=large)
+![图像](articles/assets/ext-8b04571484ba/ext-001.jpg)
 
 ## Claude Code Skill 工程设计指南
 
@@ -23,7 +23,7 @@ Skill 不是一段提示词。Skill 是一个**有状态、有流程、有知识
 
 ## 一、Skill 工程的完整生命周期
 
-![图像](https://pbs.twimg.com/media/HJOyrEQWwAE9bNk?format=jpg&name=large)
+![图像](articles/assets/ext-8b04571484ba/ext-002.jpg)
 
 ## 二、准备阶段：动手前的四件事
 
@@ -31,7 +31,7 @@ Skill 不是一段提示词。Skill 是一个**有状态、有流程、有知识
 
 不是所有知识都能做成 Skill。判断标准：
 
-![图像](https://pbs.twimg.com/media/HJOoQw0WgAAsGBL?format=png&name=large)
+![图像](articles/assets/ext-8b04571484ba/ext-003.png)
 
 **本例**：获客型文案白皮书（6万字，13章）覆盖了定义、框架、模板、自查、选题、审核。每个环节都有可操作的步骤，不是泛泛的"要建立高位框架"
 
@@ -39,7 +39,7 @@ Skill 不是一段提示词。Skill 是一个**有状态、有流程、有知识
 
 把散落的文档按功能分类，这一步决定了 skill 的文件结构：
 
-![图像](https://pbs.twimg.com/media/HJLUsqhWQAAakQm?format=png&name=large)
+![图像](articles/assets/ext-8b04571484ba/ext-004.png)
 
 **原则**：不是把所有东西塞进去。每份参考素材要回答一个问题——"这份材料补了核心方法论的哪个缺口？"
 
@@ -66,7 +66,7 @@ Skill 不是一段提示词。Skill 是一个**有状态、有流程、有知识
 
 一个 Skill 不能解决所有问题。在动手前明确：
 
-![图像](https://pbs.twimg.com/media/HJOokWyWIAAIv9d?format=png&name=large)
+![图像](articles/assets/ext-8b04571484ba/ext-005.png)
 
 ## 三、设计阶段：四个架构决策
 
@@ -82,7 +82,7 @@ Skill 不是一段提示词。Skill 是一个**有状态、有流程、有知识
 
 三个选项：
 
-![图像](https://pbs.twimg.com/media/HJOotM8XQAA9w5f?format=png&name=large)
+![图像](articles/assets/ext-8b04571484ba/ext-006.png)
 
 **本例选择**：Vault 内 Markdown 文件（✍️ 写作系统/抖音/03-获客知识库/）。拆成 7 个独立文件（定位/产品/客户/公敌/经历/购买理由/词根），每个文件一个模块，方便单独更新。
 
@@ -216,7 +216,7 @@ GStack 的核心洞见：**Skill 不是流程节点，是专业角色。** /offi
 
 对照本 Skill 的优化：
 
-![图像](https://pbs.twimg.com/media/HJOpeQ4XMAAC9vz?format=png&name=large)
+![图像](articles/assets/ext-8b04571484ba/ext-007.png)
 
 哲学2：多种显式工作模式
 
@@ -224,7 +224,7 @@ GStack 的一个 Skill 支持多种模式（如 CEO 视角分了 4 种扩围模�
 
 本 Skill 优化后定义了 4 种显式模式：
 
-![图像](https://pbs.twimg.com/media/HJOph3TWcAAeE8z?format=png&name=large)
+![图像](articles/assets/ext-8b04571484ba/ext-008.png)
 
 **哲学3：验证证据，不接受 AI "自称完成了"**
 
@@ -250,7 +250,7 @@ GStack 的每个流程节点都保留人的最终决策权。本 Skill 的对齐
 
 ## 八、Skill 设计的常见错误（仅个人观点）
 
-![图像](https://pbs.twimg.com/media/HJOpvMvXoAAyHBy?format=png&name=large)
+![图像](articles/assets/ext-8b04571484ba/ext-009.png)
 
 ## 九、完整的准备清单
 

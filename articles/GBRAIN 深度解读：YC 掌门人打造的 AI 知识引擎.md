@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJIrLeJaUAAlGGv?format=jpg&name=large)
+![图像](articles/assets/ext-a31cc7b35b49/ext-001.jpg)
 
 ## 这个项目是什么
 

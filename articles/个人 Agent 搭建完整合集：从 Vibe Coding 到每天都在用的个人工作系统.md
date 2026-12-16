@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJ0OF0MXEAAdBb9?format=jpg&name=large)
+![图像](articles/assets/ext-018ecbf5b49b/ext-001.jpg)
 
 **写在前面：这是一篇个人 Agent 搭建 和 Vibe Coding 方法的合集。**
 

@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HKcH3dbXIAA9Te1?format=jpg&name=large)
+![图像](articles/assets/ext-c6becb63dc49/ext-001.jpg)
 
 上周三下午，我在Claude Code里花了20分钟，把一个老项目的重构方案敲定了：后端统一用FastAPI，文档风格口语化，变量命名用下划线。Claude记得很清楚，配合得很顺。第二天早上切到Codex继续写，它上来就给我生成了camelCase的变量名，没有用下划线。
 
@@ -31,7 +31,7 @@
 
 这是一个让所有能跑shell的Agent共享长期记忆的命令行工具。
 
-![图像](https://pbs.twimg.com/media/HKcIUpbWsAAoK1B?format=jpg&name=large)
+![图像](articles/assets/ext-c6becb63dc49/ext-002.jpg)
 
 它跟其他CLI不一样的地方在于：它既能为人所用，亦能为Agent服务，旨在成为人与Agent、Agent与Agent、人与人之间无缝沟通的纽带。
 
@@ -77,7 +77,7 @@ memos chat "你知道我的文档偏好吗？"
 
 给每个Agent培养了**事前翻笔记、事后写日报**的习惯。
 
-![图像](https://pbs.twimg.com/media/HKcI-FiXEAA-tPZ?format=jpg&name=large)
+![图像](articles/assets/ext-c6becb63dc49/ext-003.jpg)
 
 配完之后我没立刻信，专门测了一周:
 
@@ -95,7 +95,7 @@ memos chat "你知道我的文档偏好吗？"
 
 附件上我自用的调试技巧，记得收藏：
 
-![图像](https://pbs.twimg.com/media/HKcJJ-uWcAAfcrJ?format=jpg&name=large)
+![图像](articles/assets/ext-c6becb63dc49/ext-004.jpg)
 
 亲测当agent的记忆出问题时，用 CLI 排查比在agent里猜高效得多。
 

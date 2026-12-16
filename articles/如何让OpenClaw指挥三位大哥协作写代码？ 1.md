@@ -5,7 +5,7 @@
 - X Article：无
 
 ---
-![cover_image](https://mmbiz.qpic.cn/sz_mmbiz_jpg/q6aOmBZKAbNBTI8C8hr4xddwTcur2oNbfQ8ib8rrJzP2LDiaetqO6KIqHfDDbY1Hayhm1mNg0lg6o7gnzEMTgNLHd4xV60CXAE5PiaeQAMNkog/0?wx_fmt=jpeg)
+![cover_image](articles/assets/ext-4d41d1177441/ext-001.jpg)
 
 原创 刘小排 [刘小排r](https://mp.weixin.qq.com/s/) *2026年3月2日 18:54*
 
@@ -40,7 +40,7 @@
 
 我的答案很简单： **你怎么安排人类员工干活，你就怎么安排小龙虾干活**
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/q6aOmBZKAbMxv5e8zIw1pldhPcg0y6Np4vgyWfGrq0icdzibV465NmmoVDVpCsPEF8oEWujgweqfrp9DMv4juwR6NZXvWL7I7PdSiadcVYGVic8/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=0)
+![图片](articles/assets/ext-4d41d1177441/ext-002.webp)
 
 **2.使用tmux**
 
@@ -77,7 +77,7 @@ tmux这个工具，程序员都很熟悉。如果你没有技术背景，可以�
 
 准备好之后，大概可以得到这样的效果。 （我把项目和任务简单打码保护一下）
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/q6aOmBZKAbOkibJ0MXILfHh1LfTUtMsQSeeXlFy4mYpibUmM51IyT2rIbAulm8EXX50Ma0icywIvIX6mdccCE078HUuGqkgVqMKAn21eJNn3Uw/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=1)
+![图片](articles/assets/ext-4d41d1177441/ext-003.webp)
 
 ## 后续启用
 
@@ -91,7 +91,7 @@ tmux这个工具，程序员都很熟悉。如果你没有技术背景，可以�
 
 就可以了。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/q6aOmBZKAbMiaMO52AK6J3dBWhpOj0Sn9cb9Q1jKdROvCQN05byZTmpWBVFICE0slNqsibWCzTialTYschCgYQ8FVhibz2kmmibQkDUcHu34F81A/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=2)
+![图片](articles/assets/ext-4d41d1177441/ext-004.webp)
 
 ## 举一反三
 
@@ -111,7 +111,7 @@ tmux这个工具，程序员都很熟悉。如果你没有技术背景，可以�
 
 这是小龙虾告诉我的。
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/q6aOmBZKAbPVrdUbcNliadnOHfy36j7fUTF0z4hicL645rjlUqYhH4dY4X8VjUpBZlzBeGq4tMUTLVnWLn0ZSvqk17H32pR0b88oalenEgRFY/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=3)
+![图片](articles/assets/ext-4d41d1177441/ext-005.webp)
 
 我立即命令它：“用tmux用Codex CLI最强模型搞定”
 
@@ -119,7 +119,7 @@ tmux这个工具，程序员都很熟悉。如果你没有技术背景，可以�
 
 可以看出：正如上文所说，小龙虾喊Codex CLI干活了，并且持续总结Codex干活的进度
 
-| ![图片](https://mmbiz.qpic.cn/mmbiz_jpg/q6aOmBZKAbNnsYyjWkO9lUibL3XA5hORAGwk6rZEOOibIwalVvCXKECDaz3BA99ia9KT8FVh0kKZtkmcomyrVYia5H7Mvqc9FXzPwOolJxygeUg/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=4) | ![图片](https://mmbiz.qpic.cn/sz_mmbiz_jpg/q6aOmBZKAbMx9rnOKj3mXZHrExcymsiaMeib8a2vicoYxDQ3FSSGowpa6zibTMTQVsMiaeHLCCcJnOH3icSrRxxyhweiavH1qAgWCUMYHPSpYCIcX8/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=5) |
+| ![图片](articles/assets/ext-4d41d1177441/ext-006.webp) | ![图片](articles/assets/ext-4d41d1177441/ext-007.webp) |
 | --- | --- |
 
 然后，我们来到了小龙虾审核代码、小龙虾和Codex CLI讨论直到达成一致的环节。
@@ -129,11 +129,11 @@ tmux这个工具，程序员都很熟悉。如果你没有技术背景，可以�
 - 小龙虾(Opus 4.6)提出了两个观点
 - 第一个观点，Codex CLI采纳，立即开干
 - 第二个观点，Codex CLI不采纳，并且Codex CLI说服了小龙虾，两者达成了一致！
-![图片](https://mmbiz.qpic.cn/sz_mmbiz_jpg/q6aOmBZKAbNmpuXPpSNkeJjkMnXIQibNiagWP88AyZ4yaL5s9uRuqia0O1TuunLcmyDib7JBLzShTmYfApXFbmGmobzNHS8QSFDSxEDLdHgGwzY/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=6)
+![图片](articles/assets/ext-4d41d1177441/ext-008.webp)
 
 就这样，增加了一个新功能，上线了。
 
-| ![图片](https://mmbiz.qpic.cn/sz_mmbiz_jpg/q6aOmBZKAbPBe48H95bzJ3O3I93wsGibqepzuktUmI9N26QqDP5DibolpwlewfjPQ84Lu64vIhiao6mNutCZoPl88waUlmAb3Ify0DY8Jf4xIA/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=7) | ![图片](https://mmbiz.qpic.cn/sz_mmbiz_jpg/q6aOmBZKAbOjKky5ZlRhMMb06pdC6lmbWK8YTXvmzT1b5Rmp8m5ia1icYibYTraWAbq7UILlZ2RkH4UEgw57wr4not2JyezqdOiaIpjPyKrI4yY/640?wx_fmt=jpeg&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=8) |
+| ![图片](articles/assets/ext-4d41d1177441/ext-009.webp) | ![图片](articles/assets/ext-4d41d1177441/ext-010.webp) |
 | --- | --- |
 
 ---

@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJFsJNLbkAAuNuw?format=jpg&name=large)
+![图像](articles/assets/ext-01756d418c21/ext-001.jpg)
 
 Antonio Gullí 是 Google 的工程总监。他写了本 453 页的书，把 AI Agent 开发拆成了 21 种设计模式。
 
@@ -31,7 +31,7 @@ Antonio Gullí 是 Google 的工程总监。他写了本 453 页的书，把 AI 
 
 看完这四个等级，我突然明白为什么很多人说"我的 Agent 不好用"。模型没问题，问题是你在把它当聊天机器人用，它可能连 Level 1 都没到。
 
-![图像](https://pbs.twimg.com/media/HJFvrmWasAAukQa?format=jpg&name=large)
+![图像](articles/assets/ext-01756d418c21/ext-002.jpg)
 
 ## Context Engineering：书里最被低估的概念
 
@@ -49,7 +49,7 @@ Antonio Gullí 是 Google 的工程总监。他写了本 453 页的书，把 AI 
 
 我读到这里的时候想起之前写那篇"AI 智能体不是魔法"，里面有一条经验是"你的智能体需要规则，而且是很多规则"。现在回头看，那些规则本质上就是 Context Engineering 的手工版，书里把它系统化了。
 
-![图像](https://pbs.twimg.com/media/HJFxJJ-awAAA6G0?format=jpg&name=large)
+![图像](articles/assets/ext-01756d418c21/ext-003.jpg)
 
 ## Reflection：两个 Agent 真的比一个好
 
@@ -63,7 +63,7 @@ Reflection 的核心很简单：Agent 干完活后自己审一遍，发现问题
 
 用途远不止写代码。写文章、做计划、总结文档、解决逻辑题，Producer-Critic 模型全都能套。书里列了七种应用场景，核心逻辑一样：先产出，后审查，再修正。
 
-![图像](https://pbs.twimg.com/media/HJFxDFRaUAAfmRL?format=jpg&name=large)
+![图像](articles/assets/ext-01756d418c21/ext-004.jpg)
 
 ## Multi-Agent 不是越复杂越好
 
@@ -79,7 +79,7 @@ Multi-Agent Collaboration 这章我最喜欢的是那六种通信拓扑图。很
 
 我的体会是，很多人搭 Multi-Agent 的时候花了 80% 的时间在通信协议上，忘了问一个更基本的问题：**这个任务真的需要多个 Agent 吗？** 书里写得很清楚，Level 2 的单 Agent + Reflection 往往已经够用了。Level 3 是给那些单 Agent 确实搞不定的场景准备的。
 
-![图像](https://pbs.twimg.com/media/HJFwZ9rawAAZjsZ?format=jpg&name=large)
+![图像](articles/assets/ext-01756d418c21/ext-005.jpg)
 
 ## Memory 三层模型，我之前隐约感觉到了但没命名
 
@@ -95,7 +95,7 @@ Memory 这章我最有共鸣，因为我写 Obsidian + Claude 那两篇文章的
 
 我之前写 Clawdbot 那篇文章里提到"状态文件"和"工作区文档"，本质上就是在手搓 State 层和 Memory 层，书里把这件事框架化了。
 
-![图像](https://pbs.twimg.com/media/HJFx4NWbwAA4214?format=jpg&name=large)
+![图像](articles/assets/ext-01756d418c21/ext-006.jpg)
 
 ## 五种假设，第五个最离谱
 
@@ -109,7 +109,7 @@ Memory 这章我最有共鸣，因为我写 Obsidian + Claude 那两篇文章的
 
 这让我想起 Karpathy 的 AutoResearch：写一个 program.md，定义目标、指标、边界，按"启动"。人类在循环外面。但这本书推得更远：连 Agent 团队怎么组建、怎么重组，都交给系统自己决定。人类只声明"要什么"。
 
-![图像](https://pbs.twimg.com/media/HJFwzoYbcAAulEY?format=jpg&name=large)
+![图像](articles/assets/ext-01756d418c21/ext-007.jpg)
 
 ## 三件可以马上做的事
 

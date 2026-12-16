@@ -6,7 +6,7 @@
 
 ---
 
-![ ](https://pbs.twimg.com/media/HCPJAI6XoAEzgrK.jpg)
+![ ](articles/assets/ext-52fd822a7263/ext-001.jpg)
 
 ## Cowork 究竟是什么 / What Cowork Actually Is
 

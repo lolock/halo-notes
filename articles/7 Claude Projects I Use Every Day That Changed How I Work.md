@@ -6,7 +6,7 @@
 
 ---
 
-![图像](https://pbs.twimg.com/media/HJvrNqpW0AAOPu7?format=jpg&name=large)
+![图像](articles/assets/ext-686f761fdefc/ext-001.jpg)
 
 ## 克劳德项目为何重要 / Why Claude Projects Matter
 
@@ -68,7 +68,7 @@ Here are the 7 I actually use, in order of daily impact.
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HJvsrhFWcAAV0JC?format=jpg&name=large)
+![图像](articles/assets/ext-686f761fdefc/ext-002.jpg)
 
 ## 早间简报代理 / Morning Brief Agent
 
@@ -84,7 +84,7 @@ First thing I open every day. Replaces 45 minutes of manual scanning ⏱ Used da
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HJvt-kDX0AARwPs?format=jpg&name=large)
+![图像](articles/assets/ext-686f761fdefc/ext-003.jpg)
 
 ## 内容引擎 / Content Engine
 
@@ -151,7 +151,7 @@ When I come back to a topic months later, I don't start from scratch - I pick up
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HJvzaRiXsAERtls?format=jpg&name=large)
+![图像](articles/assets/ext-686f761fdefc/ext-004.jpg)
 
 ## 4. 第二大脑 / 4. Second Brain
 
@@ -177,7 +177,7 @@ Every week I dump my notes, highlights, and ideas into a running text file and r
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HJv0EMXXwAA9ym_?format=jpg&name=large)
+![图像](articles/assets/ext-686f761fdefc/ext-005.jpg)
 
 ```python
 SYSTEM PROMPT — SECOND BRAIN
@@ -218,7 +218,7 @@ Clears my email backlog in under 10 minutes. ⏱ Used daily I paste my inbox int
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HJv0Z-kXoAAHG_f?format=jpg&name=large)
+![图像](articles/assets/ext-686f761fdefc/ext-006.jpg)
 
 ```python
 SYSTEM PROMPT — INBOX ZERO MACHINE
@@ -266,7 +266,7 @@ I uploaded my tech stack, naming conventions, and a README for the main project 
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HJv1FLVXQAE2jOH?format=jpg&name=large)
+![图像](articles/assets/ext-686f761fdefc/ext-007.jpg)
 
 ## 7. 个人策略师 / 7. Personal Strategist
 
@@ -292,7 +292,7 @@ What makes it different from asking Claude in a regular chat: it knows my **goal
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HJv1lH5XoAAxTR0?format=jpg&name=large)
+![图像](articles/assets/ext-686f761fdefc/ext-008.jpg)
 
 ```python
 SYSTEM PROMPT — PERSONAL STRATEGIST

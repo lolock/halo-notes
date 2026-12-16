@@ -8,7 +8,7 @@
 
 <http://x.com/i/article/2028541932406976513>
 
-![](https://pbs.twimg.com/media/HCc2NRFb0AEUTsL.jpg)
+![](articles/assets/ext-8b768a8f5649/ext-001.jpg)
 
 ## 引言 / Introduction
 

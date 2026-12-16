@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HI-DnOGaIAAmyrV?format=jpg&name=large)
+![图像](articles/assets/ext-5cd0cc781f6e/ext-001.jpg)
 
 Markdown正从“人类友好的写作语法”演变为“AI最优的序列化协议”，而HTML则重新成为人类消费复杂信息的默认UI层。
 

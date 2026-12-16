@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HLaPLHnaUAAwvqC?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-001.jpg)
 
 > 做了一年 Agent 基础设施，踩了无数坑，我终于想明白了一件事：好的 Agent 架构不是把所有功能塞进一个进程，而是让每一层都能独立演化。
 
@@ -23,7 +23,7 @@ OpenClaw 支持多端接入、记忆系统、技能市场（ClawHub）、多 Age
 
 我决定做一个更好的 Agent 框架：FastClaw，面向云原生多租户场景设计，更快、更轻量、更好用。
 
-![图像](https://pbs.twimg.com/media/HLaMJD0aUAAy9EY?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-002.jpg)
 
 这篇文章记录了我对 OpenClaw 架构的理解，以及我对 FastClaw 架构设计的经验总结。
 
@@ -86,7 +86,7 @@ OpenClaw 支持同时运行多个 Agent，每个 Agent 有不同的专长：
 
 OpenClaw 采用的是 Node.js 单体架构，核心组件包括：
 
-![图像](https://pbs.twimg.com/media/HLaMTqgbEAAe96z?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-003.jpg)
 
 **配置方式**：一个 `~/.openclaw/openclaw.json` 文件管所有——LLM Provider、Channel Token、Plugin 配置、Skill 列表、默认参数……全在一个 JSON 里。
 
@@ -194,7 +194,7 @@ system (全局默认)
 - 某个 Agent 需要特定模型，再覆盖一层
 - **互不干扰，天然多租户**
 
-![图像](https://pbs.twimg.com/media/HLaMvg9boAAsKU7?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-004.jpg)
 
 ### 3. 会话隔离
 
@@ -202,7 +202,7 @@ system (全局默认)
 
 `X-Fastclaw-End-User` Header 让 SaaS 层可以透传终端用户身份，FastClaw 自动为每个 `(api_key, external_id)` 对创建隔离的内部用户。**零代码改造，接入即多租户。**
 
-![图像](https://pbs.twimg.com/media/HLaM3SGacAA_Lpw?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-005.jpg)
 
 ### 4. 高并发
 
@@ -237,7 +237,7 @@ make release-local
 
 对比 OpenClaw（Node.js）和 FastClaw（Go）的 idle 内存占用：
 
-![图像](https://pbs.twimg.com/media/HLaNF_3bwAE-Nff?format=png&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-006.png)
 
 Go 编译为原生机器码，没有 GC 停顿，没有 JIT 预热。**同样的硬件，能扛 10 倍流量。**
 
@@ -261,13 +261,13 @@ FastClaw 对外部工具（Web Search、Image Gen、TTS 等）设计了统一的
 
 比如 Web Search 配置了 Tavily 为主、SerpAPI 为备，Tavily 限流了自动切 SerpAPI，用户无感知。
 
-![图像](https://pbs.twimg.com/media/HLaNNBsaYAAtxn4?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-007.jpg)
 
 ## 五、FastClaw 的架构设计
 
 ### 整体架构
 
-![图像](https://pbs.twimg.com/media/HLaNTx0bAAAlRIT?format=png&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-008.png)
 
 ### 1. 存算分离
 
@@ -342,11 +342,11 @@ curl -fsSL https://raw.githubusercontent.com/fastclaw-ai/fastclaw/main/install.s
 
 可视化配置 FastClaw，替代 `OpenClaw`、`Hermes Agent` 日常使用。
 
-![图像](https://pbs.twimg.com/media/HLab73ebsAAVg2s?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-009.jpg)
 
 可接入常用的 IM 软件：
 
-![图像](https://pbs.twimg.com/media/HLab5MHasAAqdmZ?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-010.jpg)
 
 适合：个人用的 AI 助手、Telegram Bot、Discord Bot、飞书机器人、微信 ClawBot。
 
@@ -354,11 +354,11 @@ curl -fsSL https://raw.githubusercontent.com/fastclaw-ai/fastclaw/main/install.s
 
 你可以在 `cloud.fastclaw.ai` 云平台创建自己的 Agent
 
-![图像](https://pbs.twimg.com/media/HLab271aMAA021t?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-011.jpg)
 
 自定义 Agent 的 SOUL、技能、模型。
 
-![图像](https://pbs.twimg.com/media/HLab04ObMAA5qLA?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-012.jpg)
 
 适合：Skills 创作者、提示词工程师，创建个性化 Agent，自用或分享给朋友使用。
 
@@ -366,11 +366,11 @@ curl -fsSL https://raw.githubusercontent.com/fastclaw-ai/fastclaw/main/install.s
 
 你可以把 FastClaw 作为 Agent Runtime，导出 API 给其他 Agent 产品使用。
 
-![图像](https://pbs.twimg.com/media/HLabyxpaMAArYLq?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-013.jpg)
 
 比如 `weclaw.im` 就是把 FastClaw 作为 Backend 的一个 Agent 应用，只做前端交互，一小时上线。
 
-![图像](https://pbs.twimg.com/media/HLaLQyVbcAAbjuG?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-014.jpg)
 
 适合：想快速开发 Agent 产品的开发者，无需实现 Agent Loop、Sandbox 等运行时逻辑。
 
@@ -378,7 +378,7 @@ curl -fsSL https://raw.githubusercontent.com/fastclaw-ai/fastclaw/main/install.s
 
 可以把 FastClaw 作为团队版的 OpenClaw，搭建 Agent 协作平台。团队共享知识库、Skills。
 
-![图像](https://pbs.twimg.com/media/HLabtq-a4AAY01m?format=jpg&name=large)
+![图像](articles/assets/ext-90e9afe41ef7/ext-015.jpg)
 
 适合：需要私有化部署 Agent 平台的企业。只需一台内网服务器，快速部署，无限多开 Agent。
 

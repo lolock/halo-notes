@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HKAwpA7b0AEHj6k?format=jpg&name=large)
+![图像](articles/assets/ext-91d3936e4fe8/ext-001.jpg)
 
 你每天在重复做的事——写文章、审查代码、分析数据、生成报告，其实都可以变成一句话搞定。
 
@@ -80,7 +80,7 @@ Claude Code 会帮你生成 SKILL.md，放到正确的目录。下次输入 /wee
 
 ## 什么样的任务适合做成 Skill？
 
-![图像](https://pbs.twimg.com/media/HKAwW_ga4AAEb3X?format=png&name=large)
+![图像](articles/assets/ext-91d3936e4fe8/ext-002.png)
 
 **不要做成 Skill 的：** 一次性任务、每次流程都不一样的任务、需要大量人工判断的任务。
 

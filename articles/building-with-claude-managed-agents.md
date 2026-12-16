@@ -48,7 +48,7 @@ With the API, turning Claude into an agent meant building your own loop: ask the
 
 <!-- /bilingual:section -->
 
-![01 Messages API](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a298c28f950480f89a8dfcf_01%20_%20Messages%20API.png)
+![01 Messages API](articles/assets/ext-c95271ace8d5/ext-001.png)
 
 <!-- bilingual:section -->
 
@@ -88,7 +88,7 @@ With the Agent SDK, many elements of the aforementioned production infrastructur
 
 <!-- /bilingual:section -->
 
-![02 Claude Agent SDK](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a298c53aaeeee508f2b3166_02%20_%20Claude%20Agent%20SDK.png)
+![02 Claude Agent SDK](articles/assets/ext-c95271ace8d5/ext-002.png)
 
 <!-- bilingual:section -->
 
@@ -110,7 +110,7 @@ Managed Agents solves these problems by decoupling the brain from the hands. The
 
 <!-- /bilingual:section -->
 
-![03 Claude Managed Agents](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a298c97d4a887f2666a50b6_03%20_%20Claude%20Managed%20Agents.png)
+![03 Claude Managed Agents](articles/assets/ext-c95271ace8d5/ext-003.png)
 
 ## 何时以及为何使用 Claude Managed Agents / When and why to use Claude Managed Agents
 
@@ -138,7 +138,7 @@ To enable developers to configure the context and tools necessary to build effec
 
 <!-- /bilingual:section -->
 
-![04 Agents, environments, sessions](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a29a18bb07e245f8389acb9_04%20_%20Agents_%20environments_%20sessions%20(2).png)
+![04 Agents, environments, sessions](articles/assets/ext-c95271ace8d5/ext-010.png)
 
 ## 在 Managed Agents 上为生产环境和规模化而构建 / Building for production and scale on Managed Agents
 
@@ -162,7 +162,7 @@ Below, we share the most common reasons to build on a managed service like Claud
 
 <!-- /bilingual:section -->
 
-![05 Managed Agents runtime](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a29a19cebb4eb7adac0a8ec_05%20_%20Managed%20Agents%20runtime%20(1).png)
+![05 Managed Agents runtime](articles/assets/ext-c95271ace8d5/ext-011.png)
 
 ## 代理式交互界面的演进：基于 Claude Managed Agents 构建 / The evolution of agentic surfaces: building with Claude Managed Agents
 
@@ -208,7 +208,7 @@ Below, we share the most common reasons to build on a managed service like Claud
 
 <!-- /bilingual:section -->
 
-![06 Managed Agents diagram](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a298e427c7a804ea4295163_image7.png)
+![06 Managed Agents diagram](articles/assets/ext-c95271ace8d5/ext-006.png)
 
 <!-- bilingual:section -->
 
@@ -266,9 +266,9 @@ We built Managed Agents to make it as easy as possible to spin up agents through
 
 <!-- /bilingual:section -->
 
-![05 Console quickstart](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a298e9b866a4402a3c9bb5d_image5.png)
+![05 Console quickstart](articles/assets/ext-c95271ace8d5/ext-007.png)
 
-![09 Console agent](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a298ebdff6d26839e052c63_image9.png)
+![09 Console agent](articles/assets/ext-c95271ace8d5/ext-008.png)
 
 <!-- bilingual:section -->
 
@@ -282,7 +282,7 @@ In Claude Code, the /claude-api skill is provided by default and provides Claude
 
 <!-- /bilingual:section -->
 
-![06 Claude Code skill](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a298ef3765ce453971174cd_image6.png)
+![06 Claude Code skill](articles/assets/ext-c95271ace8d5/ext-009.png)
 
 ## 构建托管 Agent 的未来 / The future of building managed agents
 

@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HIkI3YRbIAAy7me?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-001.jpg)
 
 Claude Code 团队的工程师 Thariq 最近发了一篇《The Unreasonable Effectiveness of HTML》，核心观点一句话：我们内部已经不写 Markdown 了，反正不是人在写，agent 输出 HTML 和输出 Markdown 成本一样，但 HTML 的表达上限高得多。反对派说 HTML 门槛太高是倒退，但 Thariq 反问了一句——你还在亲手编辑这些文件吗？
 
@@ -17,7 +17,7 @@ html-anything 就是第一个把这个想法做成产品的项目。
 
 html-anything 是一个本地跑的 Web 应用，让你电脑上已经装好的 coding agent（Claude Code / Cursor / Codex / Gemini CLI / Copilot / OpenCode / Qwen / Aider，八个都支持）直接生成可发布的 HTML 页面。不需要新的 API key，复用你已经登录的 CLI session.
 
-![图像](https://pbs.twimg.com/media/HIkELEAbsAAP-pZ?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-002.jpg)
 
 它踩的是 Thariq 那篇文章戳中的那条缝：你已经有强力的 coding agent，已经在为它付费，但产出一直停留在代码和纯文本。这个项目给 agent 装上了设计能力，让产出从“能看的文本”变成“能发的页面”。
 
@@ -25,7 +25,7 @@ html-anything 是一个本地跑的 Web 应用，让你电脑上已经装好的 
 
 agent 直接写 HTML 有一个显而易见的问题：它不知道好看长什么样。你让 Claude Code 随手写一个 HTML 页面，大概率是默认字体、白底黑字、间距混乱。
 
-![图像](https://pbs.twimg.com/media/HIkEORmaUAAsmlk?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-003.jpg)
 
 html-anything 的做法不是训练一个设计模型，而是给 agent 加了一层设计规范。项目里有 75 个 skill 模板，每个模板是一份 [SKILL.md](http://skill.md/) 文件，遵循 Claude Code 的 skill 协议，写死了一组约束：
 
@@ -38,7 +38,7 @@ html-anything 的做法不是训练一个设计模型，而是给 agent 加了�
 
 75 个模板覆盖 9 种输出面：
 
-![图像](https://pbs.twimg.com/media/HIkESVqaoAAJl1W?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-004.jpg)
 
 ## 一键导出：微信公众号 / X / 知乎 / PNG
 
@@ -55,7 +55,7 @@ html-anything 的导出层做了同样的事：
 
 **不内置 AI 模型**。它不是一个 AI 产品，是一个 agent 的前端壳。智能部分完全交给你本地的 coding agent，它只负责：检测可用 agent → 拼 prompt → spawn 进程 → 解析 stdout → SSE 推给浏览器。
 
-![图像](https://pbs.twimg.com/media/HIkEXIXb0AAaoG6?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-005.jpg)
 
 **Skill 是文件夹，不是插件**。想加模板，复制一个现有 skill 文件夹，改 [SKILL.md](http://skill.md/) 的 frontmatter，重启 pnpm dev，picker 自动识别。社区贡献门槛很低。
 
@@ -87,45 +87,45 @@ pnpm dev
 
 2.配置 code
 
-![图像](https://pbs.twimg.com/media/HIkEjp6aEAAYMk5?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-006.jpg)
 
 3.新建任务选择喜欢的模板
 
-![图像](https://pbs.twimg.com/media/HIkEms3bAAAQV6Z?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-007.jpg)
 
 4.粘贴 Milvus3.0文档并开始生成
 
-![图像](https://pbs.twimg.com/media/HIkEp_1bQAAJSql?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-008.jpg)
 
 5.查看效果
 
 生成完毕，agent 输出了一份完整的 Milvus 3.0-beta Release Notes 页面，深色主题，左侧目录导航 + 右侧内容区，11 个功能逐一展开。以下是几个关键截面：
 
-![图像](https://pbs.twimg.com/media/HIkEuG-agAEwz5Y?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-009.jpg)
 
 **首屏 Hero 区**
 
 深蓝黑背景 + 亮蓝强调色，标题、版本号、发布日期、12 项关键特性一目了然。同样的内容在 Markdown 里就是一行 ## v3.0-beta 加一段纯文本，视觉层次完全不在一个量级。
 
-![图像](https://pbs.twimg.com/media/HIkEw3lakAA4Ief?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-010.jpg)
 
 **概述区**
 
 agent 自动把 release notes 里的核心定位提炼成了引用块——Milvus 3.0 是 Zilliz Lakebase 的核心内核，底部三个统计卡片（11 Key Features / 2 SDK Releases / V3 Storage Engine）做了数字突出。左侧导航栏列出了全部 11 个功能的锚点，点击直达。
 
-![图像](https://pbs.twimg.com/media/HIkEz1hbQAAolld?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-011.jpg)
 
 **External Collection 功能卡**
 
 agent 把原始文档里的两段技术描述重新组织成了痛点 → 方案 → 优势的结构，底部拆出了“解决痛点”和“核心优势”两个标签卡，比 Markdown 里的平铺直叙更容易扫读。
 
-![图像](https://pbs.twimg.com/media/HIkE2xfbkAAHsHb?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-012.jpg)
 
 **Snapshot 和 Order By 两个功能卡**
 
 Snapshot 卡片用三个指标格（存储开销 ≈0 / 隔离方式 MVCC / 写入影响 无阻塞）把关键数字拎了出来；Order By 卡片直接内嵌了 Python 代码示例，多字段排序的用法一看就懂。这种“指标 + 代码”的混排，Markdown 做不到这么紧凑。
 
-![图像](https://pbs.twimg.com/media/HIkE6EybYAAqkAl?format=jpg&name=large)
+![图像](articles/assets/ext-0cd929e51822/ext-013.jpg)
 
 **EmbList + DISKANN 和 Force Merge 功能卡**
 

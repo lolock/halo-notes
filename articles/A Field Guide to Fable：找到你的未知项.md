@@ -6,7 +6,7 @@
 
 ---
 
-![图像](https://pbs.twimg.com/media/HMUY_HnbcAAa51I?format=jpg&name=large)
+![图像](articles/assets/ext-d1e21a112c78/ext-001.jpg)
 
 ## 地图与疆域 / The map and the territory
 
@@ -26,7 +26,7 @@ The map, a representation of the work to be done, is my prompts and skills and c
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HMUY0Dpa4AA__qj?format=jpg&name=large)
+![图像](articles/assets/ext-d1e21a112c78/ext-002.jpg)
 
 <!-- bilingual:section -->
 
@@ -80,7 +80,7 @@ What are your unknowns? When I come to Claude with a problem I tend to break it�
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HMUa_3jbcAAJeRy?format=jpg&name=large)
+![图像](articles/assets/ext-d1e21a112c78/ext-003.jpg)
 
 <!-- bilingual:section -->
 
@@ -100,7 +100,7 @@ But they also assume unknowns. In many ways, reducing and planning for your unkn
 
 ## 帮 Claude 帮你 / Help Claude help you
 
-![图像](https://pbs.twimg.com/media/HMUZ8FWacAAK4eL?format=jpg&name=large)
+![图像](articles/assets/ext-d1e21a112c78/ext-004.jpg)
 
 <!-- bilingual:section -->
 
@@ -134,7 +134,7 @@ In this article I detail some of the patterns I use to uncover these unknowns. I
 
 <!-- /bilingual:section -->
 
-![图像](https://pbs.twimg.com/media/HMUbXPhaoAIKuhv?format=jpg&name=large)
+![图像](articles/assets/ext-d1e21a112c78/ext-005.jpg)
 
 ## 实现前 / Pre-implementation
 
@@ -326,7 +326,7 @@ I ask Claude Code to keep a temporary ‘[implementation-notes.md](https://www.g
 
 ### 推介与解释文档 / Pitches and explainers
 
-![图像](https://pbs.twimg.com/media/HMUce7UaEAAegM5?format=jpg&name=large)
+![图像](articles/assets/ext-d1e21a112c78/ext-006.jpg)
 
 <!-- bilingual:section -->
 

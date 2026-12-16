@@ -5,13 +5,13 @@
 - X Article：有
 
 ---
-![](https://pbs.twimg.com/media/HCED2lXaMAMuax7.jpg)
+![](articles/assets/ext-d24f12a37713/ext-001.jpg)
 
 最后更新：2026 年 2 月
 
 ## 教程说明：适合谁学习
 
-![](https://pbs.twimg.com/media/HCD30UgbYAA-vSZ.jpg)
+![](articles/assets/ext-d24f12a37713/ext-002.jpg)
 
 ## 学习路线：从基础到进阶
 
@@ -21,7 +21,7 @@
 
 ## 子 Agent 应用：团队协作模式
 
-![](https://pbs.twimg.com/media/HCD8QmdaMAMpv90.jpg)
+![](articles/assets/ext-d24f12a37713/ext-003.jpg)
 
 ## 定时任务：Cron 自动化实践
 
@@ -29,7 +29,7 @@
 
 ## 多渠道部署：全平台接入方案
 
-![](https://pbs.twimg.com/media/HCD2FYGboAA4SWT.jpg)
+![](articles/assets/ext-d24f12a37713/ext-004.jpg)
 
 ## 性能调优：配置参数详解
 
@@ -134,7 +134,7 @@ MEMORY.md 可能包含敏感信息（如服器配置、API 密钥等），因此
 Cron 会话：定时任务触发的会话
 AI 会自动识别当前会话类型，你只需在 AGENTS.md 中定义规则即可。
 
-![](https://pbs.twimg.com/media/HCD5YFsaMAAEDsj.jpg)
+![](articles/assets/ext-d24f12a37713/ext-005.jpg)
 
 ### 记忆管理规范
 
@@ -157,7 +157,7 @@ OpenClaw 的记忆系统采用分层设计，不同类型的信息存储在不�
 标签便于后续用 memorySearch 检索
 结构化格式便于 AI 解析和理解
 
-![](https://pbs.twimg.com/media/HCD58e3aMAE79i3.png)
+![](articles/assets/ext-d24f12a37713/ext-006.png)
 
 ### 安全和权限边界
 

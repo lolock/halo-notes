@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJK3EuqaIAAxaQQ?format=jpg&name=large)
+![图像](articles/assets/ext-271237231a11/ext-001.jpg)
 
 ## 零、为什么写这篇
 
@@ -25,9 +25,9 @@
 
 这份 playbook 把创业拆成四个阶段。每个阶段问一个不同的问题：
 
-![图像](https://pbs.twimg.com/media/HJK3dOVagAA_oUy?format=png&name=large)
+![图像](articles/assets/ext-271237231a11/ext-002.png)
 
-![图像](https://pbs.twimg.com/media/HJK3mSdbwAApVIb?format=jpg&name=large)
+![图像](articles/assets/ext-271237231a11/ext-003.jpg)
 
 传统路径是 验证 → 融资 → 招人 → 建造 → 再融资 → 再增长 → 再招人 → 循环。AI-native 路径把每个阶段"必须扩大团队才能进入下一阶段"这个默认假设干掉了。
 
@@ -55,7 +55,7 @@ AI 不会告诉你"你铺太大了"。它会以同样的热情为一个好主意
 
 > **AI 给了 confirmation bias 一个研究引擎。解药是同一个工具，指向相反方向。**
 
-![图像](https://pbs.twimg.com/media/HJK3pBhaIAA1OuB?format=jpg&name=large)
+![图像](articles/assets/ext-271237231a11/ext-004.jpg)
 
 ## 三、MVP 阶段：最危险的陷阱是 Agentic Technical Debt
 
@@ -72,7 +72,7 @@ Playbook 列的四个 MVP 陷阱里，有一个是 AI 时代专属的：
 
 这两份文件是 AI 时代 founder 最重要的工程产物。不是代码本身。
 
-![图像](https://pbs.twimg.com/media/HJK3uDKaAAAAQd1?format=jpg&name=large)
+![图像](articles/assets/ext-271237231a11/ext-005.jpg)
 
 ## 四、对照自身：Refractr → 知识库 pivot 正好落在 Idea 出口
 

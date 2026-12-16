@@ -72,7 +72,7 @@ We've accumulated a few lessons for prompt cache management:
 
 <!-- /bilingual:section -->
 
-![Figure 1. Claude Console can diagnose unexpected prompt cache misses by comparing consecutive requests and identifying exactly where the prompt prefix diverged.](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9f8d87cec69dcbb7d97cb2_image3.png)
+![Figure 1. Claude Console can diagnose unexpected prompt cache misses by comparing consecutive requests and identifying exactly where the prompt prefix diverged.](articles/assets/ext-9f9852da0592/ext-001.png)
 
 ## 保持提示词缓存稳定 / Preserve prompt cache stability
 
@@ -100,7 +100,7 @@ Figure 1. Claude Console can diagnose unexpected prompt cache misses by comparin
 
 <!-- /bilingual:section -->
 
-![Figure 2. Organize prompts so static context is fixed and dynamic updates are appended later.](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9f8e173f4924ebf13397e3_image5.png)
+![Figure 2. Organize prompts so static context is fixed and dynamic updates are appended later.](articles/assets/ext-9f9852da0592/ext-002.png)
 
 <!-- bilingual:section -->
 
@@ -198,7 +198,7 @@ We ran each on Opus 4.8, on Opus 5 with only the model ID changed, and on Opus 5
 
 <!-- /bilingual:section -->
 
-![Figure 3. The effect of prompting anti-patterns during model migration from Opus 4.8 to Opus 5.](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9f8f03f76b0fe7cad36789_image7.png)
+![Figure 3. The effect of prompting anti-patterns during model migration from Opus 4.8 to Opus 5.](articles/assets/ext-9f9852da0592/ext-003.png)
 
 ## 提示反模式与迁移结果 / Prompt anti-patterns and migration results
 
@@ -244,7 +244,7 @@ On Claude Fable 5.1, Humanity's Last Exam (without tools) shows a steep curve wi
 
 <!-- /bilingual:section -->
 
-![Figure 4. Fable 5 performance vs cost across effort levels on FrontierCode Diamond.](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9f8f79e11f87d01ba88ea0_image4.png)
+![Figure 4. Fable 5 performance vs cost across effort levels on FrontierCode Diamond.](articles/assets/ext-9f9852da0592/ext-004.png)
 
 ## 图 4：不同 effort 下的性能与成本 / Figure 4: Performance vs cost across effort levels
 
@@ -288,7 +288,7 @@ There are some useful ways to calibrate effort:
 
 <!-- /bilingual:section -->
 
-![Figure 5. Fable 5 v Fable 5.1 across effort levels on CursorBench 3.2.](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9f8fa48d8330985eb9d300_image1.png)
+![Figure 5. Fable 5 v Fable 5.1 across effort levels on CursorBench 3.2.](articles/assets/ext-9f9852da0592/ext-005.png)
 
 ## 图 5：不同 effort 下的模型对比 / Figure 5: Models across effort levels
 
@@ -326,7 +326,7 @@ We ran it on a customer support benchmark, starting from Opus 4.8 at its default
 
 <!-- /bilingual:section -->
 
-![Figure 6. Hillclimbing improves cost and performance by updating model choice, effort, and prompt.](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9f8fd5bc0d13015256b1f5_image6.png)
+![Figure 6. Hillclimbing improves cost and performance by updating model choice, effort, and prompt.](articles/assets/ext-9f9852da0592/ext-006.png)
 
 ## 迭代搜索结果 / Results of the iterative search
 
@@ -386,7 +386,7 @@ We ran this on four public benchmarks, starting with Sonnet 5 as a baseline (Fig
 
 <!-- /bilingual:section -->
 
-![Figure 7. Cost and performance change across benchmarks with /claude-api cost-optimize.](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9f9120b5999192bd5d7463_d41ebc95.png)
+![Figure 7. Cost and performance change across benchmarks with /claude-api cost-optimize.](articles/assets/ext-9f9852da0592/ext-007.png)
 
 ## 图 7：基准测试中的变化 / Figure 7: Change across benchmarks
 

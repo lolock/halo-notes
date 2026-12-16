@@ -55,7 +55,7 @@ In one session, Claude reads the test and the file it covers, makes the edit, an
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a7f1946bc7cd69c4c8919db_be236b0d.png)
+![](articles/assets/ext-85b866c4090b/ext-001.png)
 
 <!-- bilingual:section -->
 
@@ -111,7 +111,7 @@ For this post, all you need to know is that everything else we're about to cover
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a7f1946bc7cd69c4c8919de_da980737.png)
+![](articles/assets/ext-85b866c4090b/ext-002.png)
 
 <!-- bilingual:section -->
 
@@ -147,7 +147,7 @@ Then, during decode, it writes output tokens: its thinking, the tool calls it ma
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a7f1947bc7cd69c4c891a0f_c69dbb11.png)
+![](articles/assets/ext-85b866c4090b/ext-003.png)
 
 ## 思考努力等级 / Thinking effort levels
 
@@ -321,7 +321,7 @@ How much Claude reads mostly comes down to how much it has to figure out on its 
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a7f1b213f60488b546224d4_cab63270.png)
+![](articles/assets/ext-85b866c4090b/ext-004.png)
 
 ## 文件提及 / File mentions
 
@@ -391,7 +391,7 @@ One long session costs more than the same work spread over a few short ones, and
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a7f1cdb7fb1ad2229b0afa5_92ab0ee2.png)
+![](articles/assets/ext-85b866c4090b/ext-005.png)
 
 ### 它会在上下文里停留多少轮 / How many turns it stays there
 
@@ -433,7 +433,7 @@ It pays off when a job produces a lot of output you don't need to keep, like goi
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a7f1cdb7fb1ad2229b0afaa_a653b369.png)
+![](articles/assets/ext-85b866c4090b/ext-006.png)
 
 ### 子代理 / Subagents
 
@@ -463,4 +463,4 @@ Of everything above, four things are worth keeping an eye on, roughly in order o
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a7f1dd4531c50c7022d5171_df696a6b.png)
+![](articles/assets/ext-85b866c4090b/ext-007.png)

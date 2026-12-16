@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJ91jQ8asAAPGlB?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-001.jpg)
 
 > 原文链接：[Lessons from building Claude Code: How we use skills](https://claude.com/blog/lessons-from-building-claude-code-how-we-use-skills)
 
@@ -33,7 +33,7 @@
 
 把 Anthropic 内部所有技能盘点了一遍之后，我们注意到它们能聚成九个类别。最好的技能都能干净地落进其中某一类；那些想做太多事的技能，往往横跨好几类，把 agent 搞糊涂。这并不是一份权威清单，但它是个有用的框架，能帮你找出自己技能库里的空白。
 
-![图像](https://pbs.twimg.com/media/HJ91SfFbUAAoTbi?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-002.jpg)
 
 1\. 库与 API 参考
 
@@ -134,7 +134,7 @@
 
 不要陈述显而易见的事
 
-![图像](https://pbs.twimg.com/media/HJ91TKWbYAAi6A3?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-003.jpg)
 
 Claude 本来就会写代码，也能读你的代码库。一个只是把 Claude 默认就会做的事重述一遍的技能，只增加了上下文，却没增加价值。如果你要发布的技能主要是关于知识的，那就聚焦在那些能把 Claude 推离它惯常思路的信息上。
 
@@ -150,7 +150,7 @@ Claude 本来就会写代码，也能读你的代码库。一个只是把 Claude
 
 用好文件系统与渐进式披露
 
-![图像](https://pbs.twimg.com/media/HJ91bfiaUAAcULc?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-004.jpg)
 
 正如我们前面说的，一个技能是一个文件夹，而不只是一个 markdown 文件。你应当把整个文件系统看作一种上下文工程和渐进式披露的形式。告诉 Claude 你的技能里有哪些文件，它就会在合适的时机去读它们。
 
@@ -166,11 +166,11 @@ Claude 通常会尽量遵守你的指令，而正因为技能的复用性如此�
 
 例如：
 
-![图像](https://pbs.twimg.com/media/HJ91cwBboAEUvir?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-005.jpg)
 
 把初始设置想清楚
 
-![图像](https://pbs.twimg.com/media/HJ91daHasAAFIXu?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-006.jpg)
 
 有些技能可能需要用用户提供的上下文来做初始设置。比如，如果你在做一个把站会播报发到 Slack 的技能，你可能会想让 Claude 来问该发到哪个 Slack 频道。
 
@@ -182,13 +182,13 @@ Claude 通常会尽量遵守你的指令，而正因为技能的复用性如此�
 
 当 Claude Code 启动一个会话时，它会把每一个可用技能连同其描述列成一张清单。Claude 扫的就是这张清单，来判断"这个请求有对应的技能吗？"。这意味着 description 字段不是一段摘要，而是对何时触发该技能的描述。
 
-![图像](https://pbs.twimg.com/media/HJ91daPbUAEfsDo?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-007.jpg)
 
 帮 Claude 记住
 
 \_\_XPOSTER\_iy8jt\_IMAGE\_6\_\_
 
-![图像](https://pbs.twimg.com/media/HJ91eFQaAAA9Txd?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-008.jpg)
 
 有些技能可以通过在自身内部存储数据，来包含某种形式的记忆。你可以把数据存进任何东西里——简单到一个只追加的文本日志文件或 JSON 文件，复杂到一个 SQLite 数据库。
 
@@ -202,11 +202,11 @@ Claude 通常会尽量遵守你的指令，而正因为技能的复用性如此�
 
 比如，在你的 data-science 技能里，你可能有一个从事件源拉数据的函数库。为了让 Claude 能做复杂分析，你可以给它一组这样的辅助函数：
 
-![图像](https://pbs.twimg.com/media/HJ91exHbMAA8Drh?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-009.jpg)
 
 这样，对于"周二发生了什么？"这类提示词，Claude 就能即时生成脚本，把这些功能组合起来，做更进阶的分析。
 
-![图像](https://pbs.twimg.com/media/HJ91eygbEAE17KC?format=jpg&name=large)
+![图像](articles/assets/ext-4769db82b908/ext-010.jpg)
 
 用按需挂载的 hook
 

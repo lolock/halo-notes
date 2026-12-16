@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![](https://pbs.twimg.com/media/HCLxeR3acAAf2R9.jpg)
+![](articles/assets/ext-d8b15d40881c/ext-001.jpg)
 
 构建 Agent 框架最难的部分之一，就是设计它的行动空间（action space）。
 
@@ -23,7 +23,7 @@ Claude 通过工具调用（Tool Calling）来行动，但在 Claude API 中有�
 
 ## 提升引导能力（Elicitation）与 AskUserQuestion 工具
 
-![](https://pbs.twimg.com/media/HCLxrfXbEAUXwRV.jpg)
+![](articles/assets/ext-d8b15d40881c/ext-002.jpg)
 
 构建 AskUserQuestion 工具时，我们的目标是提升 Claude 的提问能力（通常称为 elicitation）。
 
@@ -43,7 +43,7 @@ Claude 通过工具调用（Tool Calling）来行动，但在 Claude API 中有�
 
 ### 尝试 #3 - AskUserQuestion 工具
 
-![](https://pbs.twimg.com/media/HCLxg2JbsAA3Ag_.jpg)
+![](articles/assets/ext-d8b15d40881c/ext-003.jpg)
 
 最后，我们决定创建一个 Claude 可以随时调用的工具，特别是在规划模式（plan mode）时提示它调用。当工具触发时，我们会显示一个弹窗来展示问题，并阻塞 Agent 的循环直到用户回答。
 
@@ -55,7 +55,7 @@ Claude 通过工具调用（Tool Calling）来行动，但在 Claude API 中有�
 
 ## 随能力进化而更新 - Tasks 与 Todos
 
-![](https://pbs.twimg.com/media/HCL0gcObkAA4tKt.jpg)
+![](articles/assets/ext-d8b15d40881c/ext-004.jpg)
 
 我们刚推出 Claude Code 时，意识到模型需要一个待办清单（Todo list）来保持专注。可以在开始工作时就写好待办，然后在模型完成工作时逐项勾选。为此我们给了 Claude TodoWrite 工具，用来编写或更新待办并显示给用户。
 

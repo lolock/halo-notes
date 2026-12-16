@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HIiJFOWboAAQVbZ?format=jpg&name=large)
+![图像](articles/assets/ext-4aaae90569ef/ext-001.jpg)
 
 如果你已经习惯 Claude Code，Pi 第一眼不会显得更省心。Claude Code 的优势是把 subagents、Plan Mode、MCP、权限、上下文压缩、skills、commands 这些工程特性都焊进产品里，开箱即用。
 
@@ -19,7 +19,7 @@ Pi 的意义就在这里：
 
 如果只想直接复现，文末有我写好的 skill，可以一键安装 Pi 并配置好模型。下图是我用本配置实现的现货-永续 Carry监控台（对于套利的朋友来说，一定很熟悉😄）
 
-![图像](https://pbs.twimg.com/media/HIkzTVkaQAAwZW8?format=jpg&name=large)
+![图像](articles/assets/ext-4aaae90569ef/ext-002.jpg)
 
 ## 一、先给 Claude Code 用户一张地图
 
@@ -36,7 +36,7 @@ Pi 是 minimal core：CLI（[@earendil](https://x.com/@earendil)\-works/pi-codin
 
 配置主要在 ~/.pi/agent/：
 
-![图像](https://pbs.twimg.com/media/HIkzXRSbYAAaDvY?format=jpg&name=large)
+![图像](articles/assets/ext-4aaae90569ef/ext-003.jpg)
 
 Pi 注册的所有 Tools 大约只占 7.7k 上下文。Pi 不默认给你全家桶，它的设计哲学决定了装什么的决定权在于用户，这里我给出一个判断：
 
@@ -50,7 +50,7 @@ Pi 注册的所有 Tools 大约只占 7.7k 上下文。Pi 不默认给你全家�
 - 第二，Pi 当然也有缺口，CLAUDE.md 式持久记忆、权限规则引擎、强制只读 Plan gate、官方 marketplace 和发现 UI，都没有 Claude Code 那么完整；
 - 第三，Pi 在模型层更开放（毋庸置疑的优势）。它能接任意 OpenAI 兼容 provider，也能显式做 fallback chain，这正是我们接 Ring-2.6-1T 的入口。
 
-![图像](https://pbs.twimg.com/media/HIkzcTJakAANfeR?format=jpg&name=large)
+![图像](articles/assets/ext-4aaae90569ef/ext-004.jpg)
 
 ## 三、开源模型 Ring-2.6-1T为例，在 Pi 里的推荐模型配置
 
@@ -121,7 +121,7 @@ Pi 的 provider 分两类，处理方式完全不同。
 
 这里建议跟 Ring 的产品定位保持一致，不要无脑 xhigh。
 
-![图像](https://pbs.twimg.com/media/HIkzfE0aIAAeNzn?format=jpg&name=large)
+![图像](articles/assets/ext-4aaae90569ef/ext-005.jpg)
 
 我的分工是：
 
@@ -141,17 +141,17 @@ Pi 的 provider 分两类，处理方式完全不同。
 
 如果你只是想试 Ring，不建议一上来装 22 个组件。先装核心 5 个就够了：
 
-![图像](https://pbs.twimg.com/media/HIkzhZAbwAAdRZV?format=jpg&name=large)
+![图像](articles/assets/ext-4aaae90569ef/ext-006.jpg)
 
 然后我会额外推荐 5 个增强组件：
 
-![图像](https://pbs.twimg.com/media/HIkzjPsaEAAWY1f?format=jpg&name=large)
+![图像](articles/assets/ext-4aaae90569ef/ext-007.jpg)
 
 剩下的 TUI、history、Discord remote、todo、goal、ask-user-question、hashline-readmap 等，可以等你真的长期用 Pi 再装。这点很重要：Pi 的价值不是插件越多越强，使用者需要知道每个组件为什么在上下文里。
 
 ## 五、7 个最容易踩的坑
 
-![图像](https://pbs.twimg.com/media/HIkzobCacAA6hpG?format=jpg&name=large)
+![图像](articles/assets/ext-4aaae90569ef/ext-008.jpg)
 
 排查 provider 问题时，Pi 往往会把错误压成一行。我的经验是：不要只看 Pi 输出，直接 curl 端点，把变量逐个二分。比如测 Ring 的 reasoning effort：
 
@@ -212,7 +212,7 @@ skill 的价值不在给模型外挂能力，而是把隐性经验显式化：�
 
 我的观察可以汇总成这张表：
 
-![图像](https://pbs.twimg.com/media/HIkzrO4bIAAkEmx?format=jpg&name=large)
+![图像](articles/assets/ext-4aaae90569ef/ext-009.jpg)
 
 这次任务里，Ring 暴露出的几个问题，并不太像模型完全不会，更像是 Pi 这套环境里没有默认装回 Claude Code 那些工程纪律后，工作流没有把问题拦在实现前：
 

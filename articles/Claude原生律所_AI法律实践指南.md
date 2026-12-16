@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![](https://pbs.twimg.com/media/HCK8-0cWkAErWGw.jpg)
+![](articles/assets/ext-61b6d651e5c7/ext-001.jpg)
 
 ## 我怎么在 2026 年真正用 AI 执业
 

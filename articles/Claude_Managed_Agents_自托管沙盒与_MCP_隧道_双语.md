@@ -48,7 +48,7 @@ Inside your perimeter, network policies, audit logging, and security tooling are
 
 <!-- /bilingual:section -->
 
-![Self-hosted sandboxes](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a0c965b35dd4ce814b00c56_Sandboxes_3%20(1).png)
+![Self-hosted sandboxes](articles/assets/ext-ef4454b209af/ext-001.png)
 
 ## 选择你的沙盒客户端 / Choose your sandbox client
 
@@ -98,7 +98,7 @@ MCP tunnels is supported in Managed Agents and the Messages API. MCP tunnels is 
 
 <!-- /bilingual:section -->
 
-![MCP tunnels](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a0b4fdc9749bb31acafa95b_MCP%20tunnel%20(1).png)
+![MCP tunnels](articles/assets/ext-ef4454b209af/ext-002.png)
 
 ## 开始使用 / Getting started
 

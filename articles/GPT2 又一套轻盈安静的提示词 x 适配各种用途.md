@@ -5,29 +5,29 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HIqPPIra0AEA3LK?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-001.jpg)
 
 其实这个提示词还是适用，比如说海报、信息图，或者自媒体封面，甚至是朋友圈或者邀请函，还有各式各样的场景都可适合。
 
 只是这一次，重点拿这个提示词风格一次做了一套 PPT 来演示。 本次主题： 杨贵妃 与 荔枝 提示词文末 ⤵️
 
-![图像](https://pbs.twimg.com/media/HIqP5j7bsAAQd42?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-002.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqP8MFbkAAEyHR?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-003.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqP-sUbEAAkqNU?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-004.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqQBD0bcAAOrXG?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-005.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqQDhxbMAA8ocN?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-006.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqQF_wbwAATtNG?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-007.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqQIX6bcAAY7UP?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-008.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqQK44agAEpTrc?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-009.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqQNppaEAAQsQQ?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-010.jpg)
 
 ```text
 请把画面处理成一种轻盈、安静、带纸面呼吸感的视觉作品：大面积温白或浅灰白背景像细颗粒印刷纸，略有噪点、纤维和柔和的旧胶片质感，不要做成干净塑料感或高饱和商业海报。主体不必照搬蓝莓，可以是任何与当前内容相关的物件、信息节点、人物局部、产品、数据点、概念符号或抽象形状，但它们应像柔软的色团一样悬浮在画面里，边缘被轻微雾化，中心有更深的色值，外圈向背景自然扩散，形成“靠近才发现层次”的细腻渐变。每个主体最好带一个小而清晰的暗部细节、切口、星形、标签、符号、编号或纹理锚点，让模糊的色团有记忆点，也让视线能从一个点跳到另一个点。
@@ -48,26 +48,26 @@
 
 更多用途示例演示： 故宫夜游邀请函
 
-![图像](https://pbs.twimg.com/media/HIqRMv2aQAAPhhJ?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-011.jpg)
 
 示例：数据可视化 更多用途，欢迎解锁， 晒图
 
-![图像](https://pbs.twimg.com/media/HIqTHd-bUAA_yRe?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-012.jpg)
 
 还有一套ppt，留给小小东星球的朋友吧：
 
-![图像](https://pbs.twimg.com/media/HIqT_GrbYAAxeB-?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-013.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqUCT7a0AEeD_n?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-014.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqUFrHbYAEZiYX?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-015.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqUIkfbYAANonK?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-016.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqUMEtaoAAAXuR?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-017.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqUOzDa8AArydJ?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-018.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqURgea0AAy9b4?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-019.jpg)
 
-![图像](https://pbs.twimg.com/media/HIqUUO2aQAAfUeo?format=jpg&name=large)
+![图像](articles/assets/ext-843954897933/ext-020.jpg)

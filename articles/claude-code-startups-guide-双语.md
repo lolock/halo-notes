@@ -80,21 +80,21 @@ Featuring founder insights from
 
 <!-- /bilingual:section -->
 
-![创始人合集图1](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f726d9f0514aae99ebd_Artemis%20Security.jpg)
-![创始人合集图2](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f7201a449f6bbff0b4f_Cainex.jpg)
-![创始人合集图3](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f73c8f5e66ab5fed4db_Clay.jpg)
-![创始人合集图4](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f71da96c480fc76ac4f_ClickHouse.jpg)
-![创始人合集图5](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f726c029e7298385bec_Cognition.jpg)
-![创始人合集图6](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f7307af7c791b192b11_Commure.jpg)
-![创始人合集图7](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f7148a76d79b3a5a4a1_Crosby.jpg)
-![创始人合集图8](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f718a480aa385569532_Emergent.jpg)
-![创始人合集图9](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f738a480aa385569680_Harvey.jpg)
-![创始人合集图10](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f71fb8535b15c70d337_Heidi.jpg)
-![创始人合集图11](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f71c8f5e66ab5fed3b0_Higgsfield.jpg)
-![创始人合集图12](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f6c8487d6fbba47effa_Omni.jpg)
-![创始人合集图13](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f6e8487d6fbba47f063_Parahelp.jpg)
-![创始人合集图14](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860fb5e110c43cd7302055_Translucent%20Logomark%20Color%20(1).png)
-![创始人合集图15](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860f6e48f16e9918d53e32_Zingage.jpg)
+![创始人合集图1](articles/assets/ext-14fd4b5c21b4/ext-001.jpg)
+![创始人合集图2](articles/assets/ext-14fd4b5c21b4/ext-002.jpg)
+![创始人合集图3](articles/assets/ext-14fd4b5c21b4/ext-003.jpg)
+![创始人合集图4](articles/assets/ext-14fd4b5c21b4/ext-004.jpg)
+![创始人合集图5](articles/assets/ext-14fd4b5c21b4/ext-005.jpg)
+![创始人合集图6](articles/assets/ext-14fd4b5c21b4/ext-006.jpg)
+![创始人合集图7](articles/assets/ext-14fd4b5c21b4/ext-007.jpg)
+![创始人合集图8](articles/assets/ext-14fd4b5c21b4/ext-008.jpg)
+![创始人合集图9](articles/assets/ext-14fd4b5c21b4/ext-009.jpg)
+![创始人合集图10](articles/assets/ext-14fd4b5c21b4/ext-010.jpg)
+![创始人合集图11](articles/assets/ext-14fd4b5c21b4/ext-011.jpg)
+![创始人合集图12](articles/assets/ext-14fd4b5c21b4/ext-012.jpg)
+![创始人合集图13](articles/assets/ext-14fd4b5c21b4/ext-013.jpg)
+![创始人合集图14](articles/assets/ext-14fd4b5c21b4/ext-038.png)
+![创始人合集图15](articles/assets/ext-14fd4b5c21b4/ext-015.jpg)
 
 <!-- bilingual:section -->
 
@@ -126,7 +126,7 @@ Agentic coding lowers the barrier to entry for non-technical employees to build 
 
 <!-- /bilingual:section -->
 
-![Mads Lunau Liechti](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85efb96afe3f55f3c73f16_1716034051392.jpeg)
+![Mads Lunau Liechti](articles/assets/ext-14fd4b5c21b4/ext-016.jpg)
 
 ## 创始人的全员协作优势 / The advantages of all-hands collaboration for founders
 
@@ -142,7 +142,7 @@ For startup founders this has obvious advantages. For one, they don't have the h
 
 <!-- /bilingual:section -->
 
-![Ryan Daniels](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85efb9a794cf3b05d104b2_1759928398629.jpeg)
+![Ryan Daniels](articles/assets/ext-14fd4b5c21b4/ext-017.jpg)
 
 <!-- bilingual:section -->
 
@@ -156,7 +156,7 @@ We heard the same thing from Dr. Thomas Kelly, co-founder and CEO of Heidi.
 
 <!-- /bilingual:section -->
 
-![Dr. Thomas Kelly](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a860761e110c43cd72b4b36_thomas-kelly.jpg)
+![Dr. Thomas Kelly](articles/assets/ext-14fd4b5c21b4/ext-018.jpg)
 
 ## 从“人人发布”到人人参与 / From “everyone ships” to everyone contributing
 
@@ -194,7 +194,7 @@ It's one thing to create expectations for employees to use AI, it's another to g
 
 <!-- /bilingual:section -->
 
-![Kareem Amin](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85f1033623355a8a430864_Kareem-clay.webp)
+![Kareem Amin](articles/assets/ext-14fd4b5c21b4/ext-019.webp)
 
 ## 把工具带到工作现场 / Bring tools to the workplace
 
@@ -210,7 +210,7 @@ At Crosby, the team didn't bring lawyers to Claude Code, they brought Claude Cod
 
 <!-- /bilingual:section -->
 
-![Crosby 现场](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a85f6614d1e747fe4f0b524_fca89ab9.png)
+![Crosby 现场](articles/assets/ext-14fd4b5c21b4/ext-020.png)
 
 ### 周会展示 / Standup showcases
 
@@ -234,7 +234,7 @@ Omni has a dedicated Slack channel for Claude generated prototypes with contribu
 
 <!-- /bilingual:section -->
 
-![Chris Merrick](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85efb9b23e4794dee49b44_1772096288397.jpeg)
+![Chris Merrick](articles/assets/ext-14fd4b5c21b4/ext-021.jpg)
 
 ### 技能共享 / Share skills
 
@@ -258,8 +258,8 @@ They can also get new developers and non-technical employees onboarded and up an
 
 <!-- /bilingual:section -->
 
-![Mukund Jha](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85efb78347c9db82e1a2f7_1769085036393.png)
-![Jack O'Hara](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85efb9f09c093edabf6943_1733849104342.jpeg)
+![Mukund Jha](articles/assets/ext-14fd4b5c21b4/ext-022.png)
+![Jack O'Hara](articles/assets/ext-14fd4b5c21b4/ext-023.jpg)
 
 ## 技术提示 / Tip
 
@@ -293,7 +293,7 @@ These founders believe AI is an essential component of their mission. Many are e
 
 <!-- /bilingual:section -->
 
-![Shachar Hirshberg](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85efb924b99c1b701066b9_1783109987447.png)
+![Shachar Hirshberg](articles/assets/ext-14fd4b5c21b4/ext-024.png)
 
 ## AI 原生的软件开发生命周期 / AI-native SDLCs
 
@@ -317,7 +317,7 @@ Tip: Code Review (research preview) is a managed multi-agent service in Claude C
 
 <!-- /bilingual:section -->
 
-![Emergent 示例](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a85fadd2e4ee0c9bc09260c_f0ed4c96.png)
+![Emergent 示例](articles/assets/ext-14fd4b5c21b4/ext-025.png)
 
 <!-- bilingual:section -->
 
@@ -331,7 +331,7 @@ These engineers need to be onboarded quickly because these teams ship fast.
 
 <!-- /bilingual:section -->
 
-![Tanay Tandon](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85efba858ba52aeb268f5b_1765628872241.png)
+![Tanay Tandon](articles/assets/ext-14fd4b5c21b4/ext-026.png)
 
 ## 代码审查与工程闭环 / Code review and engineering loops
 
@@ -359,9 +359,9 @@ Clay "...built an agent that handles…bug triage, from first pass to suggesting
 
 <!-- /bilingual:section -->
 
-![Clay 代码流程图](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a85fb2fd93d3b5e91d50ec3_1891dfb7.png)
+![Clay 代码流程图](articles/assets/ext-14fd4b5c21b4/ext-027.png)
 
-![Alexey Milovidov](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85efb9491bc622d12a7ad2_1632147780689.jpeg)
+![Alexey Milovidov](articles/assets/ext-14fd4b5c21b4/ext-028.jpg)
 
 ## 通过智能体加速流程 / Accelerating processes with agents
 
@@ -395,7 +395,7 @@ Tip: Dynamic workflows can be used to fan multiple subagents to analyze large am
 
 <!-- /bilingual:section -->
 
-![数据并行流程图](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8600cd57a9407076b2e246_4bd02c85.png)
+![数据并行流程图](articles/assets/ext-14fd4b5c21b4/ext-029.png)
 
 ## 信任，但要验证 / Trust, but verify
 
@@ -413,8 +413,8 @@ Tip: Dynamic workflows can be used to fan multiple subagents to analyze large am
 
 <!-- /bilingual:section -->
 
-![Dan Shiebler](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a86fc9ddbdb6a1fb6d61375_dan-shiebler.jpg)
-![Victor Hunt](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85f1ef3623355a8a439148_Victor%20Hunt.jpg)
+![Dan Shiebler](articles/assets/ext-14fd4b5c21b4/ext-030.jpg)
+![Victor Hunt](articles/assets/ext-14fd4b5c21b4/ext-031.jpg)
 
 ## 把不可变规则写进仓库 / Put non-negotiables in the repository
 
@@ -444,7 +444,7 @@ To be clear, none of these startups are having agents merge to main and hoping f
 
 <!-- /bilingual:section -->
 
-![Uriah Israel](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85e97524b99c1b700c5b18_uriah.webp)
+![Uriah Israel](articles/assets/ext-14fd4b5c21b4/ext-032.webp)
 
 ## 从错误中修订原则 / Revise principles from errors
 
@@ -492,7 +492,7 @@ For example, Cainex uses subject matter experts to routinely review and guide Cl
 
 <!-- /bilingual:section -->
 
-![Cainex 例证图](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a43eb603762e725a739d98f_c6fa9ae5.png)
+![Cainex 例证图](articles/assets/ext-14fd4b5c21b4/ext-033.png)
 
 <!-- bilingual:section -->
 
@@ -506,7 +506,7 @@ The other takeaway is the diligence placed on maintaining a strong evaluation "g
 
 <!-- /bilingual:section -->
 
-![Alex Mashrabov](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85f11c728d6a4b5ce8da6d_alexhiggsfield.webp)
+![Alex Mashrabov](articles/assets/ext-14fd4b5c21b4/ext-034.webp)
 
 ## 评测揭示真实回归 / Evals reveal real regressions
 
@@ -556,7 +556,7 @@ Tip: Use git worktrees to run a rebuild in an isolated copy of the repo while th
 
 <!-- /bilingual:section -->
 
-![Git worktree 示意图](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a86014c09a6e237c1ac273c_ccb97885.png)
+![Git worktree 示意图](articles/assets/ext-14fd4b5c21b4/ext-035.png)
 
 <!-- bilingual:section -->
 
@@ -602,7 +602,7 @@ At a May 2026 Code with Claude event, Niko Grupen, Harvey's Head of Applied AI s
 
 <!-- /bilingual:section -->
 
-![Niko Grupen](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85f137a1aa7f601c74989a_1b877ceecea22945f9acd75a60692d9c7b488058-1600x1600.webp)
+![Niko Grupen](articles/assets/ext-14fd4b5c21b4/ext-036.webp)
 
 <!-- bilingual:section -->
 
@@ -616,7 +616,7 @@ At the same event, Cognition co-founder Walden Yan said:
 
 <!-- /bilingual:section -->
 
-![Walden Yan](https://cdn.prod.website-files.com/6889473510b50328dbb70ae6/6a85efb993c65fad88a4e0b3_1699725986976.jpeg)
+![Walden Yan](articles/assets/ext-14fd4b5c21b4/ext-037.jpg)
 
 ## 以计划模式启动复杂重写 / Start complex rewrites in plan mode
 

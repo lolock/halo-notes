@@ -92,7 +92,7 @@ Learning to use AI well should open up new doors and opportunities for students.
 
 <!-- /bilingual:section -->
 
-![图片1](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a869c873ac9215b510583a4_5917bf5c.png)
+![图片1](articles/assets/ext-836ec566db5f/ext-001.png)
 
 ### 认知心态很关键 / Mindsets matter
 
@@ -108,7 +108,7 @@ Given how fast AI is changing, mastering features alone won’t lead to lasting 
 
 <!-- /bilingual:section -->
 
-![图片2](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a869c873ac9215b510583a7_fa131b28.png)
+![图片2](articles/assets/ext-836ec566db5f/ext-002.png)
 
 ### 安全高效的 AI 使用远不止与 AI 的对话时刻 / Safe and effective AI use extends far beyond the interactions someone has with AI
 
@@ -124,7 +124,7 @@ Most learning about AI focuses almost exclusively on a user’s conversation wit
 
 <!-- /bilingual:section -->
 
-![图片3](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a869c873ac9215b510583aa_f668a349.png)
+![图片3](articles/assets/ext-836ec566db5f/ext-003.png)
 
 ### 学习需要持续投入 / Learning takes effort
 
@@ -140,7 +140,7 @@ Our use cases, tutorials, and courses encourage you to practice with Claude as y
 
 <!-- /bilingual:section -->
 
-![图片4](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a869c873ac9215b510583af_7a8c3fb1.png)
+![图片4](articles/assets/ext-836ec566db5f/ext-004.png)
 
 ### 学会使用 AI 之后，会反过来加速所有学习 / Once you learn to use AI, it can supercharge your learning on any topic
 

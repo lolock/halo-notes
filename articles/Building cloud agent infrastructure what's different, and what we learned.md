@@ -6,9 +6,9 @@
 
 ---
 
-![图像](https://pbs.twimg.com/media/HKAs9ukakAAOoou?format=jpg&name=large)
+![图像](articles/assets/ext-9600e583ae9e/ext-001.jpg)
 
-![图像](https://pbs.twimg.com/media/HKAtFFLbkAAtjb6?format=jpg&name=large)
+![图像](articles/assets/ext-9600e583ae9e/ext-002.jpg)
 
 ## 桌面代理与云代理的边界 / The boundary between desktop and cloud agents
 
@@ -46,7 +46,7 @@ We spent the last few months tightening that layer at CREAO. Two lessons came ou
 
 ## 第 1 课：区分变化缓慢的部分与变化迅速的部分 / Lesson 1: Separate what changes slowly from what changes fast
 
-![图像](https://pbs.twimg.com/media/HKAtREzaIAAMlrj?format=jpg&name=large)
+![图像](articles/assets/ext-9600e583ae9e/ext-003.jpg)
 
 ## 用户环境与运行时代码 / User environment and runner code
 
@@ -136,7 +136,7 @@ If you take one thing from this lesson, it is the diagnostic question. For anyth
 
 ## 第 2 课：让密钥留在执行边界之外 / Lesson 2: Keep secrets out of the execution boundary
 
-![图像](https://pbs.twimg.com/media/HKAtZiZakAAwOzu?format=jpg&name=large)
+![图像](articles/assets/ext-9600e583ae9e/ext-004.jpg)
 
 ## 把安全置于执行边界之外 / Keeping security outside the execution boundary
 

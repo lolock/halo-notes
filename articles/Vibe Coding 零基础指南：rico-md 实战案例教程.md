@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HKBEabebMAAPRJg?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-001.jpg)
 
 ## 一、从简单的项目开始
 
@@ -25,7 +25,7 @@
 
 仓库：[https://github.com/ricocc/rico-md](https://github.com/ricocc/rico-md)
 
-![图像](https://pbs.twimg.com/media/HKA-9eRawAA6RCZ?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-002.jpg)
 
 这篇内容偏长，建议按大节阅读。看到 PRD、[DESIGN.md](http://design.md/) 和验收部分时，可以打开项目对照着看
 
@@ -33,7 +33,7 @@
 
 选技术栈 → 写 PRD → 重构项目 → 分步开发 → DESIGN.md 优化设计 → 验收
 
-![图像](https://pbs.twimg.com/media/HKA_Ca5b0AAidNn?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-003.jpg)
 
 每个环节都会展开讲。不着急，一步步来。
 
@@ -49,7 +49,7 @@ HTML+CSS+JS，这是最基础的网页技术组合。你发给豆包、Gemini、
 
 这个单页是我用 Blender 做了一套开源图标，为了方便预览就顺带做了个网页，功能和目标很简单：展示和下载资产库。
 
-![图像](https://pbs.twimg.com/media/HKA_H4ea8AASFGt?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-004.jpg)
 
 - 访问：[https://valentine.uiineed.com](https://valentine.uiineed.com/)
 - 仓库：[https://github.com/ricocc/free-3d-valentines-assets](https://github.com/ricocc/free-3d-valentines-assets)
@@ -70,9 +70,9 @@ HTML+CSS+JS，这是最基础的网页技术组合。你发给豆包、Gemini、
 
 我们可以对比一下优化前后的设计和功能
 
-![图像](https://pbs.twimg.com/media/HKA_Qr9bAAAH2fu?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-005.jpg)
 
-![图像](https://pbs.twimg.com/media/HKA_UHHbEAAtt3s?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-006.jpg)
 
 当前开发完成的 rico-md 的核心功能：
 
@@ -122,7 +122,7 @@ rico-md 项目的 PRD、DESIGN、CLAUDE 等文档都放在了 docs 文件夹中�
 
 花生的原版项目很简单，主要是一个 index.html 加一个 app.js（超过3500行代码）。这对新手来说好理解，但功能一多，问题也很明显：所有逻辑都堆在一个文件里，AI 每次修改都要重新理解整段代码，后面很容易越改越乱。
 
-![图像](https://pbs.twimg.com/media/HKA_7wRaMAAmGqx?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-007.jpg)
 
 所以起手不是加功能，而是先让 AI 做一次结构梳理。
 
@@ -134,13 +134,13 @@ rico-md 项目的 PRD、DESIGN、CLAUDE 等文档都放在了 docs 文件夹中�
 
 重构之后，我们得到现有项目优化后的结构：
 
-![图像](https://pbs.twimg.com/media/HKBACcRa4AAKe2H?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-008.jpg)
 
 这一步做完后，AI 再修改功能时就更容易定位。比如要改图片上传，它会去找图片处理模块；要改主题面板，它会去看 UI 和样式文件，而不是每次都在一个大文件里乱翻。
 
 而下面是我们最终开发完成的文件结构：
 
-![图像](https://pbs.twimg.com/media/HKBAGNTbcAAqDXn?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-009.jpg)
 
 **这其实就是拆分组件的思维，不要觉得复杂，拆分和梳理是 AI 做的事，你只需要给明确的命令。**
 
@@ -167,7 +167,7 @@ Rico MD 是一个面向微信公众号写作与排版的纯前端 Markdown 编�
 3. 在不依赖后端和构建系统的前提下，保证本地可用、可保存、可导出。
 ```
 
-![图像](https://pbs.twimg.com/media/HKBAWQDakAANobf?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-010.jpg)
 
 图：先用产品定位说清楚项目是什么、不做什么
 
@@ -194,7 +194,7 @@ Rico MD 是一个面向微信公众号写作与排版的纯前端 Markdown 编�
 - 一键复制到公众号
 ```
 
-![图像](https://pbs.twimg.com/media/HKBAfj-akAAeE3b?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-011.jpg)
 
 图：核心能力只写当前已经实现的功能
 
@@ -218,7 +218,7 @@ Rico MD 是一个面向微信公众号写作与排版的纯前端 Markdown 编�
 
 图：产品约束要告诉 AI 哪些东西不能动
 
-![图像](https://pbs.twimg.com/media/HKBA3McaMAA8gs2?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-012.jpg)
 
 **这一节是整个 PRD 中最重要的部分之一。**
 
@@ -241,7 +241,7 @@ Rico MD 是一个面向微信公众号写作与排版的纯前端 Markdown 编�
 - 可视化公式编辑器
 ```
 
-![图像](https://pbs.twimg.com/media/HKBA0gLbUAAeBRB?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-013.jpg)
 
 图：把当前不做的功能列出来，避免范围越做越大
 
@@ -315,7 +315,7 @@ Rico MD 是一个面向微信公众号写作与排版的纯前端 Markdown 编�
 
 但还有一个问题，我们还没动过设计：**目前的 UI 很简陋，交互也不够好。** 尤其是增加了很多新功能之后，原来的界面根本承载不了这么多内容，需要全面重新设计，要怎么办？
 
-![图像](https://pbs.twimg.com/media/HKBBzGfa8AAaMJD?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-014.jpg)
 
 设计师 Vibe Coding 时有一个天然优势：**你比 AI 更懂什么是好的体验。** 但这个优势如果不通过某种方式传达给 AI，就发挥不出来。
 
@@ -335,7 +335,7 @@ Rico MD 是一个面向微信公众号写作与排版的纯前端 Markdown 编�
 
 ## 4.1 什么是 DESIGN md
 
-![图像](https://pbs.twimg.com/media/HKBCEu3bsAAv4sa?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-015.jpg)
 
 DESIGN.md 是把设计系统翻译成 AI 能理解的语言
 
@@ -348,7 +348,7 @@ DESIGN md 是一份用设计语言（而非产品语言）写成的指导文档�
 
 一份完整的 DESIGN.md 通常包含这些内容：
 
-![图像](https://pbs.twimg.com/media/HKBCphjakAEeF8V?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-016.jpg)
 
 ## 4.2 怎么生成 DESIGN MD
 
@@ -366,7 +366,7 @@ DESIGN md 是一份用设计语言（而非产品语言）写成的指导文档�
 
 下面是我执行优化后的页面，效果我觉得是不错的。
 
-![图像](https://pbs.twimg.com/media/HKBC7thbIAENS1L?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-017.jpg)
 
 ## 4.3 为什么推荐在 Vibe Coding 中使用 DESIGN md
 
@@ -408,7 +408,7 @@ DESIGN md 是一份用设计语言（而非产品语言）写成的指导文档�
 
 在结束之前，分享几个在实际 Vibe Coding 过程中总结的关键心得：
 
-![图像](https://pbs.twimg.com/media/HKBDRFQa0AAAsNj?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-018.jpg)
 
 **1\. PRD 是控制 AI 方向的最有效工具。**
 
@@ -530,12 +530,12 @@ PRD 需要包含：
 - 给 Vibe Coding 开发的启动模板
 - [github.com/ricocc/ricoui-astro-starter](https://github.com/ricocc/ricoui-astro-starter)
 
-![图像](https://pbs.twimg.com/media/HKBD1RKbYAAdMOd?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-019.jpg)
 
 - RicoUI SaaS 模板
 - [github.com/ricocc/ricoui-saas-template](https://github.com/ricocc/ricoui-saas-template)
 
-![图像](https://pbs.twimg.com/media/HKBD5UTbUAAEbtu?format=jpg&name=large)
+![图像](articles/assets/ext-72a5c931589c/ext-020.jpg)
 
 - RicoUI 个人网站模板
 

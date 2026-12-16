@@ -118,7 +118,7 @@ Some agents face consumers: they search, compare, substitute, and assemble the o
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a97121e31e08caa3a0e6679_02653800.png)
+![](articles/assets/ext-fd85adb23955/ext-001.png)
 
 <!-- bilingual:section -->
 
@@ -328,7 +328,7 @@ As the components are tool calls, they're already in the messages array in nativ
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a971accf6d9dcde640f87df_presentationtool.gif)
+![](articles/assets/ext-fd85adb23955/ext-002.gif)
 
 ## 流式传输与演示工具 / Streaming and presentation tools
 
@@ -458,7 +458,7 @@ Query complexity adds turns, and is generally out of your control. Model intelli
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a971b4ebf113390b39a25b2_eagerdispatch.gif)
+![](articles/assets/ext-fd85adb23955/ext-003.gif)
 
 ### **感知延迟** / **Perceived latency**
 
@@ -480,7 +480,7 @@ Perceived latency is the time a user feels until the screen does something. It�
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a971b28c43d0f061e80bc6c_perceivedlatency.gif)
+![](articles/assets/ext-fd85adb23955/ext-004.gif)
 
 <!-- bilingual:section -->
 
@@ -522,7 +522,7 @@ Caching is prefix-based. A request reads from cache up to the first byte that di
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a970f654fd654f0e7990b95_c63ca0e7.png)
+![](articles/assets/ext-fd85adb23955/ext-005.png)
 
 ## 缓存与断点 / Caching and breakpoints
 
@@ -542,7 +542,7 @@ Second, roll your breakpoints forward in each turn: a request allows a limited n
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a97109fd7957fb6e5b0facf_f48075ed.png)
+![](articles/assets/ext-fd85adb23955/ext-006.png)
 
 ## 选择模型及其配置 / Choosing the model and its configuration
 
@@ -668,7 +668,7 @@ Separating the extractor also lets you prompt it precisely. It reads only the us
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a9713df298bf7d2c29e81e1_7480b230.png)
+![](articles/assets/ext-fd85adb23955/ext-007.png)
 
 ## 读取内存 / Reading memory
 
@@ -858,7 +858,7 @@ Simulated-user evals, in which a second model plays the user and a judge grades 
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a97148e18f6986708d53e97_f98ad17a.png)
+![](articles/assets/ext-fd85adb23955/ext-008.png)
 
 ## 在艰难条件下评估行为 / Evaluate for behaviors in tough conditions
 

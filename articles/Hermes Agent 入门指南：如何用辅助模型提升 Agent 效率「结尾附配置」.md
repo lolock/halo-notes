@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJf5VMFbgAAPF5N?format=jpg&name=large)
+![图像](articles/assets/ext-832dc86cee18/ext-001.jpg)
 
 这篇是 Hermes Agent 入门系列的续篇，主要聊聊 Auxiliary Models（辅助模型） 的配置与使用。
 
@@ -37,13 +37,13 @@ Auxiliary Models 是 Hermes 专门为处理高频「边缘任务」而设计的�
 
 目前，Hermes 共支持 11 个辅助任务：
 
-![图像](https://pbs.twimg.com/media/HJfuNOmasAA7h1J?format=png&name=large)
+![图像](articles/assets/ext-832dc86cee18/ext-002.png)
 
 默认情况下，所有辅助任务都是 auto，由 Hermes 系统控制。
 
 官方配置文档传送门👉 [https://hermes-agent.nousresearch.com/docs/user-guide/configuring-models](https://hermes-agent.nousresearch.com/docs/user-guide/configuring-models)
 
-![图像](https://pbs.twimg.com/media/HJfucYSaEAAMytd?format=jpg&name=large)
+![图像](articles/assets/ext-832dc86cee18/ext-003.jpg)
 
 ## 02 为什么要配
 
@@ -129,7 +129,7 @@ Auxiliary Models 是 Hermes 专门为处理高频「边缘任务」而设计的�
 
 > 🔥当然还有个最简单的方法，你先在 Hermes 里面配好自己的模型，然后直接让 Hermes Agent 帮你去配置。
 
-![图像](https://pbs.twimg.com/media/HJ4xcsNbEAAbiyx?format=png&name=large)
+![图像](articles/assets/ext-832dc86cee18/ext-004.png)
 
 图中，**Skills Hub 我配置的是 Claude Opus 4.8**
 
@@ -151,7 +151,7 @@ Base URL: https://api.jiekou.ai/openai
 
 传送门👉🏻：[点击注册，可以获得3刀体验金](https://jiekou.ai/referral?invited_code=NOWP0Y)
 
-![图像](https://pbs.twimg.com/media/HJ4zm0Ba0AAMobH?format=jpg&name=large)
+![图像](articles/assets/ext-832dc86cee18/ext-005.jpg)
 
 如果文章看完还是有疑问的，可以评论区留言，放心，我会解答🫤
 

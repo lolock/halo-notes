@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HIqgTikbYAAvxvs?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-001.jpg)
 
 上个月给一个客户定制了一套 Deep Research 系统，本质就是多 Agent，客户的报价 **12W**。
 
@@ -31,7 +31,7 @@ Agent 不一样。你问"今天北京天气怎么样"，Agent 自己调用天气
 
 **三是从反馈中调整**。Agent 调用工具后，会看结果是否符合预期。不符合就调整策略，再试一次。Agent 搜索"AI Agent 市场规模"，发现结果都是 2023 年的旧数据。它会调整关键词，改成"AI Agent 市场规模 2025"。
 
-![图像](https://pbs.twimg.com/media/HIqXFCPbwAAjlwB?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-002.jpg)
 
 **这三个能力组合起来，Agent 就能处理复杂任务。**
 
@@ -47,7 +47,7 @@ Agent 不一样。你问"今天北京天气怎么样"，Agent 自己调用天气
 
 **Agent 和 Workflow 的核心区别：Workflow 是你告诉 AI 怎么做，Agent 是 AI 自己决定怎么做。**
 
-![图像](https://pbs.twimg.com/media/HIqXK2DbEAAfK6d?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-003.jpg)
 
 从实战角度看，Agent 特别适合两类任务。
 
@@ -67,7 +67,7 @@ Agent 调整策略，改成搜索"AI tools launched in 2025"。这次找到了 S
 
 **整个过程就是不断尝试、调整、优化。不是一次性给答案，而是根据反馈调整策略。**
 
-![图像](https://pbs.twimg.com/media/HIqXP_6aoAA9amw?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-004.jpg)
 
 ## 4、为什么需要多个 Agent
 
@@ -89,7 +89,7 @@ Agent 调整策略，改成搜索"AI tools launched in 2025"。这次找到了 S
 
 更重要的是，**多 Agent 架构不是只为了快，而是为了扩展"可处理的信息量"。** 单个 Agent 的上下文窗口再大，也要把所有材料塞进一个脑子里。多个 Agent 可以把任务分散到独立的上下文窗口里，每个 Agent 只处理自己那一部分材料，最后再汇总。
 
-![图像](https://pbs.twimg.com/media/HIqXTtZb0AAjYqs?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-005.jpg)
 
 **但多 Agent 不是免费的。** 它会消耗更多 Token，发起更多工具调用，也更难调试。对普通问答来说，这完全是浪费。只有当任务本身足够复杂、结果价值足够高，才值得用多 Agent 换取更大的信息覆盖和更高的完成率。
 
@@ -107,7 +107,7 @@ Agent 调整策略，改成搜索"AI tools launched in 2025"。这次找到了 S
 
 这就是 Deep Research 的工作方式。编排模式的好处是分工明确，不会乱。主 Agent 可以控制全局，避免子 Agent 跑偏。坏处是主 Agent 需要很强的规划能力。如果主 Agent 规划错了，整个任务就失败了。
 
-![图像](https://pbs.twimg.com/media/HIqaL98bwAAxRXf?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-006.jpg)
 
 **自主模式就像一个创业团队，没有固定的老板，大家根据情况自己决定做什么。** 在多 Agent 系统里，每个 Agent 都是平等的，可以自己决定下一步做什么，也可以主动找其他 Agent 协作。
 
@@ -115,7 +115,7 @@ Agent 调整策略，改成搜索"AI tools launched in 2025"。这次找到了 S
 
 自主模式的好处是灵活，可以根据情况动态调整。不依赖单个主 Agent，更鲁棒。坏处是协调复杂，容易出现冲突。难以调试，不知道哪个 Agent 出了问题。
 
-![图像](https://pbs.twimg.com/media/HIqaOmbaAAAztt3?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-007.jpg)
 
 **目前，大部分多 Agent 系统用的是编排模式，因为更稳定、更容易控制。**
 
@@ -129,7 +129,7 @@ Agent 调整策略，改成搜索"AI tools launched in 2025"。这次找到了 S
 
 所以，**多 Agent 系统不能一上来就直接丢到生产环境。** 它需要沙箱测试、权限控制、错误处理、日志追踪和人工接管机制。Agent 越能自己行动，越要认真设计边界。
 
-![图像](https://pbs.twimg.com/media/HIqaSh8bYAAzift?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-008.jpg)
 
 ## 6、多 Agent 如何传递信息
 
@@ -141,7 +141,7 @@ Agent 调整策略，改成搜索"AI tools launched in 2025"。这次找到了 S
 
 这也是 Deep Research 类系统普遍会采用的做法。子 Agent 不应该把原始搜索结果一股脑丢回来，而应该返回经过筛选和压缩的发现。
 
-![图像](https://pbs.twimg.com/media/HIqXguRb0AAK30G?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-009.jpg)
 
 更进一步，可以让 Agent 用统一的格式传递信息。每个 Agent 返回的信息都包含：主题（这段信息讲的是什么）、关键发现（最重要的 3 个结论）、来源（信息来自哪个网页）。这样，下一个 Agent 可以快速理解信息的结构，不需要自己去提取。
 
@@ -157,7 +157,7 @@ Agent 调整策略，改成搜索"AI tools launched in 2025"。这次找到了 S
 
 如果 Agent 做一个复杂任务，上下文会越来越大。Agent 搜索了 50 个网页，每个网页 3000 字，光是搜索结果就 15 万字。加上对话历史、工具定义，很快就会逼近模型的上下文上限。即使没有真正超过上限，内容太多也会让模型抓不住重点。就像你的电脑内存还没爆，但程序已经开始卡。
 
-![图像](https://pbs.twimg.com/media/HIqXyFEawAAz1Ng?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-010.jpg)
 
 多 Agent 系统用三种方法解决上下文爆炸。
 
@@ -175,7 +175,7 @@ Agent 调整策略，改成搜索"AI tools launched in 2025"。这次找到了 S
 
 **Deep Research 是一个典型的多 Agent 系统，采用编排模式。** 举个例子，它有三个角色：主 Agent（Lead Researcher）负责理解用户的问题、拆解任务、创建子 Agent、整合子 Agent 的结果、生成最终报告。子 Agent（Sub-Agent）负责执行具体的搜索任务，每个子 Agent 负责一个子主题，子 Agent 之间并行工作，互不干扰。引用 Agent（Citation Agent）负责给报告添加引用，确保每个结论都有来源。
 
-![图像](https://pbs.twimg.com/media/HIqYXvba4AAolHq?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-011.jpg)
 
 工作流程分六步。
 
@@ -209,7 +209,7 @@ Deep Research 有几个关键设计。**子 Agent 只返回总结，不返回原
 
 **三是人工评估。** 让真人测试 Agent，找出自动化评估发现不了的问题。比如 Deep Research 类产品很容易优先引用 SEO 优化过的内容农场，而不是权威报告、论文或一手资料。这个问题自动化评估不一定能发现，因为内容农场的文字"看起来"也很完整。
 
-![图像](https://pbs.twimg.com/media/HIqZ_5ma8AARGDC?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-012.jpg)
 
 **真正迭代 Agent 系统，主要优化三个方向。**
 
@@ -237,7 +237,7 @@ Deep Research 有几个关键设计。**子 Agent 只返回总结，不返回原
 
 现在的多 Agent 系统，通常在几分钟到几十分钟内完成任务。未来，Agent 可能会处理更长时间跨度的任务。你让 Agent 帮你"持续追踪 AI 行业的最新动态"，Agent 可以每天自动搜索新闻、整理报告，持续几个月。这需要更强的记忆管理能力。Agent 需要记住"上周我搜索了什么"，避免重复工作。
 
-![图像](https://pbs.twimg.com/media/HIqY0VoawAAcMWy?format=jpg&name=large)
+![图像](articles/assets/ext-e47c146d79ee/ext-013.jpg)
 
 现在的多 Agent 系统，主要用于调研和搜索。未来，多 Agent 可能会用于更多场景。
 

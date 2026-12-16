@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HKrkPAZawAAoCCi?format=jpg&name=large)
+![图像](articles/assets/ext-f96d382fa3fa/ext-001.jpg)
 
 ## 有什么区别
 

@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HHOT0grbkAA-dHu?format=jpg&name=large)
+![图像](articles/assets/ext-9f021b5f27b3/ext-001.jpg)
 
 每天刷那么多信息，有用的记不住、存不下、找不到。
 
@@ -21,7 +21,7 @@
 
 只要你有一个 Cloudflare 账号，就相当于拥有了一个全栈的云端机房。我们这条“流水线”会用到它家的 5 个核心服务：
 
-![图像](https://pbs.twimg.com/media/HHOQSmybIAAGV4W?format=jpg&name=large)
+![图像](articles/assets/ext-9f021b5f27b3/ext-002.jpg)
 
 用人话解释一下它们的分工：
 
@@ -84,11 +84,11 @@ export default {
 
 Cloudflare 后台 - Worker 定时触发
 
-![图像](https://pbs.twimg.com/media/HHOQb6JakAEXhzI?format=jpg&name=large)
+![图像](articles/assets/ext-9f021b5f27b3/ext-003.jpg)
 
 手动触发流水线结果
 
-![图像](https://pbs.twimg.com/media/HHOQf8GaEAAHe8-?format=png&name=large)
+![图像](articles/assets/ext-9f021b5f27b3/ext-004.png)
 
 ## Step 2：用 Workers AI 做摘要、翻译、分类
 
@@ -176,7 +176,7 @@ async function saveToStorage(article, env) {
 
 R2 原始 JSON 数据
 
-![图像](https://pbs.twimg.com/media/HHOQso0bgAAHHhr?format=png&name=large)
+![图像](articles/assets/ext-9f021b5f27b3/ext-005.png)
 
 ## Step 4：用 D1 存文章、链接、标签
 
@@ -239,11 +239,11 @@ async function saveToDatabase(article, aiResult, env) {
 
 Cloudflare 后台 - D1 数据表
 
-![图像](https://pbs.twimg.com/media/HHOQ3fFbsAAGCow?format=png&name=large)
+![图像](articles/assets/ext-9f021b5f27b3/ext-006.png)
 
 D1 数据接口返回
 
-![图像](https://pbs.twimg.com/media/HHOQ55UbAAAePku?format=jpg&name=large)
+![图像](articles/assets/ext-9f021b5f27b3/ext-007.jpg)
 
 ## Step 5：用 Pages 展示成公开网站
 
@@ -298,7 +298,7 @@ export async function onRequest(context) {
 
 最终展示页
 
-![图像](https://pbs.twimg.com/media/HHOQ9_tbsAAtfxF?format=jpg&name=large)
+![图像](articles/assets/ext-9f021b5f27b3/ext-008.jpg)
 
 ## 免费额度到底够不够用？
 
@@ -306,7 +306,7 @@ export async function onRequest(context) {
 
 我们来算笔账。假设你搞的这个周刊，每天自动抓取 **50 篇** 文章进行 AI 翻译和总结，你的前端页面每天有 **1000 次** 访问。
 
-![图像](https://pbs.twimg.com/media/HHORDvoagAAkEoq?format=jpg&name=large)
+![图像](articles/assets/ext-9f021b5f27b3/ext-009.jpg)
 
 结论很明确：**只要你不拿它做商业级别的大型爬虫，对于个人或者小团队的内容流自动化，Cloudflare 的免费套餐通常已经足够起步。真正上线前，还是建议按自己的抓取频率、AI 输出长度和访问量重新算一遍。**
 

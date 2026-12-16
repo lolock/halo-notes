@@ -20,7 +20,7 @@ Today we're releasing Foundation Models framework support for Claude through a n
 
 <!-- /bilingual:section -->
 
-![Claude Foundation Models framework illustration](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a26f71ab79bc169ff9bdec4_8dfc12d1.png)
+![Claude Foundation Models framework illustration](articles/assets/ext-efc142dae646/ext-001.png)
 
 ## 原生模型与 Claude 协作 / Native models and Claude working together
 
@@ -58,7 +58,7 @@ The Foundation Models framework already powers a range of intelligent on-device 
 
 <!-- /bilingual:section -->
 
-![Claude Foundation Models workflow illustration](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a26f71ab79bc169ff9bdec1_7c4a5aaf.png)
+![Claude Foundation Models workflow illustration](articles/assets/ext-efc142dae646/ext-002.png)
 
 ## 分步选择合适的模型 / Choosing the right model at each step
 

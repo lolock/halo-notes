@@ -56,7 +56,7 @@ It’s [available today](https://github.com/anthropics/commerce-agents), with [l
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a95f44f1757be75a0616bd0_demo-retail.webp)
+![](articles/assets/ext-64a3ae0f8a44/ext-001.webp)
 
 ACME 零售示例中运行的购物智能体 / The shopping agent running in the ACME retail example
 
@@ -160,7 +160,7 @@ When the agent proactively suggests a change, a person approves it before anythi
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a972d45795f7bbae7ce272f_Retail%20%E2%80%94%20Merchant%20workspace.png)
+![](articles/assets/ext-64a3ae0f8a44/ext-002.png)
 
 ## 受到整个行业的信赖 / Trusted across the industry
 

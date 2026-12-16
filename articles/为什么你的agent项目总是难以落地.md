@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJF0VK4WIAAAJgE?format=jpg&name=large)
+![图像](articles/assets/ext-ba61a4b0d2ae/ext-001.jpg)
 
 绝大部分agent项目在拿到业务正反馈之前，就被耗死在了手搓agent harness这些基础设施上
 
@@ -61,7 +61,7 @@ LLM、agent harness、agent这三者之间的关系是什么；为什么此刻�
 
 放到agent世界里也一样。一个销售agent和一个客服agent，可能底层用同一个Claude，跑在同一种harness上。但它们的产品形态、业务逻辑、领域prompt、连接的CRM或工单系统，这些“职业差异”，才最终决定了它们能否为用户提供价值。
 
-![图像](https://pbs.twimg.com/media/HJFzV3BWcAAum5R?format=jpg&name=large)
+![图像](articles/assets/ext-ba61a4b0d2ae/ext-002.jpg)
 
 这三层一拆开，你会发现一个非常常见的误解：
 
@@ -169,7 +169,7 @@ AI行业在大模型能力提升速度放缓的情况下，都发现了agent har
 
 既要懂业务，又要懂基础设施。
 
-![图像](https://pbs.twimg.com/media/HJFzKpsWIAA_hoB?format=jpg&name=large)
+![图像](articles/assets/ext-ba61a4b0d2ae/ext-003.jpg)
 
 讲到这里，开头那个问题就变成了一个更大问题的切片。
 

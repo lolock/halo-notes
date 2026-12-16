@@ -50,7 +50,7 @@ When code is no longer the bottleneck and the build phase runs faster than the t
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8739a1b934ffe55bfc9715_44592f18.png)
+![](articles/assets/ext-b9edf5ebbe01/ext-001.png)
 
 ## 安全瓶颈与转型必要性 / Security bottlenecks and the need for transformation
 
@@ -108,7 +108,7 @@ You'll also hear this shift called the agentic SDLC, the AI SDLC, or simply agen
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8858c2eccce183e7553cf2_53b010df.png)
+![](articles/assets/ext-b9edf5ebbe01/ext-002.png)
 
 ### AI 原生 SDLC 六个阶段的转变 / The shifts across the six stages of an AI-native SDLC
 
@@ -178,7 +178,7 @@ First, you prompt each step by hand with the end state being a loop in which eac
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8855c75344623fc81efcb8_5d5a3c05.png)
+![](articles/assets/ext-b9edf5ebbe01/ext-003.png)
 
 ## 捕获为意图 / Capture as intent
 
@@ -812,7 +812,7 @@ Incidents are not the only work Claude Tag picks up. Tagged on a ticket over MCP
 
 <!-- /bilingual:section -->
 
-![](https://cdn.prod.website-files.com/68a44d4040f98a4adf2207b6/6a8760aded54a2a8319cd5b9_fe6d780d.png)
+![](articles/assets/ext-b9edf5ebbe01/ext-004.png)
 
 ## 结束语 / Closing thoughts
 

@@ -5,7 +5,7 @@
 - X Article：有
 
 ---
-![图像](https://pbs.twimg.com/media/HJOnY3MbQAAT0D2?format=jpg&name=large)
+![图像](articles/assets/ext-229a45bf62dd/ext-001.jpg)
 
 > 声明：我不是设计师，也不是专业的前端，重构之后的设计也存在各种 UI UX 问题，一切都还是以我个人的评价能力来做的，不存在专业向的意见，只是想分享如何通过 vibe coding 的方式来做比较大的 UI 和架构的重构。**全文手打无AI，欢迎**大家评论区讨论，提供更多建议。[原文链接](https://leon7hao.com/posts/2026-05-26-how-to-vibe-ui)
 
@@ -34,13 +34,13 @@ Lody 由于底层技术栈和人力的原因，完全使用 Web 来统一构建�
 
 那么对于我的需求，我先让 codex 整理了当前代码库的所有有关移动端存在耦合的地方，把整理出来的放在一个文档中。
 
-![图像](https://pbs.twimg.com/media/HJOo6RmasAAgsKG?format=jpg&name=large)
+![图像](articles/assets/ext-229a45bf62dd/ext-002.jpg)
 
 先让 AI 做 plan 写 doc
 
 找出来大概 40 个文件的耦合。然后根据 codex 写的重构文档调整了一些细节，文件的分隔，命名，移动端的路由方式和移动端组件之类的。最后和 codex 进行一次对齐，确保理解了我的真实需求。
 
-![图像](https://pbs.twimg.com/media/HJOpKkBakAIP1JC?format=jpg&name=large)
+![图像](articles/assets/ext-229a45bf62dd/ext-003.jpg)
 
 现在这是一篇近一千行的计划文档，我们的任务也是需求比较大，我让 codex 进一步拆分这个大任务。
 
@@ -53,7 +53,7 @@ Lody 由于底层技术栈和人力的原因，完全使用 Web 来统一构建�
 3. 评估新的移动端组件，手势以及询问新的 UI 设计方案
 4. 测试可访问性、设备矩阵和渐进发布
 
-![图像](https://pbs.twimg.com/media/HJOpdGqbkAAkhTQ?format=jpg&name=large)
+![图像](articles/assets/ext-229a45bf62dd/ext-004.jpg)
 
 再根据每一阶段的具体需求和方案文档做一些 comment 讨论几轮，前一个阶段实现完了再讨论下一轮。lody 中就可以直接点开 diff 进行评论，很好用。codex 在做这些重构的时候，我们就可以去设计新版的 UI 了。
 
@@ -61,17 +61,17 @@ Lody 由于底层技术栈和人力的原因，完全使用 Web 来统一构建�
 
 不是设计师的话就先不用考虑美不美的事情，为你的功能服务，让人能看得过去，整体规规矩矩的是第一要务。自己不会设计，但总归是用过很多软件，很多被设计师设计过的软件。不懂设计语言设计系统，不知道该怎么交互的时候就去看别的软件。但不能光看，要主动分析为什么会这样设计。前提你看的是好软件。 对于 Lody 这次重新设计难度还好，因为功能都是已有的功能，自己又是自己软件的用户。那么在对这样的有限集去做考虑的时候就可以简单地带入用户视角，一进来希望看到什么，哪些是最热的路径，哪些功能希望是最快被触达的，哪些可以增加层级做更明确且符合直觉的区分。这一步是最需要花费时间多多考虑的。 大概考虑好之后脑子里就有了几个蓝图，大概的结构。我就拿 iPad 去把所有的主要的界面和组件画了出来。
 
-![图像](https://pbs.twimg.com/media/HJOps7YagAAB6cL?format=jpg&name=large)
+![图像](articles/assets/ext-229a45bf62dd/ext-005.jpg)
 
 iPad 手稿
 
 有了草稿之后现在还只能表达想要的内容和布局，但是没有样式和风格。这时候就可以将草稿发给 codex 并且告诉它你大概想要的风格去模拟真机的渲染图。
 
-![图像](https://pbs.twimg.com/media/HJOqm8Xb0AAdvT5?format=jpg&name=large)
+![图像](articles/assets/ext-229a45bf62dd/ext-006.jpg)
 
 拿着手稿让 Codex 生图
 
-![图像](https://pbs.twimg.com/media/HJOqqHwaUAACOZg?format=jpg&name=large)
+![图像](articles/assets/ext-229a45bf62dd/ext-007.jpg)
 
 手稿和生图对比
 
@@ -89,11 +89,11 @@ iPad 手稿
 
 让 Opus 复原渲染图时就可以从上到下描述一遍当前图上的所有的组件，它是什么它的功能是什么你希望的交互效果是什么。
 
-![图像](https://pbs.twimg.com/media/HJOtlWNaYAAOwDc?format=jpg&name=large)
+![图像](articles/assets/ext-229a45bf62dd/ext-008.jpg)
 
 第一遍 AI 应该只能复现个大概，很多地方会有偏差，先看一下大概的架构和主题风格是不是你想要的，然后有出入的地方就需要一点一点继续磨，就全看个人对细节的把控了。
 
-![图像](https://pbs.twimg.com/media/HJOtxWJaAAAFT8u?format=jpg&name=large)
+![图像](articles/assets/ext-229a45bf62dd/ext-009.jpg)
 
 磨~磨~磨~
 
