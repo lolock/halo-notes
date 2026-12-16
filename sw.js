@@ -6,7 +6,8 @@ const STATIC_CACHE = 'halo-static-v2';
 const PAGES_CACHE = 'halo-pages-v2';
 const MEDIA_CACHE = 'halo-media-v2';
 const VALID_CACHES = new Set([STATIC_CACHE, PAGES_CACHE, MEDIA_CACHE]);
-const MAX_CACHE_ENTRIES = 250;
+const MAX_PAGE_ENTRIES = 250;
+const MAX_MEDIA_ENTRIES = 500;
 
 function cacheKeyFor(url) {
   return url.origin + url.pathname + (url.searchParams.has('v') ? '?v=' + url.searchParams.get('v') : '');
@@ -94,10 +95,10 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // 2. Versioned static assets (/assets/*?v=...) & optimized media (/articles/thumbs/, /articles/opt/): Cache-First
+  // 2. Versioned static assets (/assets/*?v=...) & local images: Cache-First
   const isVersionedAsset = path.includes('/assets/') && url.searchParams.has('v');
-  const isOptMedia = path.includes('/articles/thumbs/') || path.includes('/articles/opt/');
-  if (isVersionedAsset || isOptMedia) {
+  const isLocalImage = /(?:^|\/)(?:articles\/(?:thumbs|opt|assets)|visuals)\/.+\.(?:webp|jpe?g|png|gif|avif|svg)$/i.test(path);
+  if (isVersionedAsset || isLocalImage) {
     const targetCache = isVersionedAsset ? STATIC_CACHE : MEDIA_CACHE;
     const key = cacheKeyFor(url);
     event.respondWith(
@@ -107,7 +108,7 @@ self.addEventListener('fetch', event => {
           return fetch(request).then(res => {
             if (res && res.ok) {
               cache.put(key, res.clone()).then(() => {
-                if (targetCache === MEDIA_CACHE) trimCache(MEDIA_CACHE, MAX_CACHE_ENTRIES);
+                if (targetCache === MEDIA_CACHE) trimCache(MEDIA_CACHE, MAX_MEDIA_ENTRIES);
               }).catch(() => {});
             }
             return res;
@@ -134,7 +135,7 @@ self.addEventListener('fetch', event => {
           const networkFetch = fetch(request).then(res => {
             if (res && res.ok) {
               return cache.put(key, res.clone())
-                .then(() => trimCache(PAGES_CACHE, MAX_CACHE_ENTRIES))
+                .then(() => trimCache(PAGES_CACHE, MAX_PAGE_ENTRIES))
                 .catch(() => {})
                 .then(() => res);
             }

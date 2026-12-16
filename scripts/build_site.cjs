@@ -216,6 +216,8 @@ function renderArticle({template, markdown, metadata = {}, file, siteUrl = DEFAU
       if (idx === 0) {
         img.setAttribute('fetchpriority', 'high');
         img.removeAttribute('loading');
+      } else if (idx < 3) {
+        img.removeAttribute('loading');
       } else {
         img.setAttribute('loading', 'lazy');
       }

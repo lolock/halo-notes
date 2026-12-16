@@ -219,7 +219,7 @@ const message = "<script> & 中文";
     fs.writeFileSync(path.join(ssrFix, 'articles/assets/demo/second.png'), pngBuf);
     fs.writeFileSync(path.join(ssrFix, 'articles/opt/assets/demo/hero.webp'), webpBuf);
     fs.writeFileSync(path.join(ssrFix, 'articles/thumbs/assets/demo/hero.webp'), webpBuf);
-    fs.writeFileSync(path.join(ssrFix, 'articles/first.md'), '# First Article\n\n![Hero](articles/assets/demo/hero.jpg)\n\n![Second](articles/assets/demo/second.png)\n');
+    fs.writeFileSync(path.join(ssrFix, 'articles/first.md'), '# First Article\n\n![Hero](articles/assets/demo/hero.jpg)\n\n![Second](articles/assets/demo/second.png)\n\n![Third](articles/assets/demo/second.png)\n\n![Fourth](articles/assets/demo/second.png)\n');
     fs.writeFileSync(path.join(ssrFix, 'articles/older.md'), '# Older Article\n\nBody text.\n');
     fs.writeFileSync(path.join(ssrFix, 'articles.json'), JSON.stringify([
       {file: 'articles/older.md', title: 'Older Article', category: '技术', date: '2026-01-01', summary: 'Older'},
@@ -232,7 +232,7 @@ const message = "<script> & 中文";
     const firstPageHtml = fs.readFileSync(path.join(out1, 'read/first.html'), 'utf8');
     const firstDom = new JSDOM(firstPageHtml);
     const firstImgs = [...firstDom.window.document.querySelectorAll('#content img')];
-    check(firstImgs.length === 2, 'both inline images rendered');
+    check(firstImgs.length === 4, 'all four inline images rendered');
     check(firstImgs[0].getAttribute('width') === '640' && firstImgs[0].getAttribute('height') === '480', 'first image has width/height');
     check(firstImgs[0].getAttribute('decoding') === 'async', 'first image has decoding=async');
     check(firstImgs[0].getAttribute('fetchpriority') === 'high' && !firstImgs[0].hasAttribute('loading'), 'first image has fetchpriority=high without loading=lazy');
@@ -240,7 +240,8 @@ const message = "<script> & 中文";
     check(firstImgs[0].parentElement.querySelector('source[type="image/webp"]')?.getAttribute('srcset') === '../articles/opt/assets/demo/hero.webp', 'picture source points to opt WebP');
     check(firstImgs[0].getAttribute('src') === '../articles/assets/demo/hero.jpg', 'img src stays original fallback');
     check(firstImgs[1].getAttribute('width') === '320' && firstImgs[1].getAttribute('height') === '240', 'second image has width/height');
-    check(firstImgs[1].getAttribute('loading') === 'lazy', 'second image has loading=lazy');
+    check(!firstImgs[1].hasAttribute('loading') && !firstImgs[2].hasAttribute('loading'), 'top-3 images omit loading=lazy');
+    check(firstImgs[3].getAttribute('loading') === 'lazy', 'fourth image (idx >= 3) has loading=lazy');
     check(firstImgs[1].parentElement.tagName !== 'PICTURE', 'second image without opt WebP is not wrapped in <picture>');
     firstDom.window.close();
 
@@ -276,6 +277,7 @@ const message = "<script> & 中文";
     check(sw1.includes('./index.html') && sw1.includes('./assets/home.js?v='), 'sw.js precache includes index and versioned assets');
     check(sw1.includes('halo-pages-v2'), 'sw.js uses stable halo-pages-v2 cache name');
     check(sw1.includes('ignoreVary: true'), 'sw.js uses ignoreVary: true for Safari Vary compatibility');
+    check(sw1.includes('MAX_MEDIA_ENTRIES = 500') && sw1.includes('articles\\/(?:thumbs|opt|assets)|visuals'), 'sw.js caches local articles/assets and visuals images with 500 cap');
 
     // Second run determinism
     buildSite({root: ssrFix});

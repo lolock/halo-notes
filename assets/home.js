@@ -519,6 +519,36 @@ function settleStagePosition(seq, position) {
   }));
 }
 
+let stageImgObserver = null;
+function enhanceStageImages(rootEl) {
+  if (!rootEl) return;
+  if (stageImgObserver) { stageImgObserver.disconnect(); stageImgObserver = null; }
+  const imgs = [...rootEl.querySelectorAll('img')];
+  for (const img of imgs) {
+    if (!img.complete) {
+      img.classList.add('img-loading');
+      const reveal = () => img.classList.remove('img-loading');
+      img.addEventListener('load', reveal, {once: true});
+      img.addEventListener('error', reveal, {once: true});
+      setTimeout(reveal, 1500);
+    }
+  }
+  if ('IntersectionObserver' in window) {
+    const lazyImgs = imgs.filter(img => img.getAttribute('loading') === 'lazy');
+    if (lazyImgs.length) {
+      stageImgObserver = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const img = entry.target;
+          img.loading = 'eager';
+          stageImgObserver.unobserve(img);
+        }
+      }, {root: stage || null, rootMargin: '1400px 0px'});
+      for (const img of lazyImgs) stageImgObserver.observe(img);
+    }
+  }
+}
+
 function adoptSSRStage(a) {
   if (!stageContent || !stageContent.dataset.ssrFile) return false;
   if (stageContent.dataset.ssrFile !== a.file || !stageContent.childNodes.length) {
@@ -534,6 +564,7 @@ function adoptSSRStage(a) {
   stageArticle = a;
   const savedPosition = readPosition(a);
   restoreStagePosition(seq, savedPosition);
+  enhanceStageImages(stageContent);
   settleStagePosition(seq, savedPosition);
   document.title = homeTitle(a) + ' - Halo Notes';
   markRead(a);
@@ -545,6 +576,7 @@ function adoptSSRStage(a) {
 function applyStageContent(seq, a, parsed, savedPosition) {
   if (seq !== loadSeq) return;
   stageContent.innerHTML = parsed.innerHTML;
+  enhanceStageImages(stageContent);
   homeShell.dataset.hasArticle = 'true';
   stageArticle = a;
   // Old content stays on screen until this swap, so switching never flashes
