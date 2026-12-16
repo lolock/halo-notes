@@ -92,6 +92,64 @@ def verify_build(files, site, index, output):
             atomic_json(record, data)
     return evidence
 
+
+def _pillow_available():
+    try:
+        import PIL  # noqa: F401
+        from PIL import Image  # noqa: F401
+        return True
+    except ImportError:
+        return False
+
+
+def _snapshot_media_derivatives(root):
+    snap = {}
+    for subdir in ('articles/thumbs', 'articles/opt'):
+        base = root / subdir
+        if not base.exists():
+            continue
+        for p in base.rglob('*'):
+            if p.is_file():
+                st = p.stat()
+                snap[p.relative_to(root)] = (st.st_mtime_ns, st.st_size)
+    return snap
+
+
+def generate_media_derivatives(root=None):
+    """Run optimize_media.py to generate WebP cover/inline derivatives.
+
+    Returns (created, modified) lists of repo-relative Path objects.
+    Skips cleanly and returns ([], []) when Pillow is unavailable.
+    """
+    base = ROOT if root is None else Path(root).resolve()
+    if not _pillow_available():
+        return [], []
+    before = _snapshot_media_derivatives(base)
+    script = Path(__file__).resolve().parent / 'optimize_media.py'
+    result = subprocess.run(
+        [sys.executable, str(script), '--root', str(base)],
+        cwd=base,
+        text=True,
+        capture_output=True,
+    )
+    after = _snapshot_media_derivatives(base)
+    created = sorted(rel for rel in after if rel not in before)
+    modified = sorted(rel for rel in after if rel in before and after[rel] != before[rel])
+    if result.returncode != 0:
+        combined = (result.stdout or '') + (result.stderr or '')
+        if 'PIL' in combined or 'Pillow' in combined:
+            for rel in created:
+                target = base / rel
+                if target.is_file():
+                    target.unlink()
+            return [], []
+        for rel in created:
+            target = base / rel
+            if target.is_file():
+                target.unlink()
+        raise RuntimeError(f'{script} failed:\n{combined}')
+    return created, modified
+
 def publish(bundle):
     bundle = Path(bundle).resolve(); item = json.loads((bundle / 'entry.json').read_text())
     # Stamp the day the piece lands on the site: the catalog orders by this, so a
@@ -145,8 +203,27 @@ def publish(bundle):
             manifest.update(status='validation_failed', error=str(error)); atomic_json(receipt, manifest)
             raise
         manifest['status'] = 'validated'; atomic_json(receipt, manifest)
-        run('git', 'add', '--', 'articles.json', *map(str, allowed))
-        run('git', 'commit', '-m', '发布文章：' + item['title'])
+        created_derivatives = []
+        try:
+            created_derivatives, modified_derivatives = generate_media_derivatives(ROOT)
+            derivative_files = created_derivatives + modified_derivatives
+            if derivative_files:
+                manifest['derivatives'] = [p.as_posix() for p in derivative_files]
+            run('git', 'add', '--', 'articles.json', *map(str, allowed), *map(str, derivative_files))
+            run('git', 'commit', '-m', '发布文章：' + item['title'])
+        except Exception as error:
+            for rel in created_derivatives:
+                target = ROOT / rel
+                if target.is_file():
+                    target.unlink()
+            for rel in allowed:
+                target = ROOT / rel
+                if target.is_file() and digest(target) == manifest['files'][str(rel)]:
+                    target.unlink()
+            if (ROOT / 'articles.json').read_bytes() == prepared_index:
+                (ROOT / 'articles.json').write_bytes(original_index)
+            manifest.update(status='publish_failed', error=str(error)); atomic_json(receipt, manifest)
+            raise
         manifest.update(status='committed', commit=run('git', 'rev-parse', 'HEAD')); atomic_json(receipt, manifest)
         run('git', 'push', 'https-push', 'HEAD:main')
         manifest['status'] = 'pushed'; atomic_json(receipt, manifest)

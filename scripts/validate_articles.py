@@ -21,7 +21,7 @@ import json
 import re
 from datetime import datetime
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Dict, List, Set, Tuple
 from halo_common import source_key, article_path, local_targets
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,6 +31,76 @@ DEFAULT_JSON = ROOT / "articles.json"
 REQUIRED_JSON_KEYS = {"title", "file", "date", "published_at", "source", "summary", "quality", "cover", "category"}
 REQUIRED_HEADER_MARKERS = ["- 原始链接：", "- 作者：", "- 发布时间："]
 MARKDOWN_IMAGE_RE = re.compile(r"!\[[^\]]*\]\(([^)\s]+)")
+EXTERNAL_MD_IMAGE_RE = re.compile(
+    r"!\[[^\]]*\]\(\s*(?:<([^>]+)>|([^)\s]+))(?:\s+[\"'][^\"']*[\"'])?\s*\)"
+)
+EXTERNAL_HTML_IMG_RE = re.compile(
+    r"<img\b[^>]*?\bsrc\s*=\s*(?:\"([^\"]+)\"|'([^']+)')" ,
+    re.IGNORECASE,
+)
+FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
+
+
+def _is_remote_url(url: str) -> bool:
+    lower = url.strip().lower()
+    return lower.startswith(("http://", "https://", "//"))
+
+
+def find_external_body_images(text: str) -> List[str]:
+    """Scan Markdown outside fenced code blocks for remote image URLs."""
+    urls: List[str] = []
+    in_fence = False
+    fence_char = ""
+    fence_len = 0
+
+    for line in text.splitlines():
+        fence_match = FENCE_RE.match(line)
+        if fence_match:
+            marker = fence_match.group(1)
+            if not in_fence:
+                in_fence = True
+                fence_char = marker[0]
+                fence_len = len(marker)
+                continue
+            elif marker[0] == fence_char and len(marker) >= fence_len and not line[fence_match.end():].strip():
+                in_fence = False
+                fence_char = ""
+                fence_len = 0
+                continue
+        if in_fence:
+            continue
+
+        for m in EXTERNAL_MD_IMAGE_RE.finditer(line):
+            url = (m.group(1) or m.group(2) or "").strip()
+            if _is_remote_url(url):
+                urls.append(url)
+        for m in EXTERNAL_HTML_IMG_RE.finditer(line):
+            url = (m.group(1) or m.group(2) or "").strip()
+            if _is_remote_url(url):
+                urls.append(url)
+
+    return urls
+
+
+def load_external_image_exceptions(root: Path | None = None) -> Dict[str, Set[str]]:
+    """Load optional docs/external-image-exceptions.json."""
+    base = ROOT if root is None else root
+    exc_path = base / "docs" / "external-image-exceptions.json"
+    if not exc_path.is_file():
+        return {}
+    raw = json.loads(exc_path.read_text(encoding="utf-8"))
+    result: Dict[str, Set[str]] = {}
+    if isinstance(raw, dict):
+        for rel_path, entries in raw.items():
+            if not isinstance(entries, list):
+                continue
+            allowed: Set[str] = set()
+            for entry in entries:
+                if isinstance(entry, dict) and entry.get("url"):
+                    allowed.add(str(entry["url"]).strip())
+            key = normalize_file_path(str(rel_path))
+            result[key] = allowed
+    return result
 
 
 def parse_args() -> argparse.Namespace:
@@ -143,9 +213,10 @@ def check_json_items(items: List[Dict]) -> Tuple[List[str], List[str]]:
 def find_markdown_header_issues() -> Tuple[List[str], List[str]]:
     errors: List[str] = []
     warnings: List[str] = []
+    external_exceptions = load_external_image_exceptions(ROOT)
 
     for md_path in sorted(ARTICLES_DIR.glob("*.md")):
-        rel = str(md_path.relative_to(ROOT))
+        rel = md_path.relative_to(ROOT).as_posix()
         try:
             text = md_path.read_text(encoding="utf-8")
         except Exception as exc:
@@ -161,6 +232,11 @@ def find_markdown_header_issues() -> Tuple[List[str], List[str]]:
                     errors.append(f"{rel}: local resource not found: {target}")
         except ValueError as exc:
             errors.append(f"{rel}: {exc}")
+
+        allowed_external = external_exceptions.get(rel, set())
+        for url in find_external_body_images(text):
+            if url not in allowed_external:
+                errors.append(f"{rel}: body image must be local, not a remote URL: {url}")
 
         lines = text.splitlines()
         if not lines:
