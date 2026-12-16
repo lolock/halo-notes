@@ -1,5 +1,24 @@
 [
   {
+    "title": "如何用第一性原理解决任何问题：17 条实操法则 / How to Solve Any Problem with First Principles",
+    "file": "articles/如何用第一性原理解决任何问题：17 条实操法则.md",
+    "date": "2026-12-16",
+    "source": "https://x.com/hamburgerai/status/2133034986639143135",
+    "source_name": "X / 蛋黄堡（@Hamburgerai）",
+    "tags": [
+      "第一性原理",
+      "思维方式",
+      "中英双语"
+    ],
+    "category": "自我成长",
+    "quality": "A",
+    "summary": "蛋黄堡编译 BookNote 长文：第一性原理思维的 17 条实操法则与 5 个灵魂拷问——照抄 vs. 推理、事实 vs. 假设、五个为什么、拆解零件、最小可行版本、健身与转行两个实战重构案例，以及何时不用第一性原理。中英双语全文。",
+    "cover": "articles/assets/x-2133034986639143135/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-16"
+  },
+  {
     "title": "用 Claude Code 构建应用的十个心得 / How I use Claude Code to build apps",
     "file": "articles/用 Claude Code 构建应用的十个心得.md",
     "date": "2026-12-15",
