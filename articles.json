@@ -1,5 +1,26 @@
 [
   {
+    "title": "关于上下文压缩所知道的一切 / Everything I Know About Context Compression",
+    "file": "articles/x-2133118826011357482.md",
+    "date": "2026-12-16",
+    "category": "AI 工程",
+    "tags": [
+      "中英双语",
+      "上下文压缩",
+      "KV Cache",
+      "Agent 工程",
+      "X Article"
+    ],
+    "summary": "从滑动窗口、分块摘要到蹭缓存命中价的滚动压缩：一篇关于 LLM Agent 上下文压缩工程实践的中文长文，覆盖 KV cache 命中、压缩时机与失败降级。",
+    "cover": "articles/assets/x-2133118826011357482/cover.jpg",
+    "source": "https://x.com/chengyongru/status/2133118826011357482",
+    "source_name": "X / chengyongru（@chengyongru）",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "quality": "A",
+    "published_at": "2026-12-17"
+  },
+  {
     "title": "提示词、上下文、循环与工具链工程：智能体四层技术栈 / Context vs Prompt vs Loop vs Harness Engineering: The Four-Layer Agent Stack",
     "file": "articles/提示词、上下文、循环与工具链工程：智能体四层技术栈.md",
     "date": "2026-11-09",
