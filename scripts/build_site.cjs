@@ -540,7 +540,7 @@ function buildSite({root = ROOT, output = path.join(root, '_site'), siteUrl = DE
     if (fs.existsSync(swPath) && fs.statSync(swPath).isFile()) {
       const swTemplate = fs.readFileSync(swPath, 'utf8');
       const assetList = collectVersionedAssets(root);
-      const buildHash = sha256(articlesJsonText + swTemplate + assetList.join(',')).slice(0, 12);
+      const buildHash = sha256(swTemplate + assetList.join(',')).slice(0, 12);
       const precache = ['./', './index.html', './manifest.webmanifest', './assets/icon-192.png', ...assetList];
       const stampedSw = swTemplate
         .replace(/__HALO_BUILD_HASH__/g, buildHash)

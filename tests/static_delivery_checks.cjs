@@ -225,7 +225,7 @@ const message = "<script> & 中文";
       {file: 'articles/older.md', title: 'Older Article', category: '技术', date: '2026-01-01', summary: 'Older'},
       {file: 'articles/first.md', title: 'First Article', category: '设计', published_at: '2026-12-15', date: '2026-12-14', summary: 'Newest', cover: 'articles/assets/demo/hero.jpg'}
     ]));
-    fs.writeFileSync(path.join(ssrFix, 'sw.js'), "const BUILD_HASH = '__HALO_BUILD_HASH__';\nconst PRECACHE = '__HALO_PRECACHE__';\n");
+    fs.copyFileSync(path.join(ROOT, 'sw.js'), path.join(ssrFix, 'sw.js'));
 
     const run1 = buildSite({root: ssrFix});
     const out1 = run1.output;
@@ -274,6 +274,8 @@ const message = "<script> & 中文";
     const sw1 = fs.readFileSync(path.join(out1, 'sw.js'), 'utf8');
     check(!sw1.includes('__HALO_BUILD_HASH__') && !sw1.includes('__HALO_PRECACHE__'), 'sw.js placeholders replaced');
     check(sw1.includes('./index.html') && sw1.includes('./assets/home.js?v='), 'sw.js precache includes index and versioned assets');
+    check(sw1.includes('halo-pages-v2'), 'sw.js uses stable halo-pages-v2 cache name');
+    check(sw1.includes('ignoreVary: true'), 'sw.js uses ignoreVary: true for Safari Vary compatibility');
 
     // Second run determinism
     buildSite({root: ssrFix});

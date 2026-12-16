@@ -2,11 +2,15 @@
 const BUILD_HASH = '__HALO_BUILD_HASH__';
 const PRECACHE = '__HALO_PRECACHE__';
 
-const STATIC_CACHE = 'halo-static-' + BUILD_HASH;
-const PAGES_CACHE = 'halo-pages-' + BUILD_HASH;
-const MEDIA_CACHE = 'halo-media-' + BUILD_HASH;
+const STATIC_CACHE = 'halo-static-v2';
+const PAGES_CACHE = 'halo-pages-v2';
+const MEDIA_CACHE = 'halo-media-v2';
 const VALID_CACHES = new Set([STATIC_CACHE, PAGES_CACHE, MEDIA_CACHE]);
 const MAX_CACHE_ENTRIES = 250;
+
+function cacheKeyFor(url) {
+  return url.origin + url.pathname + (url.searchParams.has('v') ? '?v=' + url.searchParams.get('v') : '');
+}
 
 function trimCache(cacheName, maxEntries) {
   return caches.open(cacheName).then(cache =>
@@ -37,6 +41,10 @@ self.addEventListener('install', event => {
 });
 
 self.addEventListener('activate', event => {
+  const list = Array.isArray(PRECACHE) ? PRECACHE : [];
+  const scope = self.registration.scope;
+  const expectedPrecache = new Set(list.map(rel => cacheKeyFor(new URL(rel, scope))));
+
   event.waitUntil(
     caches.keys()
       .then(keys => Promise.all(
@@ -44,6 +52,16 @@ self.addEventListener('activate', event => {
           .filter(k => k.startsWith('halo-') && !VALID_CACHES.has(k))
           .map(k => caches.delete(k))
       ))
+      .then(() => caches.open(STATIC_CACHE).then(cache =>
+        cache.keys().then(reqs => Promise.all(
+          reqs.map(req => {
+            const u = new URL(req.url);
+            if (u.searchParams.has('v') && !expectedPrecache.has(cacheKeyFor(u))) {
+              return cache.delete(req);
+            }
+          })
+        ))
+      ).catch(() => {}))
       .then(() => self.clients.claim())
   );
 });
@@ -81,13 +99,14 @@ self.addEventListener('fetch', event => {
   const isOptMedia = path.includes('/articles/thumbs/') || path.includes('/articles/opt/');
   if (isVersionedAsset || isOptMedia) {
     const targetCache = isVersionedAsset ? STATIC_CACHE : MEDIA_CACHE;
+    const key = cacheKeyFor(url);
     event.respondWith(
       caches.open(targetCache).then(cache =>
-        cache.match(request).then(cached => {
+        cache.match(key, {ignoreVary: true}).then(cached => {
           if (cached) return cached;
           return fetch(request).then(res => {
             if (res && res.ok) {
-              cache.put(request, res.clone()).then(() => {
+              cache.put(key, res.clone()).then(() => {
                 if (targetCache === MEDIA_CACHE) trimCache(MEDIA_CACHE, MAX_CACHE_ENTRIES);
               }).catch(() => {});
             }
@@ -108,18 +127,21 @@ self.addEventListener('fetch', event => {
     || path.endsWith('/static-articles.json');
 
   if (isPageOrIndex) {
+    const key = cacheKeyFor(url);
     event.respondWith(
       caches.open(PAGES_CACHE).then(cache =>
-        cache.match(request).then(cached => {
+        cache.match(key, {ignoreVary: true}).then(cached => {
           const networkFetch = fetch(request).then(res => {
             if (res && res.ok) {
-              cache.put(request, res.clone())
+              return cache.put(key, res.clone())
                 .then(() => trimCache(PAGES_CACHE, MAX_CACHE_ENTRIES))
-                .catch(() => {});
+                .catch(() => {})
+                .then(() => res);
             }
             return res;
           }).catch(() => cached);
 
+          event.waitUntil(networkFetch);
           return cached || networkFetch;
         })
       )

@@ -53,7 +53,6 @@ const articleSlug = a => String(a.file || '').replace(/^articles\//, '').replace
 const ARTICLE_CACHE_MAX = 40;
 const articleCache = new Map();
 const inFlight = new Map();
-const warmedMobile = new Set();
 
 function cacheGet(key) {
   if (!articleCache.has(key)) return null;
@@ -725,25 +724,9 @@ function prefetchFromQueueEvent(e) {
   const a = articles.find(x => x.file === qi.dataset.file);
   if (a) prefetchArticle(a);
 }
-main.addEventListener('pointerover', e => {
-  if (isDesktop()) {
-    prefetchFromQueueEvent(e);
-    return;
-  }
-  const link = e.target.closest('.lead a, .story a');
-  if (!link || !link.href || warmedMobile.has(link.href)) return;
-  warmedMobile.add(link.href);
-  fetch(link.href, {priority: 'low'}).catch(() => {});
-}, {passive: true});
+main.addEventListener('pointerover', prefetchFromQueueEvent, {passive: true});
 main.addEventListener('focusin', prefetchFromQueueEvent, {passive: true});
 main.addEventListener('pointerdown', prefetchFromQueueEvent, {passive: true});
-main.addEventListener('touchstart', e => {
-  if (isDesktop()) return;
-  const link = e.target.closest('.lead a, .story a');
-  if (!link || !link.href || warmedMobile.has(link.href)) return;
-  warmedMobile.add(link.href);
-  fetch(link.href, {priority: 'low'}).catch(() => {});
-}, {passive: true});
 
 /* Plain clicks on a queue item read in place; modifier/middle clicks still
    open the real article page. */
@@ -1086,9 +1069,7 @@ window.addEventListener('touchend', () => {
 window.addEventListener('touchcancel', () => { if (!pullBusy) releasePull(); }, {passive: true});
 
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
-  }, {once: true});
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
 
 loadArticles();

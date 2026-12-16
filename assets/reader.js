@@ -201,21 +201,8 @@
     }
   }
 
-  let warmedCatalog = false;
-  function warmCatalog() {
-    if (warmedCatalog) return;
-    warmedCatalog = true;
-    try { fetch(new URL('index.html', siteRoot).href, {priority: 'low'}).catch(() => {}); } catch {}
-  }
-  document.querySelectorAll('.back, .topbar-back, a[href$="index.html"]').forEach(link => {
-    link.addEventListener('pointerenter', warmCatalog, {once: true, passive: true});
-    link.addEventListener('touchstart', warmCatalog, {once: true, passive: true});
-  });
-
   if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register(new URL('sw.js', siteRoot).href).catch(() => {});
-    }, {once: true});
+    navigator.serviceWorker.register(new URL('sw.js', siteRoot).href).catch(() => {});
   }
 
   if (el.dataset.rendered === 'true') {
