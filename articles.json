@@ -1,5 +1,25 @@
 [
   {
+    "title": "提示词、上下文、循环与工具链工程：智能体四层技术栈 / Context vs Prompt vs Loop vs Harness Engineering: The Four-Layer Agent Stack",
+    "file": "articles/提示词、上下文、循环与工具链工程：智能体四层技术栈.md",
+    "date": "2026-11-09",
+    "source": "https://x.com/beamnxw/status/2119806541821776215",
+    "source_name": "X / beamnxw（@beamnxw）",
+    "tags": [
+      "提示词工程",
+      "上下文工程",
+      "agent 工作流",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "提示词、上下文、循环、工具链是智能体工程的四层技术栈，各有不同的工作单元、失败模式和工具：提示词管消息措辞，上下文管每次调用的信息组装，循环管自治工作流的目标与验证，工具链管可靠的执行。文章配全套图示、层间交互实例和逐症状诊断表，并给出 2026 职业地图与学习路径。中英双语全文。",
+    "cover": "articles/assets/x-2119806541821776215/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-16"
+  },
+  {
     "title": "如何用第一性原理解决任何问题：17 条实操法则 / How to Solve Any Problem with First Principles",
     "file": "articles/如何用第一性原理解决任何问题：17 条实操法则.md",
     "date": "2026-12-16",
