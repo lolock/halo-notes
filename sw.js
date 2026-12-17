@@ -39,7 +39,10 @@ function networkFirst(cacheName, key, request) {
     }).catch(err => {
       return cache.match(key, {ignoreVary: true}).then(cached => {
         if (cached) return cached;
-        throw err;
+        return caches.open(STATIC_CACHE).then(sc => sc.match(key, {ignoreVary: true})).then(scCached => {
+          if (scCached) return scCached;
+          throw err;
+        });
       });
     })
   );

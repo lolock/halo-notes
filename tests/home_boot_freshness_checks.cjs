@@ -114,6 +114,10 @@ async function bootScenario({versionMatch}) {
   check(src.includes('lastRefresh < 5000'), 'visibilitychange throttle shortened to 5s');
   check(/swReg\.then\(reg => reg\.update\(\)\)/.test(src), 'foreground return nudges swReg.update()');
   check(src.includes('swReg = navigator.serviceWorker.register'), 'sw registration promise is captured for update()');
+  check(/addEventListener\(['"]controllerchange['"]/.test(src)
+    && /hadController\s*=\s*!!navigator\.serviceWorker\.controller/.test(src)
+    && /if\s*\(!hadController\)\s*\{\s*hadController\s*=\s*true;\s*return;\s*\}\s*\n\s*refreshIndex\(\{fresh:\s*true\}\)/.test(src),
+    'controllerchange refreshes index when an existing controller is replaced by a new SW');
 
   console.log(`home_boot_freshness_checks passed: ${assertions} assertions.`);
 })().catch(err => { console.error(err); process.exit(1); });

@@ -1109,6 +1109,11 @@ window.addEventListener('touchcancel', () => { if (!pullBusy) releasePull(); }, 
 
 let swReg = null;
 if ('serviceWorker' in navigator) {
+  let hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController) { hadController = true; return; }
+    refreshIndex({fresh: true});
+  });
   swReg = navigator.serviceWorker.register('./sw.js');
   swReg.catch(() => {});
 }

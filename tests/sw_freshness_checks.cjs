@@ -209,5 +209,16 @@ async function resolveAndBody(p) {
     check(await resolveAndBody(responsePromise) === 'FRESH_VERSION', 'catalog-version.json is Network-First');
   }
 
+  // 9. offline navigation to /index.html falls back to STATIC_CACHE precache when PAGES_CACHE misses
+  {
+    const precachedIndex = fakeResponse('PRECACHED_INDEX');
+    const sw = await loadServiceWorker({
+      networkResponder: () => Promise.reject(new Error('offline')),
+      seedCaches: {'halo-static-v2': {'https://halo.250315.xyz/index.html': precachedIndex}},
+    });
+    const {responsePromise} = sw.fireFetch('https://halo.250315.xyz/index.html', {mode: 'navigate'});
+    check(await resolveAndBody(responsePromise) === 'PRECACHED_INDEX', 'offline /index.html falls back to halo-static-v2 precache when halo-pages-v3 misses');
+  }
+
   console.log(`sw_freshness_checks passed: ${assertions} assertions.`);
 })().catch(err => { console.error(err); process.exit(1); });
