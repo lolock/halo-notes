@@ -1,5 +1,26 @@
 [
   {
+    "file": "articles/Cloudflare 从 0 到 1：域名、邮箱、存储、AI 一站式全攻略.md",
+    "title": "万字长文｜Cloudflare 从 0 到 1：域名、邮箱、存储、AI 一站式全攻略 / Cloudflare from 0 to 1: A One-Stop Guide to Domains, Email, Storage, and AI",
+    "summary": "继域名购买与建站教程之后，Punk 系统梳理 Cloudflare 的常用功能：DNS 记录、域名邮箱与验证码发信、Workers、R2/D1/KV 存储、HTTPS 与缓存、WAF/Turnstile 防护、Cron 定时任务、Workers AI/AI Search，以及 Tunnel 与 Access 内网穿透，每项都给出操作入口、步骤和可直接交给 AI 工具的提示词模板。",
+    "date": "2026-11-01",
+    "source": "https://x.com/adrianpunk115/status/2116848372854267963",
+    "source_name": "X / Adrian Punk（@AdrianPunk115）",
+    "source_language": "zh",
+    "category": "工具与配置",
+    "quality": "A",
+    "tags": [
+      "中英双语",
+      "Cloudflare",
+      "建站",
+      "Workers",
+      "AI 工具"
+    ],
+    "cover": "articles/assets/cloudflare-zero-to-one/cover.jpg",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-17"
+  },
+  {
     "file": "articles/学术版 Codex 快速完成文献综述.md",
     "title": "学术版 Codex 快速完成文献综述 / How to Finish a Literature Review Fast with an \"Academic Codex\"",
     "summary": "高校教师 Roxy 分享用\"学术版 Codex\"（YILA，底层为 Codex Agent）完成文献综述检索、精读与初稿写作的完整流程：先允许自己写个垃圾初稿，再用 Agent 十倍以上提效，把 60 分改到 80 分。",
