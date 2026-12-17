@@ -1,5 +1,26 @@
 [
   {
+    "title": "Palantir 发给新人的 1979 年即兴戏剧书 / Palantir gave new hires a 1979 theater book. Here is what's in it for FDEs",
+    "file": "articles/Palantir 发给新人的 1979 年即兴戏剧书.md",
+    "date": "2026-12-15",
+    "source": "https://x.com/ghanemzadeh/status/2132837935871299615",
+    "source_name": "X / Nasser Ghanemzadeh（@ghanemzadeh）",
+    "summary": "Palantir 曾给每位新人发 1979 年的即兴戏剧教材《Impro》。作者作为前瞻部署工程师（FDE）精读全书，提炼出地位游戏、跷跷板效应、主场意识、不辩护、接受前提与直白六个可迁移到客户工作的理念，并指出哪三分之一可以略过。中英双语对照。",
+    "category": "自我成长",
+    "tags": [
+      "X Article",
+      "Palantir",
+      "FDE",
+      "即兴戏剧",
+      "中英双语"
+    ],
+    "quality": "S",
+    "cover": "articles/assets/x-2132837935871299615/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-17"
+  },
+  {
     "title": "关于上下文压缩所知道的一切 / Everything I Know About Context Compression",
     "file": "articles/x-2133118826011357482.md",
     "date": "2026-12-16",
