@@ -959,6 +959,10 @@ async function loadArticles() {
         renderHome();
         onBreakpoint();
         upgradeFullIndex();
+        // The boot payload can come from a cached index.html, so verify it
+        // against catalog-version.json right away: same version is one tiny
+        // request and zero repaint, a newer catalog repaints in place.
+        refreshIndex({fresh: true});
         return;
       }
     } catch {}
@@ -1013,9 +1017,12 @@ async function refreshIndex({fresh = true, force = false} = {}) {
 
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState !== 'visible') return;
-  if (Date.now() - lastRefresh < 30000) return;
+  if (Date.now() - lastRefresh < 5000) return;
   lastRefresh = Date.now();
   refreshIndex();
+  // Nudge the service worker update check too, so a dormant iOS PWA picks up
+  // a new sw.js within minutes instead of the next cold start.
+  if (swReg) swReg.then(reg => reg.update()).catch(() => {});
 });
 // Back/forward cache restore: the page comes back exactly as it was left.
 window.addEventListener('pageshow', e => { if (e.persisted) refreshIndex(); });
@@ -1100,8 +1107,10 @@ window.addEventListener('touchend', () => {
 
 window.addEventListener('touchcancel', () => { if (!pullBusy) releasePull(); }, {passive: true});
 
+let swReg = null;
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').catch(() => {});
+  swReg = navigator.serviceWorker.register('./sw.js');
+  swReg.catch(() => {});
 }
 
 loadArticles();

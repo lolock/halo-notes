@@ -275,7 +275,7 @@ const message = "<script> & 中文";
     const sw1 = fs.readFileSync(path.join(out1, 'sw.js'), 'utf8');
     check(!sw1.includes('__HALO_BUILD_HASH__') && !sw1.includes('__HALO_PRECACHE__'), 'sw.js placeholders replaced');
     check(sw1.includes('./index.html') && sw1.includes('./assets/home.js?v='), 'sw.js precache includes index and versioned assets');
-    check(sw1.includes('halo-pages-v2'), 'sw.js uses stable halo-pages-v2 cache name');
+    check(sw1.includes('halo-pages-v3'), 'sw.js uses stable halo-pages-v3 cache name');
     check(sw1.includes('ignoreVary: true'), 'sw.js uses ignoreVary: true for Safari Vary compatibility');
     check(sw1.includes('MAX_MEDIA_ENTRIES = 500') && sw1.includes('articles\\/(?:thumbs|opt|assets)|visuals'), 'sw.js caches local articles/assets and visuals images with 500 cap');
 
