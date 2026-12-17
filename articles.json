@@ -1,5 +1,26 @@
 [
   {
+    "file": "articles/学术版 Codex 快速完成文献综述.md",
+    "title": "学术版 Codex 快速完成文献综述 / How to Finish a Literature Review Fast with an \"Academic Codex\"",
+    "summary": "高校教师 Roxy 分享用\"学术版 Codex\"（YILA，底层为 Codex Agent）完成文献综述检索、精读与初稿写作的完整流程：先允许自己写个垃圾初稿，再用 Agent 十倍以上提效，把 60 分改到 80 分。",
+    "date": "2026-12-17",
+    "source": "https://x.com/DrRabbitAI/status/2133423388316316122",
+    "source_name": "X / Roxy（@DrRabbitAI）",
+    "source_language": "zh",
+    "category": "自我成长",
+    "quality": "A",
+    "tags": [
+      "中英双语",
+      "AI 写作",
+      "文献综述",
+      "科研工作流",
+      "Agent"
+    ],
+    "cover": "articles/assets/yila-literature-review/cover.jpg",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-17"
+  },
+  {
     "title": "Palantir 发给新人的 1979 年即兴戏剧书 / Palantir gave new hires a 1979 theater book. Here is what's in it for FDEs",
     "file": "articles/Palantir 发给新人的 1979 年即兴戏剧书.md",
     "date": "2026-12-15",
