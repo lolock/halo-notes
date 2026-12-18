@@ -1,5 +1,26 @@
 [
   {
+    "file": "articles/如何用Codex绘制可编辑科研绘图？.md",
+    "title": "如何用Codex绘制可编辑科研绘图？/ How to Draw Editable Scientific Figures with Codex?",
+    "date": "2026-12-18",
+    "source": "https://x.com/drrabbitai/status/2133952259818135959",
+    "source_name": "X / DrRabbitAI Roxy（@drrabbitai）",
+    "tags": [
+      "Codex",
+      "科研绘图",
+      "Skill",
+      "MCP",
+      "中英双语"
+    ],
+    "category": "AI 工程",
+    "quality": "A",
+    "summary": "兔教授 Roxy 实测两种用 Codex 绘制可编辑科研绘图的方法：方法一安装开源代码型 Skill（FigGenie-Skill），免费但纯代码画复杂实物偏简笔、自检耗时约 5 分钟；方法二配置 YILA 科研绘图 MCP，约 2 分钟连好，画布内支持识别改字、自动/手动拆层、一键转 SVG、导出 18 个独立文本框的可编辑 PPTX，但按积分计费。附按画面元素选方法的判断标准与三套可直接复制的绘图提示词模板（细胞机制、材料截面、技术路线图）。12 段 GIF 演示动图与 6 张对比截图全程对照。中文原文与英文对照。",
+    "cover": "articles/assets/codex-editable-science-figures/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-19"
+  },
+  {
     "title": "别再让网站裸奔了！零成本接入 Cloudflare，访问提速 40% / Stop Letting Your Website Run Naked: Connect Cloudflare for Free and Speed Up Access by 40%",
     "file": "articles/别再让网站裸奔了！零成本接入 Cloudflare 提速 40%.md",
     "date": "2026-12-18",
