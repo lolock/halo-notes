@@ -1,5 +1,26 @@
 [
   {
+    "file": "articles/AI 工程技能图谱.md",
+    "title": "AI 工程技能图谱 / The AI Engineering Skills Map",
+    "summary": "吴恩达基于对一万多份招聘启事、数十场专家与招聘经理访谈及调研数据的综合分析，提炼出 AI 工程最重要的四项技能：构建和部署 AI 应用、软件工程基础、使用编程智能体、塑造产品方向，并解释了为何持续学习的心态是这一切的底层。中英双语对照。",
+    "date": "2026-08-14",
+    "source": "https://x.com/andrewyng/status/2088302050706686198",
+    "source_name": "X / Andrew Ng（@AndrewYNg）",
+    "source_language": "en",
+    "category": "AI 工程",
+    "quality": "S",
+    "tags": [
+      "中英双语",
+      "AI 工程",
+      "技能图谱",
+      "吴恩达",
+      "职业发展"
+    ],
+    "cover": "articles/assets/x-2088302050706686198/cover.jpg",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-18"
+  },
+  {
     "file": "articles/Cloudflare 从 0 到 1：域名、邮箱、存储、AI 一站式全攻略.md",
     "title": "万字长文｜Cloudflare 从 0 到 1：域名、邮箱、存储、AI 一站式全攻略 / Cloudflare from 0 to 1: A One-Stop Guide to Domains, Email, Storage, and AI",
     "summary": "继域名购买与建站教程之后，Punk 系统梳理 Cloudflare 的常用功能：DNS 记录、域名邮箱与验证码发信、Workers、R2/D1/KV 存储、HTTPS 与缓存、WAF/Turnstile 防护、Cron 定时任务、Workers AI/AI Search，以及 Tunnel 与 Access 内网穿透，每项都给出操作入口、步骤和可直接交给 AI 工具的提示词模板。",
