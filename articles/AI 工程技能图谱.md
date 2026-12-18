@@ -1,7 +1,7 @@
 # AI 工程技能图谱 / The AI Engineering Skills Map
 
 - 原始链接：https://x.com/andrewyng/status/2088302050706686198
-- 作者：Andrew Ng（@AndrewYNg）
+- 作者：吴恩达（@AndrewYNg）
 - 发布时间：2026-08-14
 
 ---
