@@ -1,5 +1,26 @@
 [
   {
+    "title": "AI 的十倍加速，2027 将是大年 / AI 10X acceleration in 2027",
+    "file": "articles/AI 的十倍加速 2027.md",
+    "date": "2026-12-17",
+    "source": "https://x.com/eladgil/status/2133665154470683001",
+    "source_name": "X / Elad Gil（@eladgil）",
+    "tags": [
+      "AI 趋势",
+      "智能体",
+      "指数增长",
+      "X Article",
+      "中英双语"
+    ],
+    "category": "AI 与社会",
+    "quality": "S",
+    "summary": "投资人 Elad Gil 的年度观察：AI 能力指数增长而传播与扩散线性，制造了理解差与部署差；前沿员工与 median 员工的 AI 用量差距最高 17 倍；AI 公司两年内从零做到十亿美元收入；数学猜想、网络安全事件、药物发现线索全面提速。文章纵论指数型公司与线性公司、智能体蜂群、弱 RSI 与强 RSI、AI 治理、生物制药垂直整合、硬件设计加速、AI 品味与国家参与度等 24 个话题，12 张数据图表，中英双语。",
+    "cover": "articles/assets/ai-10x-2027/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-19"
+  },
+  {
     "file": "articles/如何用Codex绘制可编辑科研绘图？.md",
     "title": "如何用Codex绘制可编辑科研绘图？/ How to Draw Editable Scientific Figures with Codex?",
     "date": "2026-12-18",
