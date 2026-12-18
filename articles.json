@@ -1,5 +1,26 @@
 [
   {
+    "title": "别再让网站裸奔了！零成本接入 Cloudflare，访问提速 40% / Stop Letting Your Website Run Naked: Connect Cloudflare for Free and Speed Up Access by 40%",
+    "file": "articles/别再让网站裸奔了！零成本接入 Cloudflare 提速 40%.md",
+    "date": "2026-12-18",
+    "source": "https://x.com/ohmykkkkk/status/2133737032337997970",
+    "source_name": "X / MyNameIsK（@ohmykkkkk）",
+    "tags": [
+      "Cloudflare",
+      "CDN",
+      "网站加速",
+      "DNS",
+      "中英双语"
+    ],
+    "category": "工具与配置",
+    "quality": "A",
+    "summary": "11 年服务器运维工程师 K 的 Cloudflare 系列第一篇：面向小白的整域迁移实操教程。先用 curl 与 Lighthouse 测速留底，再把域名接入 Cloudflare Free 套餐并逐条核对 DNS（含 MX、SPF/DKIM/DMARC 邮件记录），回注册商换名称服务器、处理 DNSSEC，两端 HTTPS 就绪后开 Full (Strict) 与橙云代理，最后用相同方法复测并以 CF-Cache-Status 验证缓存命中。17 张控制台与注册商截图逐步对照。中文原文与英文对照。",
+    "cover": "articles/assets/cf-speedup/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-18"
+  },
+  {
     "file": "articles/AI 工程技能图谱.md",
     "title": "AI 工程技能图谱 / The AI Engineering Skills Map",
     "summary": "吴恩达基于对一万多份招聘启事、数十场专家与招聘经理访谈及调研数据的综合分析，提炼出 AI 工程最重要的四项技能：构建和部署 AI 应用、软件工程基础、使用编程智能体、塑造产品方向，并解释了为何持续学习的心态是这一切的底层。中英双语对照。",
