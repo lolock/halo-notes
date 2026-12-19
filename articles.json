@@ -1,5 +1,26 @@
 [
   {
+    "file": "articles/从零学习Agent上下文工程：从提示词到Transformer约束.md",
+    "title": "从零学习 Agent 上下文工程：从提示词到 Transformer 约束 / Learning Agent Context Engineering from Scratch: From Prompting to Transformer Constraints",
+    "date": "2026-12-18",
+    "source": "https://x.com/antiaivo/status/2133895635560771866",
+    "source_name": "X / 纳米AI（@antiaivo）",
+    "category": "AI 工程",
+    "quality": "S",
+    "tags": [
+      "中英双语",
+      "上下文工程",
+      "Agent",
+      "Transformer",
+      "X Article"
+    ],
+    "bilingual_format": "magazine-v1",
+    "source_language": "zh",
+    "summary": "纳米AI「从零学习 Agent 上下文工程」专题第一篇：对照 Anthropic 工程团队《Effective context engineering for AI agents》前半段，从面包店客服案例出发，讲透为什么上下文工程必不可少——Transformer 的 n² 成对计算、Softmax 归一化导致的注意力稀释、WQ/WK/WV 训练分布偏差与 RoPE 位置编码插值四道底层约束，最终收束到「最小高信噪比 token 集合」这一核心目标。中英双语对照。",
+    "cover": "articles/assets/x-2133895635560771866/cover.jpg",
+    "published_at": "2026-12-19"
+  },
+  {
     "title": "AI 的十倍加速，2027 将是大年 / AI 10X acceleration in 2027",
     "file": "articles/AI 的十倍加速 2027.md",
     "date": "2026-12-17",
