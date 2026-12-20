@@ -1,5 +1,26 @@
 [
   {
+    "file": "articles/会自我改进的GrokBot团队：8步打造每周变好的AI团队.md",
+    "title": "会自我改进的 GrokBot 团队：8 步打造每周都在变好的 AI Agent / Self-Improving GrokBot Team: Build AI Agents That Get Better Every Week in 8 Steps",
+    "date": "2026-12-18",
+    "source": "https://x.com/0xrafy/status/2133971218634035204",
+    "source_name": "X / 0xRafy（@0xRafy）",
+    "category": "Agent 实战",
+    "quality": "A",
+    "tags": [
+      "中英双语",
+      "Agent",
+      "自我改进",
+      "Grok Bot",
+      "X Article"
+    ],
+    "bilingual_format": "magazine-v1",
+    "source_language": "en",
+    "summary": "0xRafy 全文指南：把 Lauren（Grok Bot 构建者，月合并 11,000 PR、回滚率仅千分之五）的自我改进团队方法拆解为 8 个无代码步骤——三个 bot 分工（干活的 Scout、检查的 Checker、提炼纠正的 Dr. Eggbot）、把纠正变成共享 skill、真相地图与硬性规则、新旧 skill 对照 eval、周五 10 分钟学习循环、信任阶梯与 skill 删除纪律，附 17 个可直接复制的 prompt。中英双语对照。",
+    "cover": "articles/assets/x-2133971218634035204/cover.jpg",
+    "published_at": "2026-12-21"
+  },
+  {
     "file": "articles/从零学习Agent上下文工程：从提示词到Transformer约束.md",
     "title": "从零学习 Agent 上下文工程：从提示词到 Transformer 约束 / Learning Agent Context Engineering from Scratch: From Prompting to Transformer Constraints",
     "date": "2026-12-18",
