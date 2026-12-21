@@ -1,5 +1,27 @@
 [
   {
+    "title": "硕博论文开题焚诀：教你用 GPT 从零完成科研选题、研究设计和开题答辩（不限专业，附完整提示词） / Thesis Proposal Playbook: Using GPT to Go from Research Topic to Study Design and Proposal Defense from Scratch (Any Major, Full Prompt Included)",
+    "file": "articles/硕博论文开题焚诀：教你用 GPT 从零完成科研选题与开题答辩.md",
+    "date": "2026-11-26",
+    "source": "https://x.com/intimacylabx/status/2125904560011268269",
+    "source_name": "X / 弱智吧太守（@IntimacyLabX）",
+    "tags": [
+      "中英双语",
+      "X Article",
+      "GPT",
+      "提示词",
+      "科研开题",
+      "论文写作"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "一篇 X 长文《硕博论文开题焚诀》：把 GPT 改造成个人科研开题工作台，用七步走完真实文献检索、五个候选课题的百分制评分、研究逻辑链审查、跨专业研究方案适配、课题失败预演、整套开题材料生成与模拟答辩，文末附完整可复制提示词（含 14 个模块与 G0–G6 分阶段执行规则），并给出一份 5 万元预算、18 个月周期的肝癌治疗方向硕士开题实操案例。中英双语全文对照。",
+    "cover": "articles/assets/x-2125904560011268269/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-21"
+  },
+  {
     "title": "怎么让 Gemini 4 Neon 做出苹果风的 UI 动效 / How to Make Gemini 4 Neon Produce Apple-Style UI Motion",
     "file": "articles/怎么让 Gemini 4 Neon 做出苹果风的 UI 动效.md",
     "date": "2026-12-08",
