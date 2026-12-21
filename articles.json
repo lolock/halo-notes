@@ -1,5 +1,27 @@
 [
   {
+    "title": "怎么让 Gemini 4 Neon 做出苹果风的 UI 动效 / How to Make Gemini 4 Neon Produce Apple-Style UI Motion",
+    "file": "articles/怎么让 Gemini 4 Neon 做出苹果风的 UI 动效.md",
+    "date": "2026-12-08",
+    "source": "https://x.com/vaneailab/status/2130228591401251178",
+    "source_name": "X / 不叫韦恩（@VaneAILab）",
+    "tags": [
+      "中英双语",
+      "X Article",
+      "UI 动效",
+      "Gemini 4 Neon",
+      "苹果设计",
+      "提示词"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "summary": "作者用 Gemini 4 Neon 做苹果风 UI 动效视频的完整复盘：第一版堆满霓虹光晕、网格线、十字准星与 HUD 技术读数被否掉；第二版只改三句话——纯白与 iOS 浅灰交替、删掉装饰、换成真正的 iOS 控件，画面反而更贵。核心方法是先让模型学参考、把感觉写成数字规范（三档控件高度、8px 间距、按压 ω=16 ζ=0.6、悬停 X/Y 异频弹簧）、一个组件只配一个动词，并附三步可直接复制的提示词，以及自己核数字、先截关键帧再渲染、短反馈迭代等踩坑经验。中英双语全文。",
+    "cover": "articles/assets/x-2130228591401251178/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-21"
+  },
+  {
     "file": "articles/会自我改进的GrokBot团队：8步打造每周变好的AI团队.md",
     "title": "会自我改进的 GrokBot 团队：8 步打造每周都在变好的 AI Agent / Self-Improving GrokBot Team: Build AI Agents That Get Better Every Week in 8 Steps",
     "date": "2026-12-18",
