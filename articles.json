@@ -1,5 +1,28 @@
 [
   {
+    "title": "每次换 AI 都要重新自我介绍？用 Obsidian 和 3 个官方 skill，给所有 Agent 建一个共用记忆库 / Introducing Yourself to Every New AI? Build a Shared Memory Vault for All Your Agents with Obsidian and 3 Official Skills",
+    "file": "articles/每次换 AI 都要重新自我介绍？用 Obsidian 和 3 个官方 skill，给所有 Agent 建一个共用记忆库.md",
+    "date": "2026-12-21",
+    "source": "https://x.com/WillDiary95/status/2134944748167426403",
+    "source_name": "X / Will（@WillDiary95）",
+    "tags": [
+      "中英双语",
+      "X Article",
+      "Obsidian",
+      "个人知识库",
+      "AI Agent",
+      "skill",
+      "知识管理"
+    ],
+    "category": "知识管理",
+    "quality": "S",
+    "summary": "一位非 IT 普通用户复盘自己用 Obsidian 搭“共用记忆库”的真实做法：编号抽屉式目录 + 给 AI 的极简“前厅”（AGENTS.md、00_START_HERE.md、01_Context），四条坚持用下来的技巧（先给 AI 立规矩、划清工具边界、少装插件用原生 Bases 搭首页、每周日晚集中清账），并介绍 Obsidian 官方插件自带的 obsidian-markdown / obsidian-bases / obsidian-cli 三个 skill，文末附可直接复制的四步起步清单。中文原文逐字保留，配完整英文翻译，中英双语对照。",
+    "cover": "articles/assets/x-2134944748167426403/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-22"
+  },
+  {
     "title": "硕博论文开题焚诀：教你用 GPT 从零完成科研选题、研究设计和开题答辩（不限专业，附完整提示词） / Thesis Proposal Playbook: Using GPT to Go from Research Topic to Study Design and Proposal Defense from Scratch (Any Major, Full Prompt Included)",
     "file": "articles/硕博论文开题焚诀：教你用 GPT 从零完成科研选题与开题答辩.md",
     "date": "2026-11-26",
