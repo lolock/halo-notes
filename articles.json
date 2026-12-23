@@ -1,5 +1,31 @@
 [
   {
+    "title": "中兴 F50 变身口袋 5G 软路由保姆级教程：Root + 高级后台 + 热点透明代理 / ZTE F50 as a Pocket 5G Soft Router: A Step-by-Step Guide to Root, Advanced Backend and Transparent Hotspot Proxy",
+    "file": "articles/中兴 F50 变身口袋 5G 软路由保姆级教程：Root + 高级后台 + 热点透明代理.md",
+    "date": "2026-12-23",
+    "date_kind": "source",
+    "source": "https://x.com/suversal/status/2135575782319935880",
+    "source_name": "X / 苏码玩家（@suversal）",
+    "summary": "中兴 F50 随身 Wi-Fi（MU300，8 核展锐 T760 / Android 13）刷成口袋 5G 软路由的完整教程：不用 TF 卡、不破坏原厂系统，在 Mac 上先 spd_dump 全量备份底层分区、再拼接 6 MiB TrustOS 刷入 Magisk 持久 Root，随后安装 UFI-TOOLS 高级后台做温度/信号监控、锁频段与短信转发，最后用 box_for_root + Mihomo + MetaCubeXD 在 Wi-Fi 热点上做 TPROXY 透明代理；附三条 F50 专属坑、三份可直接喂给终端 Agent 的提示词和一键还原方法。中英双语全文。",
+    "category": "工具与配置",
+    "quality": "A",
+    "tags": [
+      "中兴 F50",
+      "随身 Wi-Fi",
+      "5G 软路由",
+      "Magisk Root",
+      "Mihomo",
+      "透明代理",
+      "OpenWrt",
+      "双语",
+      "X Article"
+    ],
+    "cover": "articles/assets/x-2135575782319935880/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-23"
+  },
+  {
     "title": "每次换 AI 都要重新自我介绍？用 Obsidian 和 3 个官方 skill，给所有 Agent 建一个共用记忆库 / Introducing Yourself to Every New AI? Build a Shared Memory Vault for All Your Agents with Obsidian and 3 Official Skills",
     "file": "articles/每次换 AI 都要重新自我介绍？用 Obsidian 和 3 个官方 skill，给所有 Agent 建一个共用记忆库.md",
     "date": "2026-12-21",
