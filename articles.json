@@ -1,5 +1,29 @@
 [
   {
+    "title": "用 Claude 构建知识图谱：实体抽取、实体消歧与多跳查询 / Knowledge Graph Construction with Claude",
+    "file": "articles/用 Claude 构建知识图谱：实体抽取、实体消歧与多跳查询.md",
+    "date": "2026-03-23",
+    "date_kind": "source",
+    "source": "https://platform.claude.com/cookbook/capabilities-knowledge-graph-guide",
+    "source_name": "Claude Cookbook",
+    "summary": "Anthropic 的 Claude Cookbook 实战指南：不用训练任何模型，只靠提示词和结构化输出，从非结构化文档里抽取实体与关系三元组，用 Claude 按类型聚类做实体消歧（能合并“Edwin Aldrin”与“Buzz Aldrin”这类零字符重叠的变体），组装 NetworkX 多重有向图，为枢纽节点合成跨文档档案，再把子图序列化回 Claude 做可溯源的多跳问答，最后用金标准集上的精确率/召回率做评测，并给出提示缓存、批处理、分块消歧与增量更新等规模化做法。含完整可运行代码与运行输出。中英双语全文。",
+    "category": "Claude 应用",
+    "quality": "A",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "知识图谱",
+      "Knowledge Graph",
+      "结构化输出",
+      "NetworkX",
+      "中英双语"
+    ],
+    "cover": "articles/assets/claude-knowledge-graph/cover.jpg",
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-23"
+  },
+  {
     "title": "中兴 F50 变身口袋 5G 软路由保姆级教程：Root + 高级后台 + 热点透明代理 / ZTE F50 as a Pocket 5G Soft Router: A Step-by-Step Guide to Root, Advanced Backend and Transparent Hotspot Proxy",
     "file": "articles/中兴 F50 变身口袋 5G 软路由保姆级教程：Root + 高级后台 + 热点透明代理.md",
     "date": "2026-12-23",
