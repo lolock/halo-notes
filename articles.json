@@ -1,5 +1,29 @@
 [
   {
+    "title": "别再让 AI 给你的网页加渐变、发光和满屏卡片了！一套从7000多次 UI 纠错中提炼出来的设计规范 / Stop Letting AI Fill Your Pages with Gradients, Glow and Full-Screen Cards: A Design Spec Distilled from 7,000+ UI Corrections",
+    "file": "articles/x-2135583785118994541.md",
+    "date": "2026-12-23",
+    "source": "https://x.com/Jackmudr/status/2135583785118994541",
+    "source_name": "X / Jack（@Jackmudr）",
+    "tags": [
+      "UI 设计",
+      "前端开发",
+      "AI 编程",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "设计规范",
+      "双语翻译"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "summary": "开发者 gwevans6 在 12 个月里手动纠正 7000 多次 AI 生成的 UI，又让 Claude Opus 分析 4000 多个 Claude Code 会话，把反复出现的设计毛病整理成一套给 Claude Code / Codex / Cursor 用的 UI 开发规范：禁渐变发光和装饰星星、删废话文案与假徽章、守住布局稳定性、统一组件与 Design Tokens，并给出大型重构五步流程、可直接复制的规范文件与一份 UI 审查提示词。中英双语全文；文内两份可直接复制的规范与提示词作为中文原文块保留，未另译。",
+    "cover": "articles/assets/x-2135583785118994541/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-24"
+  },
+  {
     "title": "用 Claude 构建知识图谱：实体抽取、实体消歧与多跳查询 / Knowledge Graph Construction with Claude",
     "file": "articles/用 Claude 构建知识图谱：实体抽取、实体消歧与多跳查询.md",
     "date": "2026-03-23",
