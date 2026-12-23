@@ -1,5 +1,27 @@
 [
   {
+    "file": "articles/x-2135301105294692616.md",
+    "title": "2027 年的产品设计：设计师的新角色 / Product Design in 2027",
+    "date": "2026-12-22",
+    "source": "https://x.com/tomscottv/status/2135301105294692616",
+    "source_name": "X / Tom Scott（@tomscottv）",
+    "category": "创作与设计",
+    "quality": "S",
+    "tags": [
+      "中英双语",
+      "产品设计",
+      "AI",
+      "设计工程",
+      "职业发展",
+      "X Article"
+    ],
+    "bilingual_format": "magazine-v1",
+    "source_language": "en",
+    "summary": "设计团队前负责人访谈 8 问：2026 年团队缩编、招聘不再看潜力之后，2027 年产品设计师的角色与技能如何重构——从交付功能转向端到端对结果负责，手艺、所有权与系统思维升值，纯执行、孤立技能与单靠点子贬值；并谈设计师与设计工程师的边界、如何在视觉执行上胜过 AI（附 5 段演示视频）、招聘标准与团队形态，以及未来 90 天的行动清单。中英双语对照。",
+    "cover": "articles/assets/x-2135301105294692616/cover.jpg",
+    "published_at": "2026-12-24"
+  },
+  {
     "title": "别再让 AI 给你的网页加渐变、发光和满屏卡片了！一套从7000多次 UI 纠错中提炼出来的设计规范 / Stop Letting AI Fill Your Pages with Gradients, Glow and Full-Screen Cards: A Design Spec Distilled from 7,000+ UI Corrections",
     "file": "articles/x-2135583785118994541.md",
     "date": "2026-12-23",
