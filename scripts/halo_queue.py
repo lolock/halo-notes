@@ -7,13 +7,30 @@ import json
 import os
 from pathlib import Path
 import re
+import socket
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from halo_common import ROOT, STATE, source_key, atomic_json, locked
 
 STATES = ('pending', 'processing', 'done', 'failed', 'skipped')
+RAW_URL = 'https://raw.githubusercontent.com/lolock/halo-notes/main/articles.json'
+RETRY_DELAYS = (5, 15, 45)  # Three retries after the initial attempt.
+
+class RawUnavailable(RuntimeError):
+    """GitHub raw CDN stayed unavailable after retries; skip this scan round."""
+
+def transient(exc):
+    if isinstance(exc, urllib.error.HTTPError):
+        return 500 <= exc.code < 600
+    if isinstance(exc, (TimeoutError, socket.timeout)):
+        return True
+    if isinstance(exc, urllib.error.URLError):
+        reason = exc.reason
+        return isinstance(reason, (TimeoutError, socket.timeout)) or 'timed out' in str(reason).lower()
+    return False
 
 def now():
     return datetime.now(timezone.utc).isoformat()
@@ -23,12 +40,23 @@ def init():
         (STATE / d).mkdir(parents=True, exist_ok=True)
 
 def published():
-    url = 'https://raw.githubusercontent.com/lolock/halo-notes/main/articles.json'
-    with urllib.request.urlopen(url, timeout=25) as response:
-        data = json.load(response)
-    if not isinstance(data, list):
-        raise ValueError('Remote index is not a list')
-    return data
+    last = None
+    for attempt, delay in enumerate((0, *RETRY_DELAYS), 1):
+        if delay:
+            time.sleep(delay)
+        try:
+            with urllib.request.urlopen(RAW_URL, timeout=25) as response:
+                data = json.load(response)
+            if not isinstance(data, list):
+                raise ValueError('Remote index is not a list')
+            return data
+        except Exception as e:
+            last = e
+            if not transient(e):
+                raise
+            if attempt <= len(RETRY_DELAYS):
+                print(f'Halo queue: GitHub raw 第 {attempt} 次请求失败（{e}），{RETRY_DELAYS[attempt - 1]} 秒后重试', file=sys.stderr)
+    raise RawUnavailable('GitHub raw 不可用，跳过本轮（连续 %d 次失败：%s）' % (len(RETRY_DELAYS) + 1, last)) from last
 
 def norm_title(s):
     return re.sub(r'\s+', '', s or '').lower()
@@ -58,6 +86,11 @@ def scan(dry=False):
     try:
         index = published()  # Never enqueue against an absent/stale index.
         host, files = inventory(config)
+    except RawUnavailable as e:
+        result = {**previous, 'checked_at': now(), 'source_available': False, 'last_error': str(e), 'failure_streak': previous.get('failure_streak', 0) + 1}
+        if not dry:
+            atomic_json(status_path, result)
+        raise
     except Exception as e:
         result = {**previous, 'checked_at': now(), 'source_available': False, 'last_error': str(e), 'failure_streak': previous.get('failure_streak', 0) + 1}
         if not dry:
@@ -153,7 +186,11 @@ def main():
     if hasattr(args, 'id') and not re.fullmatch(r'[a-f0-9]{16}', args.id): raise ValueError('Invalid queue id')
     init()
     if args.cmd == 'scan':
-        result = scan(args.dry_run)
+        try:
+            result = scan(args.dry_run)
+        except RawUnavailable as e:
+            print('Halo queue: ' + str(e))
+            return 0
         if args.dry_run: print(json.dumps(result, ensure_ascii=False, indent=2))
     elif args.cmd == 'claim':
         item = claim()
@@ -174,6 +211,6 @@ def main():
             move(item, old, 'failed' if args.cmd == 'fail' else 'skipped')
 
 if __name__ == '__main__':
-    try: main()
+    try: sys.exit(main())
     except Exception as e:
         print('Halo queue: ' + str(e), file=sys.stderr); sys.exit(1)
