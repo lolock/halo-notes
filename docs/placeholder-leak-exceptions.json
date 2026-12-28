@@ -1,0 +1,8 @@
+{
+  "_readme": "Grandfathered redacted-placeholder leaks: tokens already printed in articles published before the 2026-12-19 validation gate existed. Published article bodies are immutable, so these cannot be edited away. validate_articles.py treats exactly these tokens in exactly these files as known; any NEW token anywhere still fails validation. Do not add entries for unpublished work - fix the content instead.",
+  "articles/neuroplasticity-how-repetition-decides-who-you-become.md": {
+    "tokens": ["{{PERSON_plhz00tz}}", "{{PERSON_zsfbq0oz}}"],
+    "reason": "published 2026-12 with unresolved redaction placeholders for the Huberman/attribution names in the source X article; immutable once live",
+    "registered": "2026-12-19"
+  }
+}

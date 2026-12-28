@@ -39,6 +39,69 @@ EXTERNAL_HTML_IMG_RE = re.compile(
     re.IGNORECASE,
 )
 FENCE_RE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
+# Redacted-template placeholder leak, e.g. {{PERSON_ab12cd34}}: the templating
+# layer substitutes these per session; a leftover means raw agent context
+# slipped into published content. Lowercase hex tail distinguishes them from
+# legitimate template usage like {{TITLE}} or {{DATE}}.
+PLACEHOLDER_RE = re.compile(r"\{\{[A-Z][A-Z0-9_]*_[a-z0-9]{6,}\}\}")
+
+
+def scan_outside_fences(text: str):
+    """Yield non-fenced lines. Code blocks are exempt: sample payloads and
+    prompt fragments inside fenced examples are content, not leaks."""
+    in_fence = False
+    fence_char = ""
+    fence_len = 0
+    for line in text.splitlines():
+        fence_match = FENCE_RE.match(line)
+        if fence_match:
+            marker = fence_match.group(1)
+            if not in_fence:
+                in_fence = True
+                fence_char = marker[0]
+                fence_len = len(marker)
+                continue
+            elif marker[0] == fence_char and len(marker) >= fence_len and not line[fence_match.end():].strip():
+                in_fence = False
+                fence_char = ""
+                fence_len = 0
+                continue
+        if in_fence:
+            continue
+        yield line
+
+
+def find_placeholders(text: str) -> List[str]:
+    hits: List[str] = []
+    for line in scan_outside_fences(text):
+        hits.extend(PLACEHOLDER_RE.findall(line))
+    return hits
+
+
+def load_placeholder_exceptions(root: Path | None = None) -> Dict[str, Set[str]]:
+    """Load optional docs/placeholder-leak-exceptions.json.
+
+    The gate blocks NEW leaks. Tokens already printed in articles published
+    before the gate existed cannot be edited away (published content is
+    immutable), so they are registered here as acknowledged grandfathered
+    exceptions - each entry must name the exact tokens so any NEW token in
+    the same file still fails validation.
+    """
+    base = ROOT if root is None else root
+    exc_path = base / "docs" / "placeholder-leak-exceptions.json"
+    if not exc_path.is_file():
+        return {}
+    raw = json.loads(exc_path.read_text(encoding="utf-8"))
+    result: Dict[str, Set[str]] = {}
+    if isinstance(raw, dict):
+        for rel_path, entries in raw.items():
+            tokens: Set[str] = set()
+            if isinstance(entries, dict):
+                entries = entries.get("tokens", [])
+            if isinstance(entries, list):
+                tokens = {str(t) for t in entries}
+            result[normalize_file_path(str(rel_path))] = tokens
+    return result
 
 
 def _is_remote_url(url: str) -> bool:
@@ -191,6 +254,13 @@ def check_json_items(items: List[Dict]) -> Tuple[List[str], List[str]]:
             elif not (ROOT / cover.lstrip("/")).is_file():
                 errors.append(f"{prefix}: cover file not found: {cover}")
 
+        for key, value in item.items():
+            strings = [value] if isinstance(value, str) else \
+                [v for v in value if isinstance(v, str)] if isinstance(value, list) else []
+            leaks = sorted({hit for s in strings for hit in PLACEHOLDER_RE.findall(s)})
+            if leaks:
+                errors.append(f"{prefix}: redacted placeholder leak in '{key}': {leaks}")
+
         normalized = normalize_file_path(item.get("file", ""))
         seen_files[normalized] = seen_files.get(normalized, 0) + 1
         seen_titles[str(item.get("title", "")).strip()] = seen_titles.get(str(item.get("title", "")).strip(), 0) + 1
@@ -214,6 +284,7 @@ def find_markdown_header_issues() -> Tuple[List[str], List[str]]:
     errors: List[str] = []
     warnings: List[str] = []
     external_exceptions = load_external_image_exceptions(ROOT)
+    placeholder_exceptions = load_placeholder_exceptions(ROOT)
 
     for md_path in sorted(ARTICLES_DIR.glob("*.md")):
         rel = md_path.relative_to(ROOT).as_posix()
@@ -225,6 +296,15 @@ def find_markdown_header_issues() -> Tuple[List[str], List[str]]:
 
         if "\ufffd" in text:
             warnings.append(f"{rel}: contains Unicode replacement chars (U+FFFD)")
+
+        leaks = find_placeholders(text)
+        grandfathered = placeholder_exceptions.get(rel, set())
+        new_leaks = sorted({t for t in leaks if t not in grandfathered})
+        unknown_exceptions = sorted(grandfathered - set(leaks))
+        if new_leaks:
+            errors.append(f"{rel}: redacted placeholder leak in markdown: {new_leaks}")
+        for token in unknown_exceptions:
+            warnings.append(f"{rel}: placeholder exception no longer present: {token} (prune docs/placeholder-leak-exceptions.json)")
 
         try:
             for target in local_targets(text):

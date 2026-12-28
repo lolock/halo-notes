@@ -71,6 +71,58 @@ class CDP:
             pass
 
 
+class CardOverflowError(RuntimeError):
+    """A fixed-canvas card clips its footer: .meta bottom is outside .card bottom."""
+
+
+OVERFLOW_CHECK_EXPR = """
+(() => {
+  const card = document.querySelector('.card');
+  const meta = document.querySelector('.meta');
+  if (!card || !meta) return null;
+  const c = card.getBoundingClientRect();
+  const m = meta.getBoundingClientRect();
+  // Cropped content does NOT extend past the card in geometry: the flex panel
+  // keeps overflowing content inside the card's own coordinate space and
+  // overflow:hidden paints only the canvas. The reliable crop signal is the
+  // gap between the natural document height (scrollHeight) and the painted
+  // client height, cross-checked against the meta rect itself.
+  return {cardBottom: c.bottom, metaBottom: m.bottom,
+          scrollHeight: card.scrollHeight, clientHeight: card.clientHeight,
+          clipped: card.scrollHeight - card.clientHeight,
+          overflow: Math.max(m.bottom - c.bottom,
+                             card.scrollHeight - card.clientHeight)};
+})()
+"""
+
+
+def check_meta_overflow(cdp: "CDP") -> dict | None:
+    """Fail loudly when the meta footer is cropped out of a fixed-size card.
+
+    Silent cropping was the recurring 2026-12 incident: overflow:hidden hides
+    the footer and nothing notices until the card is on a phone. Geometry
+    alone cannot see it (clipped content stays inside the card's coordinate
+    space), so the gate reads scrollHeight vs clientHeight as well as the meta
+    rect. Only applies when the page has the .card/.meta structure (halo
+    article cards); other HTML renders through unchanged. 1px slack allowed.
+    """
+    info = cdp.call(
+        "Runtime.evaluate", {"expression": OVERFLOW_CHECK_EXPR, "returnByValue": True}
+    )["result"].get("value")
+    if not info:
+        return None
+    overflow = float(info["overflow"])
+    if overflow > 1.0:
+        raise CardOverflowError(
+            "card crops its content: overflow %.1fpx (meta bottom %.1f, card bottom "
+            "%.1f, scrollHeight %.1f vs clientHeight %.1f) - shrink cover/type in "
+            "the card builder instead of clipping silently"
+            % (overflow, info["metaBottom"], info["cardBottom"],
+               info["scrollHeight"], info["clientHeight"])
+        )
+    return info
+
+
 def render_card(
     html_path: str | os.PathLike[str],
     output_path: str | os.PathLike[str],
@@ -133,17 +185,33 @@ def render_card(
                     "mobile": False,
                 },
             )
-            cdp.call("Page.navigate", {"url": f"file://{html_path}"})
+            # Inject the document instead of navigating to file://: snap
+            # chromium's confinement cannot read files under ~/.hermes (hidden
+            # dirs) and silently fails to a chrome-error page. The card HTML is
+            # self-contained (covers are data-URLs), so frame injection renders
+            # it identically without any filesystem access.
+            html_source = Path(html_path).read_text(encoding="utf-8")
+            cdp.call("Page.setDocumentContent", {"frameId": target["id"], "html": html_source})
+            time.sleep(0.4)  # let the injected document parse and lay out
 
-            # wait until document fully loaded
+            # Confirm the probe is running inside the card document, not a
+            # blank or error page: an injected halo card always has a .card or
+            # non-trivial body content.
             deadline = time.time() + timeout
             while time.time() < deadline:
                 state = cdp.call(
                     "Runtime.evaluate",
-                    {"expression": "document.readyState", "returnByValue": True},
+                    {"expression": (
+                        "document.readyState + '|' + "
+                        "(document.body ? document.body.innerHTML.length : 0)"
+                    ), "returnByValue": True},
                 )["result"].get("value")
-                if state == "complete":
-                    break
+                if state and state.startswith("complete|"):
+                    try:
+                        if int(state.split("|", 1)[1]) > 100:
+                            break
+                    except (ValueError, IndexError):
+                        pass
                 time.sleep(0.2)
             else:
                 raise RuntimeError("page load timed out")
@@ -157,6 +225,11 @@ def render_card(
                 },
             )
             time.sleep(0.6)
+
+            # Anti-crop gate: layout is final at this viewport (the card is a
+            # fixed pixel canvas, so reflow at the measured height cannot change
+            # whether the footer fits).
+            meta_check = check_meta_overflow(cdp)
 
             height = 0
             if selector:
@@ -225,13 +298,17 @@ def render_card(
             proc.kill()
         shutil.rmtree(user_data, ignore_errors=True)
 
-    return {
+    result = {
         "output": output_path,
         "width_css": width,
         "height_css": height,
         "scale": scale,
         "bytes": os.path.getsize(output_path),
     }
+    if meta_check:
+        result["meta_bottom"] = round(meta_check["metaBottom"], 2)
+        result["card_bottom"] = round(meta_check["cardBottom"], 2)
+    return result
 
 
 def parse_args() -> argparse.Namespace:
@@ -252,15 +329,19 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    info = render_card(
-        args.html,
-        args.output,
-        width=args.width,
-        scale=args.scale,
-        max_height=args.max_height,
-        timeout=args.timeout,
-        selector=args.selector,
-    )
+    try:
+        info = render_card(
+            args.html,
+            args.output,
+            width=args.width,
+            scale=args.scale,
+            max_height=args.max_height,
+            timeout=args.timeout,
+            selector=args.selector,
+        )
+    except CardOverflowError as exc:
+        print(f"[ERR] {exc}", file=sys.stderr)
+        return 3
     print(json.dumps(info, ensure_ascii=False))
     return 0
 
