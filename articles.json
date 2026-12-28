@@ -1,5 +1,27 @@
 [
   {
+    "title": "字体排版 / Typography",
+    "file": "articles/字体排版.md",
+    "date": "2026-12-22",
+    "source": "https://cuvii.dev/notes/zh/typography/",
+    "source_name": "博客 / Cuvii",
+    "tags": [
+      "字体排版",
+      "排版设计",
+      "中英混排",
+      "界面设计",
+      "网页字体",
+      "双语翻译"
+    ],
+    "category": "创作与设计",
+    "quality": "S",
+    "summary": "一篇系统讲界面文字怎么排的排版笔记：用层级与间距（内紧外松、亲密性）建立结构，按行宽与字高设定阅读节奏（ch/ic、行高、跟踪、字偶距、版面灰度、可变字体），处理段落断行（贪心算法、两端对齐、不换行空格、text-wrap 的 balance 与 pretty）、挑选 UI 字体、按 x 字高校准视觉大小、中英混排的字号与自动留白、Craft Agents 与 Linear 的细粒度字号体系，以及网页字体加载时的 FOUT 与布局偏移治理。文中所有交互演示在原页面，本页以静态快照呈现。中英双语全文。",
+    "cover": "articles/assets/cuvii-typography/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-28"
+  },
+  {
     "title": "属于活着的人的黄金时代 / A Golden Age for the Living",
     "file": "articles/x-2137211713187713495.md",
     "date": "2026-12-27",
