@@ -1,5 +1,26 @@
 [
   {
+    "title": "CI 优化的 7 个层级 / the 7 levels of CI optimization",
+    "file": "articles/CI优化的7个层级.md",
+    "date": "2026-12-28",
+    "source": "https://x.com/nachoiacovino/status/2137625620565631036",
+    "summary": "Nacho Iacovino 总结团队把 CI 从 10 分钟压到 2 分钟、PR 从 28 分钟压到 7 分钟、每周合并量从 262 涨到 632 的 7 层优化实操，含可直接交给 agent 的提示词与模板；中英双语全文。",
+    "category": "AI 工程",
+    "quality": "S",
+    "cover": "articles/assets/x-2137625620565631036/cover.jpg",
+    "source_name": "X / Nacho Iacovino（@nachoiacovino）",
+    "tags": [
+      "CI",
+      "GitHub Actions",
+      "Agent",
+      "工程效率",
+      "中英双语"
+    ],
+    "source_language": "en",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-30"
+  },
+  {
     "title": "字体排版 / Typography",
     "file": "articles/字体排版.md",
     "date": "2026-12-22",
