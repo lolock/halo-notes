@@ -1,5 +1,28 @@
 [
   {
+    "title": "yetone 的魔法：magpie 是怎么让 AI 自己维护项目的 / Yetone's Magic: How Magpie Lets AI Maintain Its Own Project",
+    "file": "articles/x-2109650264601117141.md",
+    "date": "2026-10-12",
+    "source": "https://x.com/wquguru/status/2109650264601117141",
+    "source_name": "X / WquGuru（@wquguru）",
+    "tags": [
+      "magpie",
+      "AI 编程",
+      "Agent 工程",
+      "自动化维护",
+      "CLAUDE.md",
+      "yetone",
+      "双语翻译"
+    ],
+    "category": "AI 工程",
+    "quality": "S",
+    "summary": "作者把 yetone 的 magpie 仓库拉下来，分析 19 天里的 2,862 个 commit 与 1,204 个 tag，拆解这套全 AI 自动维护项目的闭环：AGENTS.md 路由表加每晚自动写成的 LESSONS.md 错题本（同一条教训在 3 个不同日子出现就升级为 code-standards.md 硬规则）、回退测试与真实使用等 PR 验收标准、人守闸门的 Human in the Loop 分工，并用图表展示发版节奏从一天 168 版降到 15–26 版，也点出仓库里没写的夜审触发方式与提示词。中英双语全文，文中两段作者原话与 LESSONS 模板按原文保留。",
+    "cover": "articles/assets/x-2109650264601117141/cover.jpg",
+    "source_language": "zh",
+    "bilingual_format": "magazine-v1",
+    "published_at": "2026-12-30"
+  },
+  {
     "title": "CI 优化的 7 个层级 / the 7 levels of CI optimization",
     "file": "articles/CI优化的7个层级.md",
     "date": "2026-12-28",
